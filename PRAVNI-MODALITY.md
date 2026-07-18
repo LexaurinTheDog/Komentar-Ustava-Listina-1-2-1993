@@ -147,3 +147,165 @@ Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativ
 | Zmocnění | rozhodne; jmenuje | [Čl. 27](https://e-sbirka.gov.cz/sb/1993/1#cl_27); [Čl. 62](https://e-sbirka.gov.cz/sb/1993/1#cl_62); [Čl. 63](https://e-sbirka.gov.cz/sb/1993/1#cl_63) |
 | Oprávnění a povinnost | má právo; je povinen | [Čl. 19](https://e-sbirka.gov.cz/sb/1993/1#cl_19); [Čl. 27](https://e-sbirka.gov.cz/sb/1993/1#cl_27); [Čl. 28](https://e-sbirka.gov.cz/sb/1993/1#cl_28); [Čl. 38](https://e-sbirka.gov.cz/sb/1993/1#cl_38) |
 | Domněnky, fikce a účinkové konstrukce | platí, že; hledí se | [Čl. 44](https://e-sbirka.gov.cz/sb/1993/1#cl_44); [Čl. 46](https://e-sbirka.gov.cz/sb/1993/1#cl_46); [Čl. 50](https://e-sbirka.gov.cz/sb/1993/1#cl_50); [Čl. 60](https://e-sbirka.gov.cz/sb/1993/1#cl_60); [Čl. 65](https://e-sbirka.gov.cz/sb/1993/1#cl_65) |
+
+---
+
+<!-- VYKLAD-RIHA-MODALITY -->
+## Systematické zpracování právních modalit (rozšířený výklad)
+
+> Rozšířený, systematicky členěný rozbor modalit v předpisu Ústava České republiky (ústavní zákon č. 1/1993 Sb.) a Listina základních práv a svobod (usnesení č. 2/1993 Sb.) — doplňuje výše uvedený přehled. Klasifikace je provedena na doslovném znění citovaném v repu; judikatorní ilustrace pocházejí výhradně z místních zdrojů (složka [judikatura/](judikatura/README.md)). Souvislost se zásadami viz [ZASADY.md](ZASADY.md).
+
+### Teorie právních modalit — nauka
+
+Právní modality vyjadřují způsob, jímž norma spojuje s určitým jednáním normativní následek. Nauka rozlišuje **objektivní modality** (deontické operátory obsažené v samotné normě) a **subjektivní modality** (postavení konkrétního adresáta ve vztahu k jinému subjektu). Objektivní modality tvoří trojici **příkaz** (jednání je nařízeno), **zákaz** (jednání je zapovězeno) a **dovolení** (jednání je právem aprobováno, nikoli však vynucováno). Tyto tři operátory jsou navzájem definovatelné: příkaz činit *p* je zákazem opomenout *p*, dovolení činit *p* je popřením zákazu *p*. Ústavní právo přitom pracuje s modalitami na nejvyšší normativní úrovni: adresátem příkazů a zákazů je zpravidla veřejná moc (stát, jeho orgány), zatímco dovolení a oprávnění směřují ve prospěch jednotlivce či nižších veřejnoprávních korporací.
+
+Zvláštní postavení mají **zmocnění (kompetenční normy)**. Nejde v pravém smyslu o dovolení určitého faktického chování, nýbrž o svěření *pravomoci* — způsobilosti vydávat právně relevantní akty (zákony, nařízení, rozhodnutí, jmenování). Kompetenční norma je proto konstitutivní: bez ní by orgán nemohl svou moc vůbec vykonávat („co není dovoleno, je zakázáno" ve smyslu čl. 2 odst. 3 Ústavy a čl. 2 odst. 2 Listiny). V ústavním textu se zmocnění tradičně pojí s výhradou zákona (jen zákon smí určitou materii upravit) a s principem enumerativnosti veřejnoprávních pretenzí.
+
+**Subjektivní modality** vyjadřují korelativitu **oprávnění** a **povinnosti**: má-li jeden subjekt právo (nárok), stojí proti němu povinnost jiného subjektu buď něco konat, nebo se něčeho zdržet, popř. něco strpět. Základní práva v Listině jsou převážně formulována jako oprávnění jednotlivce („každý má právo…", „je způsobilý mít práva"), jimž odpovídá povinnost státu zdržet se zásahu (status negativus), popř. povinnost aktivního plnění (status positivus). Normativní výrazy typu „má právo", „je oprávněn", „je povinen", „je způsobilý" jsou jazykovými indikátory těchto modalit; jejich přesná kvalifikace však vyžaduje výklad, neboť tentýž výraz (např. „může") může nést dovolení i kompetenci.
+
+Konečně **domněnky a fikce** jsou nástroje důkazního a konstrukčního práva. **Vyvratitelná domněnka** (praesumptio iuris) stanoví, co se má za dané, dokud není prokázán opak — přesouvá tím důkazní břemeno (typicky presumpce neviny, čl. 40 odst. 2 Listiny). **Nevyvratitelná domměnka** (praesumptio iuris et de iure) opak vylučuje. **Fikce** (fictio iuris) naopak spojuje s určitou skutečností následek, o němž se ví, že neodpovídá realitě („platí, že", „považuje se za"); slouží zejména k překlenutí nečinnosti a k zajištění právní jistoty a kontinuity (marné uplynutí lhůty, kontinuita orgánů). Ústavní text užívá fikce úsporně, avšak na klíčových místech legislativního a kontrolního procesu.
+
+### Příkaz
+
+Příkaz ukládá adresátu konat (popř. strpět) určité jednání; jeho porušení zakládá protiprávnost. V Ústavě a Listině směřují příkazy takřka výlučně vůči veřejné moci a jejím orgánům a bývají zesíleny lhůtou nebo doložkou nepodmíněnosti („ihned", „do 24 hodin", „vždy"). Typickými normativními výrazy jsou „je povinen", „musí", „použije se", „vyžaduje", „se vyhlašuje", „se konají", „svolá". Kategorický (kogentní) charakter těchto příkazů vylučuje uvážení orgánu o tom, zda povinnost splní.
+
+Zvláštní skupinu tvoří příkazy adresované orgánům rozhodujícím o osobní svobodě a příkazy zajišťující transparentnost a vynutitelnost výkonu moci. Habeas corpus podle čl. 8 odst. 3 Listiny je příkazem s tvrdou lhůtou, jehož nedodržení samo o sobě zakládá nezákonné zbavení svobody; erga omnes závaznost vykonatelných rozhodnutí Ústavního soudu (čl. 89 odst. 2) je příkazem, na němž stojí vynutitelnost celého ústavního pořádku. Kontrasignace (čl. 63 odst. 3) je příkazem formálním: bez spolupodpisu akt prezidenta právně nevzniká.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| Čl. 10 | použije se | „stanoví-li mezinárodní smlouva něco jiného než zákon, použije se mezinárodní smlouva" | Aplikační přednost vyhlášené ratifikované smlouvy před zákonem (monistický model) |
+| Čl. 27 odst. 5 | je povinen | „Příslušný orgán je povinen zadržení ihned oznámit předsedovi komory" | Procesní povinnost orgánu při zadržení poslance či senátora |
+| Čl. 63 odst. 3 | vyžaduje ke své platnosti spolupodpis | „Rozhodnutí prezidenta republiky vydané podle odstavců 1 a 2 vyžaduje ke své platnosti spolupodpis předsedy vlády nebo jím pověřeného člena vlády" | Kontrasignace jako obligatorní podmínka platnosti aktu |
+| Čl. 89 odst. 2 | jsou závazná pro všechny orgány i osoby | „Vykonatelná rozhodnutí Ústavního soudu jsou závazná pro všechny orgány i osoby" | Erga omnes závaznost nálezů ÚS |
+| Čl. 96 odst. 2 | se vyhlašuje vždy veřejně | „Rozsudek se vyhlašuje vždy veřejně" | Kogentní příkaz veřejného vyhlášení rozsudku bez výjimky |
+| Čl. 8 odst. 3 | Soudce musí … vyslechnout a rozhodnout | „Soudce musí zadrženou osobu do 24 hodin od převzetí vyslechnout a rozhodnout o vazbě, nebo ji propustit na svobodu." | Habeas corpus — kategorická procesní povinnost s tvrdou lhůtou |
+| Čl. 102 odst. 2 | volby se konají | „Volby do zastupitelstev se konají v prvním celém týdnu měsíce října roku, v němž volební období uplyne." | Pevný termín a čtyřleté volební období zastupitelstev |
+| Čl. 107 odst. 2 | svolá | „Zasedání Senátu svolá prezident republiky tak, aby bylo zahájeno nejpozději třicátý den po dni voleb" | Lhůtová povinnost prezidenta svolat zasedání Senátu |
+
+### Zákaz
+
+Zákaz zapovídá určité jednání a představuje mez, kterou nesmí překročit ani veřejná moc, ani jednotlivec. V Listině nabývají některé zákazy absolutní (ius cogens) povahy, tj. nepřipouštějí žádnou zákonnou výjimku ani poměřování s veřejným zájmem — zákaz mučení (čl. 7 odst. 2) a zákaz trestu smrti (čl. 6 odst. 3). Jazykově se zákazy vyjadřují obraty „nikdo nesmí", „nelze", „je nepřípustná", „se nepřipouští", „nesmí nikdo ohrožovat".
+
+V Ústavě má zvláštní systémový význam **klauzule věčnosti** (čl. 9 odst. 2): zákaz změny podstatných náležitostí demokratického právního státu vymezuje nezměnitelné materiální jádro a zakládá pravomoc Ústavního soudu přezkoumat i ústavní zákon. Vedle absolutních zákazů stojí zákazy **relativní**, formulované jako výhrady či podmínky: územní změny krajů „lze jen ústavním zákonem" (čl. 100 odst. 3), zásah státu do samosprávy „jen vyžaduje-li to ochrana zákona" (čl. 101 odst. 4), přenesenou působnost „lze svěřit… jen tehdy, stanoví-li to zákon" (čl. 105). Tyto obraty fungují současně jako záruka zákonnosti a jako mez pro moc výkonnou.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| Čl. 2 odst. 4 | nikdo nesmí být nucen | „nikdo nesmí být nucen činit, co zákon neukládá" | Legální licence — ochrana jednotlivce před povinnostmi bez zákonného základu |
+| Čl. 9 odst. 2 | je nepřípustná | „Změna podstatných náležitostí demokratického právního státu je nepřípustná" | Klauzule věčnosti — nezměnitelné jádro Ústavy |
+| Čl. 65 odst. 1 | nelze zadržet, trestně stíhat | „Prezidenta republiky nelze po dobu výkonu jeho funkce zadržet, trestně stíhat ani stíhat pro přestupek nebo jiný správní delikt" | Dočasná absolutní imunita hlavy státu |
+| Čl. 82 odst. 1 | nesmí nikdo ohrožovat | „Jejich nestrannost nesmí nikdo ohrožovat" | Zákaz erga omnes zasahovat do nestrannosti soudců |
+| Čl. 6 odst. 3 | se nepřipouští | „Trest smrti se nepřipouští." | Absolutní zákaz trestu smrti bez výjimky |
+| Čl. 7 odst. 2 | Nikdo nesmí být mučen | „Nikdo nesmí být mučen ani podroben krutému, nelidskému nebo ponižujícímu zacházení nebo trestu." | Absolutní (ius cogens) zákaz mučení a nelidského zacházení |
+| Čl. 100 odst. 3 | lze jen ústavním zákonem | „Vytvořit nebo zrušit vyšší územní samosprávný celek lze jen ústavním zákonem." | Ústavní rezerva pro územní změny krajů |
+| Čl. 101 odst. 4 | jen vyžaduje-li to ochrana zákona | „Stát může zasahovat do činnosti územních samosprávných celků, jen vyžaduje-li to ochrana zákona, a jen způsobem stanoveným zákonem." | Meze a subsidiarita zásahu státu do samosprávy |
+| Čl. 104 odst. 1 | může být stanovena jen zákonem | „Působnost zastupitelstev může být stanovena jen zákonem." | Výhrada zákona pro působnost zastupitelstev |
+| Čl. 105 | lze svěřit … jen tehdy, stanoví-li to zákon | „Výkon státní správy lze svěřit orgánům samosprávy jen tehdy, stanoví-li to zákon." | Přenesená působnost jen na základě zákona |
+
+- *ÚS* [Pl.ÚS 27/09](judikatura/US-Pl-S-27-09.md) — nález 10. 9. 2009, kauza Melčák; materiální jádro Ústavy dle čl. 9 odst. 2 (kotví k Čl. 9 odst. 2)
+  > „k podstatným náležitostem demokratického právního státu ve smyslu čl. 9 odst. 2 a 3 Ústavy patří "především svrchovanost lidu a principy obsažené v čl. 5 a 6 Ústavy a přirozenoprávní ustanovení Listiny základních práv a svobod, která zakládají ústavní právo na odpor (čl. 23 Listiny)""
+
+### Dovolení
+
+Dovolení aprobuje jednání, aniž je nařizuje; adresát jej může, ale nemusí využít. V ústavním textu se dovolení objevuje ve dvou podobách. První je **prosté dovolení** ve prospěch subjektu, jenž tak získává možnost (fakultativní jednání) — Senát „může… podat ústavní žalobu" (čl. 65 odst. 2), územní samosprávné celky „mohou mít vlastní majetek" (čl. 101 odst. 3). Druhá, ústavně typičtější podoba je **kvalifikované (podmíněné) dovolení**, jímž se určitý zásah do práv připouští jen při splnění taxativních podmínek. Jazykově je nese obrat „je možné", „je přípustná jen", „lze… pouze", „může… jen".
+
+Kvalifikovaná dovolení plní ochrannou funkci: samotným vymezením podmínek zároveň zapovídají vše, co je nesplňuje. Vyvlastnění je „možné ve veřejném zájmu, a to na základě zákona a za náhradu" (čl. 11 odst. 4) — tři podmínky musí být splněny kumulativně; domovní prohlídka „je přípustná jen pro účely trestního řízení" a jen na soudcovský příkaz (čl. 12 odst. 2); do činnosti ČNB „lze zasahovat pouze na základě zákona" (čl. 98 odst. 1). Prvek přímé demokracie „ústavní zákon může stanovit" (čl. 2 odst. 2) jako výjimku z reprezentativního modelu.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| Čl. 2 odst. 2 | může stanovit | „Ústavní zákon může stanovit, kdy lid vykonává státní moc přímo" | Připuštění prvků přímé demokracie jako výjimky |
+| Čl. 33 odst. 3 | může navrhnout jen | „Zákonné opatření může Senátu navrhnout jen vláda" | Omezení návrhového práva u nouzové legislativy na vládu |
+| Čl. 65 odst. 2 | může podat ústavní žalobu | „Senát může se souhlasem Poslanecké sněmovny podat ústavní žalobu proti prezidentu republiky k Ústavnímu soudu" | Procesní možnost Senátu iniciovat impeachment |
+| Čl. 98 odst. 1 | lze zasahovat pouze | „do její činnosti lze zasahovat pouze na základě zákona" | Ústavní garance nezávislosti ČNB |
+| Čl. 101 odst. 3 | mohou mít vlastní majetek | „Územní samosprávné celky jsou veřejnoprávními korporacemi, které mohou mít vlastní majetek a hospodaří podle vlastního rozpočtu." | Postavení ÚSC jako veřejnoprávních korporací |
+| Čl. 11 odst. 4 | je možné | „Vyvlastnění nebo nucené omezení vlastnického práva je možné ve veřejném zájmu, a to na základě zákona a za náhradu." | Podmíněné dovolení zásahu do vlastnictví |
+| Čl. 12 odst. 2 | je přípustná jen | „Domovní prohlídka je přípustná jen pro účely trestního řízení, a to na písemný odůvodněný příkaz soudce." | Kvalifikované dovolení zásahu do obydlí |
+
+### Zmocnění
+
+Zmocnění (kompetenční norma) svěřuje orgánu pravomoc vydávat právně závazné akty. Na rozdíl od dovolení nekonstruuje pouhou možnost chování, nýbrž zakládá způsobilost tvořit či aplikovat právo. Ústava tak zmocňuje Parlament rozhodovat o válečném stavu (čl. 43 odst. 1), vládu vydávat nařízení (čl. 78), Ústavní soud přezkoumávat smlouvy před ratifikací (čl. 87 odst. 2), zastupitelstva vydávat obecně závazné vyhlášky (čl. 104 odst. 3). Charakteristické výrazy jsou „stanoví zákon", „rozhoduje", „je oprávněn vydávat", „jmenuje", „mohou vydávat", „jen zákon stanoví", „jen soud rozhoduje".
+
+Se zmocněním úzce souvisí **výhrada zákona**: řadu materií smí upravit výlučně zákonodárce (nabývání občanství — čl. 12 odst. 1; trestnost a tresty — čl. 39; rozhodování o vině a trestu — čl. 40 odst. 1). U podzákonné normotvorby Ústava rozlišuje **originární** zmocnění vlády vydávat nařízení „k provedení zákona a v jeho mezích" (čl. 78), jež nevyžaduje zvláštní zákonné zmocnění, a **odvozené** zmocnění ministerstev a jiných úřadů, které je vydávat právní předpisy smějí jen „na základě a v mezích zákona… jsou-li k tomu zákonem zmocněny" (čl. 79 odst. 3). Ústavní zmocnění obcí k vydávání obecně závazných vyhlášek (čl. 104 odst. 3) je zmocněním přímým — obce k němu žádné další zákonné zmocnění nepotřebují.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| Čl. 12 odst. 1 | stanoví zákon | „Nabývání a pozbývání státního občanství České republiky stanoví zákon" | Výhrada zákona pro úpravu státního občanství |
+| Čl. 43 odst. 1 | rozhoduje | „Parlament rozhoduje o vyhlášení válečného stavu, je-li Česká republika napadena" | Kompetence Parlamentu vyhlásit válečný stav |
+| Čl. 78 | je vláda oprávněna vydávat nařízení | „K provedení zákona a v jeho mezích je vláda oprávněna vydávat nařízení" | Originární nařizovací pravomoc vlády |
+| Čl. 87 odst. 2 | Ústavní soud dále rozhoduje | „Ústavní soud dále rozhoduje o souladu mezinárodní smlouvy podle čl. 10a a čl. 49 s ústavním pořádkem, a to před její ratifikací" | Preventivní kontrola ústavnosti smluv před ratifikací |
+| Čl. 97 odst. 2 | jmenuje … na návrh | „Prezidenta a viceprezidenta Nejvyššího kontrolního úřadu jmenuje prezident republiky na návrh Poslanecké sněmovny." | Sdílený jmenovací akt vázaný obligatorním návrhem |
+| Čl. 104 odst. 3 | mohou vydávat obecně závazné vyhlášky | „Zastupitelstva mohou v mezích své působnosti vydávat obecně závazné vyhlášky." | Přímé ústavní zmocnění ÚSC k originární normotvorbě |
+| Čl. 39 | Jen zákon stanoví | „Jen zákon stanoví, které jednání je trestným činem a jaký trest, jakož i jaké jiné újmy na právech nebo majetku, lze za jeho spáchání uložit." | Výhrada zákona pro trestnost a tresty (nullum crimen sine lege) |
+| Čl. 40 odst. 1 | Jen soud rozhoduje | „Jen soud rozhoduje o vině a trestu za trestné činy." | Soudní monopol na rozhodování o vině a trestu |
+
+- *ÚS* [Pl.ÚS 5/01](judikatura/US-Pl-S-5-01.md) — nález 16. 10. 2001; rozlišení originární nařizovací pravomoci vlády a odvozené normotvorby (kotví k Čl. 78)
+  > „Ústava přitom rozlišuje mezi právem vlády vydávat nařízení „k provedení zákona a v jeho mezích" (čl. 78 Ústavy ČR) a mezi právem ministerstev, jiných správních úřadů a orgánů územní samosprávy „na základě a v mezích zákona vydávat právní předpisy, jsou-li k tomu zákonem zmocněny" (čl. 79 odst. 3 Ústavy ČR)"
+
+### Oprávnění a povinnost
+
+Oprávnění a povinnost jsou dvě strany téhož právního vztahu (korelativita): oprávnění jednoho subjektu předpokládá odpovídající povinnost druhého. Listina konstruuje základní práva převážně jako oprávnění jednotlivce — „každý je způsobilý mít práva" (čl. 5) zakládá obecnou právní subjektivitu jako východisko celého katalogu; „každý má právo na náhradu škody" (čl. 36 odst. 3) a „má právo odepřít výpověď" (čl. 37 odst. 1) jsou konkrétními procesními a hmotnými nároky. V Ústavě se oprávnění pojí s postavením ústavních orgánů (suspenzivní veto prezidenta — čl. 50 odst. 1, čl. 62 písm. h)) a s právem územních samosprávných celků na samosprávu (čl. 100 odst. 1), jež je vymahatelné komunální ústavní stížností. Jazykovými indikátory jsou „má právo", „je oprávněn", „je způsobilý".
+
+Povinnost naopak ukládá určité chování a stojí zpravidla na straně veřejné moci (povinnost státu dodržovat mezinárodní právo — čl. 1 odst. 2; lhůtová povinnost vlády požádat o důvěru — čl. 68 odst. 3). Zvláštní povahu má sociální vázanost vlastnictví: „Vlastnictví zavazuje" (čl. 11 odst. 3) formuluje povinnost vlastníka a mez výkonu jeho práva vůči právům druhých a obecným zájmům. Oprávnění soudce „posoudit soulad jiného právního předpisu se zákonem" (čl. 95 odst. 1) je současně projevem vázanosti soudce zákonem — spojuje v sobě oprávnění i povinnost.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| Čl. 5 | je způsobilý mít práva | „Každý je způsobilý mít práva." | Obecná právní subjektivita jako východisko katalogu práv |
+| Čl. 28 | má právo | „Poslanec i senátor má právo odepřít svědectví o skutečnostech, které se dozvěděl v souvislosti s výkonem svého mandátu" | Trvalé privilegium chránící důvěrnost výkonu mandátu |
+| Čl. 50 odst. 1 | má právo vrátit | „Prezident republiky má právo vrátit přijatý zákon s výjimkou zákona ústavního" | Suspenzivní (odkládací) veto prezidenta |
+| Čl. 95 odst. 1 | je oprávněn posoudit soulad | „je oprávněn posoudit soulad jiného právního předpisu se zákonem nebo s takovou mezinárodní smlouvou" | Incidentní (difuzní) přezkum podzákonných předpisů soudcem |
+| Čl. 100 odst. 1 | mají právo na samosprávu | „Územní samosprávné celky jsou územními společenstvími občanů, která mají právo na samosprávu." | Subjektivní ústavně zaručené právo ÚSC na samosprávu |
+| Čl. 36 odst. 3 | má právo na náhradu škody | „Každý má právo na náhradu škody způsobené mu nezákonným rozhodnutím soudu, jiného státního orgánu či orgánu veřejné správy nebo nesprávným úředním postupem." | Nárok na odškodnění vůči státu |
+| Čl. 37 odst. 1 | má právo odepřít výpověď | „Každý má právo odepřít výpověď, jestliže by jí způsobil nebezpečí trestního stíhání sobě nebo osobě blízké." | Zákaz sebeobviňování (nemo tenetur) |
+| Čl. 1 odst. 2 | dodržuje | „Česká republika dodržuje závazky, které pro ni vyplývají z mezinárodního práva" | Ústavní povinnost státu ctít mezinárodní právo (pacta sunt servanda) |
+| Čl. 68 odst. 3 | předstoupí a požádá | „Vláda předstoupí do třiceti dnů po svém jmenování před Poslaneckou sněmovnu a požádá ji o vyslovení důvěry" | Lhůtová povinnost vlády získat legitimitu Sněmovny |
+| Čl. 11 odst. 3 | zavazuje / nesmí být zneužito | „Vlastnictví zavazuje. Nesmí být zneužito na újmu práv druhých anebo v rozporu se zákonem chráněnými obecnými zájmy." | Sociální vázanost vlastnictví jako povinnost vlastníka |
+
+- *ÚS* [Pl.ÚS 34/02](judikatura/US-Pl-S-34-02.md) — nález 5. 2. 2003; místní samospráva jako právo územního společenství občanů (kotví k Čl. 100 odst. 1)
+  > „Ústavní soud považuje místní samosprávu za nezastupitelnou složku rozvoje demokracie. Místní samospráva je výrazem práva a schopnosti místních orgánů, v mezích daných zákonem, v rámci své odpovědnosti a v zájmu místního obyvatelstva regulovat a řídit část veřejn[ých záležitostí]"
+
+### Domněnky a fikce
+
+Domněnky a fikce jsou v ústavním textu užity úsporně, avšak na uzlových bodech ochrany jednotlivce a fungování ústavních orgánů. **Presumpce neviny** (čl. 40 odst. 2 Listiny) je klasickou vyvratitelnou domněnkou: hledí se na obviněného jako na nevinného, dokud jeho vina nebyla vyslovena pravomocným odsuzujícím rozsudkem. Praktickým důsledkem je přenesení důkazního břemene na stát a pravidlo in dubio pro reo — pochybnosti se vykládají ve prospěch obviněného.
+
+**Fikce** naopak spojují s určitou skutečností následek, o němž se ví, že neodpovídá skutečnému stavu; jazykově je nesou obraty „platí, že" a „považuje se za". V legislativním procesu fikce řeší nečinnost a zajišťují jednoznačnost výsledku: nepřehlasuje-li Sněmovna prezidentské veto, „platí, že zákon nebyl přijat" (čl. 50 odst. 2); marné uplynutí tříměsíční lhůty pro souhlas Sněmovny s ústavní žalobou znamená, že „platí, že souhlas nebyl dán" (čl. 65 odst. 3). Přechodné ustanovení čl. 108 užívá fikci ke kontinuitě výkonné moci — vláda fungující k účinnosti Ústavy „se považuje za" vládu jmenovanou podle nové Ústavy. Fikce tak brání zablokování řízení a chrání právní jistotu.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| Čl. 40 odst. 2 | je považován za nevinného | „Každý, proti němuž je vedeno trestní řízení, je považován za nevinného, pokud pravomocným odsuzujícím rozsudkem soudu nebyla jeho vina vyslovena." | Vyvratitelná domněnka neviny; přenos důkazního břemene na stát |
+| Čl. 50 odst. 2 | platí, že | „Jinak platí, že zákon nebyl přijat" | Fikce nepřijetí zákona po neúspěšném přehlasování veta |
+| Čl. 65 odst. 3 | platí, že souhlas nebyl dán | „nevysloví-li Poslanecká sněmovna souhlas do tří měsíců ode dne, kdy o něj Senát požádal, platí, že souhlas nebyl dán" | Fikce neudělení souhlasu při marném uplynutí lhůty |
+| Čl. 108 | se považuje za | „Vláda České republiky jmenovaná po volbách v roce 1992 a vykonávající svou funkci ke dni účinnosti Ústavy se považuje za vládu jmenovanou podle této Ústavy." | Fikce zajišťující kontinuitu výkonné moci |
+
+### Modality v systému předpisu — kombinace v klíčových institutech
+
+Modality se v ústavním textu nevyskytují izolovaně, nýbrž se v jednotlivých institutech vrství a vzájemně podmiňují.
+
+**Hierarchie normotvorby a výhrada zákona.** Systém pramenů práva je vystavěn z kombinace zmocnění a zákazu: zmocnění vlády vydávat nařízení „k provedení zákona a v jeho mezích" (čl. 78) je limitováno zásadou, že povinnosti smějí být ukládány jen zákonem, resp. na základě zákonného zmocnění. Ústavní soud tuto vazbu vyjádřil jako pravidlo, že podzákonná úprava potřebuje výslovné zmocnění zákona.
+
+- *ÚS* [Pl.ÚS 3/2000](judikatura/US-Pl-S-3-2000.md) — nález 21. 6. 2000; výhrada zákona a meze podzákonné normotvorby (kotví k Čl. 78 / výhrada zákona)
+  > „povinnosti lze stanovit pouze na základě zákona, v jeho mezích a v případě podzákonných právních předpisů pouze na základě výslovného zákonného zmocnění"
+
+**Územní samospráva.** Právo na samosprávu (oprávnění, čl. 100 odst. 1) se pojí se zmocněním zastupitelstev vydávat obecně závazné vyhlášky (čl. 104 odst. 3), jež je zmocněním přímým a nepotřebuje další zákonný podklad, a se zákazem státních zásahů nad rámec ochrany zákona (čl. 101 odst. 4). Ústavní soud přímé zmocnění obcí opakovaně potvrdil.
+
+- *ÚS* [Pl.ÚS 45/06](judikatura/US-Pl-S-45-06.md) — nález 11. 12. 2007; přímé ústavní zmocnění obcí k vydávání obecně závazných vyhlášek (kotví k Čl. 104 odst. 3)
+  > „Ústavní soud konstatuje, že ustanovení čl. 104 odst. 3 Ústavy je nutno nadále interpretovat v linii dosavadních nálezů Ústavního soudu tak, že obce jsou přímo tímto ustanovením Ústavy zmocněny tvořit právo ve formě vydávání obecně závazných vyhlášek."
+
+**Soudní kontrola ústavnosti.** Vázanost soudce zákonem se prolíná s jeho oprávněním posoudit soulad podzákonného předpisu se zákonem (čl. 95 odst. 1) a s příkazem předložit věc Ústavnímu soudu při pochybnosti o ústavnosti zákona; erga omnes závaznost nálezů (čl. 89 odst. 2) pak celý systém uzavírá jako vynutitelný.
+
+- *ÚS* [Pl.ÚS 35/08](judikatura/US-Pl-S-35-08.md) — nález 7. 4. 2009; smysl a meze konkrétní (incidentní) kontroly norem (kotví k Čl. 95)
+  > „Smyslem konkrétní kontroly norem dle čl. 95 odst. 2 Ústavy je soudní kontrola ústavnosti zákona, resp. jeho jednotlivého ustanovení, jehož má být obecným soudem použito při projednání a rozhodnutí určité konkrétní věci."
+
+**Přenos pravomocí a materiální jádro.** Kombinace zmocnění (čl. 87 odst. 2 — preventivní přezkum smluv, čl. 10a — přenos pravomocí na mezinárodní organizaci) a zákazu (čl. 9 odst. 2 — nezměnitelné jádro) vymezuje ústavní limity evropské integrace: přenesené pravomoci lze vykonávat jen způsobem slučitelným se základy státní suverenity a s materiálním ohniskem Ústavy.
+
+- *ÚS* [Pl.ÚS 19/08](judikatura/US-Pl-S-19-08.md) — nález 26. 11. 2008; Lisabonská smlouva, podmíněnost přenosu pravomocí (kotví k Čl. 10a / Čl. 87 odst. 2)
+  > „propůjčení části pravomocí České republiky orgánům ES je propůjčením podmíněným a může trvat potud, pokud jsou tyto pravomoci vykonávány těmito orgány způsobem slučitelným s uchováním základů státní suverenity České republiky a způsobem, jenž neohrožuje samu podstatu materiálního právního státu"
+
+### Přehledová tabulka — modalita, typické výrazy, reprezentativní ustanovení
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+|---|---|---|
+| Příkaz | je povinen; musí; použije se; vyžaduje; se vyhlašuje vždy; se konají; svolá | Čl. 8 odst. 3; Čl. 10; Čl. 27 odst. 5; Čl. 63 odst. 3; Čl. 89 odst. 2; Čl. 96 odst. 2; Čl. 102 odst. 2; Čl. 107 odst. 2 |
+| Zákaz | nikdo nesmí; nelze; je nepřípustná; se nepřipouští; jen… ; nesmí nikdo | Čl. 2 odst. 4; Čl. 6 odst. 3; Čl. 7 odst. 2; Čl. 9 odst. 2; Čl. 65 odst. 1; Čl. 82 odst. 1; Čl. 100 odst. 3; Čl. 101 odst. 4; Čl. 104 odst. 1; Čl. 105 |
+| Dovolení | může; je možné; je přípustná jen; lze… pouze; mohou | Čl. 2 odst. 2; Čl. 11 odst. 4; Čl. 12 odst. 2; Čl. 33 odst. 3; Čl. 65 odst. 2; Čl. 98 odst. 1; Čl. 101 odst. 3 |
+| Zmocnění | stanoví zákon; rozhoduje; je oprávněna vydávat; jmenuje; mohou vydávat; jen zákon stanoví; jen soud rozhoduje | Čl. 12 odst. 1; Čl. 39; Čl. 40 odst. 1; Čl. 43 odst. 1; Čl. 78; Čl. 87 odst. 2; Čl. 97 odst. 2; Čl. 104 odst. 3 |
+| Oprávnění a povinnost | má právo; je oprávněn; je způsobilý; je povinen; dodržuje; zavazuje | Čl. 1 odst. 2; Čl. 5; Čl. 11 odst. 3; Čl. 28; Čl. 36 odst. 3; Čl. 37 odst. 1; Čl. 50 odst. 1; Čl. 68 odst. 3; Čl. 95 odst. 1; Čl. 100 odst. 1 |
+| Domněnky a fikce | je považován za; platí, že; se považuje za | Čl. 40 odst. 2; Čl. 50 odst. 2; Čl. 65 odst. 3; Čl. 108 |
