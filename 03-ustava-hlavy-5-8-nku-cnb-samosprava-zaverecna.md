@@ -72,6 +72,56 @@ NKÚ je nezávislý orgán *sui generis* externí kontroly státního majetku a 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=56d38d89a791b271203f generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 97
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Nejvyšší kontrolní úřad je nezávislý orgán. Vykonává kontrolu hospodaření se státním majetkem a plnění státního rozpočtu.
+>
+> (2) Prezidenta a viceprezidenta Nejvyššího kontrolního úřadu jmenuje prezident republiky na návrh Poslanecké sněmovny.
+>
+> (3) Postavení, působnost, organizační strukturu a další podrobnosti stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=56d38d89a791b271203f -->
+
 ## Hlava šestá — Česká národní banka
 
 ### Čl. 98 — Česká národní banka
@@ -147,6 +197,54 @@ Hlava šestá obsahuje rovněž pouze jediný článek a — podobně jako u NK�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=07ac7424894ae5d68b55 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 98
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Česká národní banka je ústřední bankou státu. Hlavním cílem její činnosti je péče o cenovou stabilitu; do její činnosti lze zasahovat pouze na základě zákona.
+>
+> (2) Postavení, působnost a další podrobnosti stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=07ac7424894ae5d68b55 -->
+
 ## Hlava sedmá — Územní samospráva
 
 Hlava sedmá obsahuje ústavní základy územní samosprávy v České republice. V kontextu Čl. 8 (zakotvení samosprávy mezi základní ústavní principy) tvoří **ústavněprávní rámec dvojstupňové územní samosprávy**: nižší stupeň tvoří **obce** (základní územní samosprávné celky), vyšší stupeň **kraje** (vyšší územní samosprávné celky). Pro správné pochopení je nutno připomenout, že **Čl. 103** Ústavy byl **vypuštěn ústavním zákonem č. 347/1997 Sb.**, o vytvoření vyšších územních samosprávných celků; v platném konsolidovaném textu proto Čl. 103 chybí a po Čl. 102 následuje Čl. 104.
@@ -199,6 +297,52 @@ Tento článek je výsledkem **ústavního zákona č. 347/1997 Sb.**, který s 
 - [ ] Není opomenuto zvláštní postavení hl. m. Prahy jako obce i kraje?
 
 **Typicky rozhodné důkazy / podklady:** usnesení dotčených zastupitelstev, mapové a demografické podklady, znění navrhovaného ústavního zákona, zákony č. 128/2000 Sb., 129/2000 Sb., 131/2000 Sb.
+
+
+<!-- LEGAL-REVISION:BEGIN id=dbe18930844704c1536b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 99
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Česká republika se člení na obce, které jsou základními územními samosprávnými celky, a kraje, které jsou vyššími územními samosprávnými celky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=dbe18930844704c1536b -->
 
 ### Čl. 100 — Pojem a podstata územní samosprávy
 
@@ -266,6 +410,56 @@ Tento článek je výsledkem **ústavního zákona č. 347/1997 Sb.**, který s 
 - [ ] Je k dispozici prostředek ochrany (komunální ústavní stížnost dle Čl. 87 odst. 1 písm. c)?
 
 **Typicky rozhodné důkazy / podklady:** text OZV, podklady o místních poměrech a dopadech regulace, správní spis dozorového orgánu, nálezy Pl. ÚS 34/02 a II. ÚS 2335/12.
+
+
+<!-- LEGAL-REVISION:BEGIN id=e1b3858b943e8d9c5e02 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 100
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Územní samosprávné celky jsou územními společenstvími občanů, která mají právo na samosprávu. Zákon stanoví, kdy jsou správními obvody.
+>
+> (2) Obec je vždy součástí vyššího územního samosprávného celku.
+>
+> (3) Vytvořit nebo zrušit vyšší územní samosprávný celek lze jen ústavním zákonem.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e1b3858b943e8d9c5e02 -->
 
 ### Čl. 101 — Orgány samosprávy a postavení ÚSC
 
@@ -336,6 +530,58 @@ V obcích se obvykle setkáváme s následující strukturou: **zastupitelstvo o
 
 **Typicky rozhodné důkazy / podklady:** kupní/dispoziční smlouva, znalecký posudek o obvyklé ceně, doklady o zveřejnění záměru, zápis a usnesení zastupitelstva, správní spis dozorového orgánu, nálezy IV. ÚS 331/02 a III. ÚS 1669/11.
 
+
+<!-- LEGAL-REVISION:BEGIN id=18c90cbcb4887d5bcac6 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 101
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Obec je samostatně spravována zastupitelstvem.
+>
+> (2) Vyšší územní samosprávný celek je samostatně spravován zastupitelstvem.
+>
+> (3) Územní samosprávné celky jsou veřejnoprávními korporacemi, které mohou mít vlastní majetek a hospodaří podle vlastního rozpočtu.
+>
+> (4) Stát může zasahovat do činnosti územních samosprávných celků, jen vyžaduje-li to ochrana zákona, a jen způsobem stanoveným zákonem.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=18c90cbcb4887d5bcac6 -->
+
 ### Čl. 102 — Volby do zastupitelstev
 
 > **Čl. 102**
@@ -404,6 +650,56 @@ Volby do zastupitelstev se řídí zásadami všeobecnosti, rovnosti, přímosti
 
 **Typicky rozhodné důkazy / podklady:** doklad o pobytu/občanství voliče, zápisy a protokoly okrskových komisí, dokumentace volební místnosti, výsledkové listiny, návrh dle § 90 s. ř. s., nález Pl. ÚS 6/11.
 
+
+<!-- LEGAL-REVISION:BEGIN id=4bd45e1f0592cad47a93 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 102
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Členové zastupitelstev jsou voleni tajným hlasováním na základě všeobecného, rovného a přímého volebního práva.
+>
+> (2) Volební období zastupitelstev je čtyřleté. Volby do zastupitelstev se konají v prvním celém týdnu měsíce října roku, v němž volební období uplyne.
+>
+> (3) Další podmínky výkonu volebního práva, podmínky konání voleb před uplynutím volebního období, organizaci voleb a rozsah soudního přezkumu stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4bd45e1f0592cad47a93 -->
+
 ### Čl. 104 — Působnost zastupitelstev a obecně závazné vyhlášky
 
 > **Čl. 104**
@@ -471,6 +767,56 @@ Obce a kraje jsou přímo Čl. 104 odst. 3 zmocněny vydávat OZV v samostatné 
 
 **Typicky rozhodné důkazy / podklady:** text OZV a její odůvodnění, podklady o místních poměrech (záznamy přestupků, stížnosti), srovnání méně omezujících nástrojů, § 10 a § 35 zákona o obcích, nálezy Pl. ÚS 45/06 a Pl. ÚS 28/09.
 
+
+<!-- LEGAL-REVISION:BEGIN id=f6813dec208a4f3c0f0c generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 104
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Působnost zastupitelstev může být stanovena jen zákonem.
+>
+> (2) Zastupitelstvo obce rozhoduje ve věcech samosprávy, pokud nejsou zákonem svěřeny zastupitelstvu vyššího územního samosprávného celku.
+>
+> (3) Zastupitelstva mohou v mezích své působnosti vydávat obecně závazné vyhlášky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f6813dec208a4f3c0f0c -->
+
 ### Čl. 105 — Přenesená působnost
 
 > **Čl. 105**
@@ -533,6 +879,52 @@ Přenesená působnost (výkon státní správy) může být orgánům samosprá
 **Typicky rozhodné důkazy / podklady:** správní rozhodnutí a spis, usnesení zastupitelstva, organizační řád úřadu, zvláštní zákon zakládající přenesenou působnost, § 61 a násl. zákona o obcích.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=e91a82725ce164aad3aa generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 105
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Výkon státní správy lze svěřit orgánům samosprávy jen tehdy, stanoví-li to zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e91a82725ce164aad3aa -->
 
 ## Hlava osmá — Přechodná a závěrečná ustanovení
 
@@ -601,6 +993,58 @@ Z dnešního pohledu je Čl. 106 obsoletní — všechny jeho účinky byly konz
 
 **Typicky rozhodné důkazy / podklady:** sbírkové znění dotčeného zákona a doklad o době jeho přijetí, znění Ústavy z roku 1993, doklad o datu ustavení Senátu (1996).
 
+
+<!-- LEGAL-REVISION:BEGIN id=45ee4621a4e419de8721 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 106
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Dnem účinnosti této Ústavy se Česká národní rada stává Poslaneckou sněmovnou, jejíž volební období skončí dnem 6. června 1996.
+>
+> (2) Do doby zvolení Senátu podle Ústavy vykonává funkce Senátu Prozatímní Senát. Prozatímní Senát se ustaví způsobem, který stanoví ústavní zákon. Do nabytí účinnosti tohoto zákona vykonává funkce Senátu Poslanecká sněmovna.
+>
+> (3) Poslaneckou sněmovnu nelze rozpustit, dokud vykonává funkci Senátu podle odstavce 2.
+>
+> (4) Do přijetí zákonů o jednacím řádu komor se postupuje v jednotlivých komorách podle jednacího řádu České národní rady.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=45ee4621a4e419de8721 -->
+
 ### Čl. 107 — První volby do Senátu
 
 > **Čl. 107**
@@ -650,6 +1094,54 @@ Odst. 2 obsahuje **fallback klauzuli** pro případ, že by prezident republiky 
 
 **Typicky rozhodné důkazy / podklady:** protokol o losování třetin, zákon č. 247/1995 Sb., doklad o datu voleb a svolání zasedání Senátu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=8eaefc1c88e5ee235da0 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 107
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Zákon o volbách do Senátu stanoví, jakým způsobem se při prvních volbách do Senátu určí třetina senátorů, jejichž volební období bude dvouleté, a třetina senátorů, jejichž volební období bude čtyřleté.
+>
+> (2) Zasedání Senátu svolá prezident republiky tak, aby bylo zahájeno nejpozději třicátý den po dni voleb; neučiní-li tak, sejde se Senát třicátý den po dni voleb.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8eaefc1c88e5ee235da0 -->
+
 ### Čl. 108 — Vláda jmenovaná před účinností Ústavy
 
 > **Čl. 108**
@@ -694,6 +1186,52 @@ Odst. 2 obsahuje **fallback klauzuli** pro případ, že by prezident republiky 
 - [ ] Nejde o pozdější vládu, na niž se vztahuje standardní režim (Čl. 68 a násl.)?
 
 **Typicky rozhodné důkazy / podklady:** jmenovací akt vlády z roku 1992, doklad o výkonu funkce k 1. 1. 1993, sbírkové znění posuzovaného aktu.
+
+
+<!-- LEGAL-REVISION:BEGIN id=e0bd27def40c710a6d12 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 108
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Vláda České republiky jmenovaná po volbách v roce 1992 a vykonávající svou funkci ke dni účinnosti Ústavy se považuje za vládu jmenovanou podle této Ústavy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e0bd27def40c710a6d12 -->
 
 ### Čl. 109 — Prokuratura a státní zastupitelství
 
@@ -740,6 +1278,52 @@ Odst. 2 obsahuje **fallback klauzuli** pro případ, že by prezident republiky 
 
 **Typicky rozhodné důkazy / podklady:** procesní (trestní) spis s datovanými úkony, znění Čl. 80 a Čl. 109 Ústavy, zákon č. 283/1993 Sb.
 
+
+<!-- LEGAL-REVISION:BEGIN id=281bb78d1ee85ed2c57d generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 109
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Do doby zřízení státního zastupitelství vykonává jeho funkce prokuratura České republiky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=281bb78d1ee85ed2c57d -->
+
 ### Čl. 110 — Vojenské soudy
 
 > **Čl. 110**
@@ -785,6 +1369,52 @@ Vojenské soudy, jakožto specializované soudy pro vojenské trestné činy a d
 
 **Typicky rozhodné důkazy / podklady:** soudní spis a doklad o datu napadení věci, zákon č. 17/1993 Sb. o zrušení vojenských soudů, předpisy o příslušnosti obecných soudů a rozvrh práce.
 
+
+<!-- LEGAL-REVISION:BEGIN id=f187db625b6b2c1c3909 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 110
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Do 31. prosince 1993 tvoří soustavu soudů též vojenské soudy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f187db625b6b2c1c3909 -->
+
 ### Čl. 111 — Soudcovské funkce
 
 > **Čl. 111**
@@ -829,6 +1459,52 @@ Obdoba Čl. 108 pro soudce. Bez tohoto ustanovení by žádný z tehdejších so
 - [ ] Není zaměňována fikce kontinuity (Čl. 111) s požadavkem nového jmenování/slibu?
 
 **Typicky rozhodné důkazy / podklady:** jmenovací dekret soudce, doklad o výkonu funkce k 1. 1. 1993, napadené rozhodnutí, znění Čl. 93 a Čl. 111 Ústavy.
+
+
+<!-- LEGAL-REVISION:BEGIN id=2151ee4bd8ec407a3dcf generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 111
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Soudci všech soudů České republiky vykonávající funkci soudce ke dni nabytí účinnosti této Ústavy se považují za soudce jmenované podle Ústavy České republiky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2151ee4bd8ec407a3dcf -->
 
 ### Čl. 112 — Ústavní pořádek České republiky
 
@@ -906,6 +1582,56 @@ Obdoba Čl. 108 pro soudce. Bez tohoto ustanovení by žádný z tehdejších so
 
 **Typicky rozhodné důkazy / podklady:** znění posuzovaného (ústavního) zákona a jeho derivace, sbírkové údaje o zařazení do skupin Čl. 112, nálezy Pl. ÚS 19/93, Pl. ÚS 27/09 (Melčák), Pl. ÚS 84/06, I. ÚS 2486/13.
 
+
+<!-- LEGAL-REVISION:BEGIN id=d6923caafc8a0350a244 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 112
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Ústavní pořádek České republiky tvoří tato Ústava, [[Listina základních práv a svobod|Listina základních práv a svobod]], ústavní zákony přijaté podle této Ústavy a ústavní zákony Národního shromáždění Československé republiky, Federálního shromáždění Československé socialistické republiky a České národní rady upravující státní hranice České republiky a ústavní zákony České národní rady přijaté po 6. červnu 1992.
+>
+> (2) Zrušují se dosavadní Ústava, ústavní zákon [[o československé federaci|o československé federaci]], ústavní zákony, které je měnily a doplňovaly, a [[ústavní zákon České národní rady č. 67/1990 Sb., o státních symbolech České republiky|ústavní zákon České národní rady č. 67/1990 Sb., o státních symbolech České republiky]].
+>
+> (3) Ostatní ústavní zákony platné na území České republiky ke dni účinnosti této Ústavy mají sílu zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d6923caafc8a0350a244 -->
+
 ### Čl. 113 — Účinnost
 
 > **Čl. 113**
@@ -955,6 +1681,52 @@ Pod textem následují podpisy předsedy České národní rady **Milana Uhdeho*
 **Typicky rozhodné důkazy / podklady:** doklad o datu sporné právní skutečnosti, znění Čl. 113 a datum přijetí Ústavy, předpisy účinné v rozhodné době, ústavní zákon č. 4/1993 Sb.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=976fc11d2db6d3b3b382 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 113
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Tato Ústava nabývá účinnosti dnem 1. ledna 1993.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=976fc11d2db6d3b3b382 -->
 
 ## Závěrečné poznámky
 

@@ -61,6 +61,56 @@ Hlava třetí upravuje dva ústřední orgány výkonné moci — **prezidenta r
 
 **Typicky rozhodné důkazy / podklady:** text sporného aktu, doklad o kontrasignaci, dokumentace, zda úkon spadá do výkonu funkce, časové údaje o trvání funkce.
 
+
+<!-- LEGAL-REVISION:BEGIN id=54ebf43d7f2385ad05a5 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 54
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Prezident republiky je hlavou státu.
+>
+> (2) Prezident republiky je volen v přímých volbách.
+>
+> (3) Prezident republiky není z výkonu své funkce odpovědný.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=54ebf43d7f2385ad05a5 -->
+
 ### Čl. 55 — Slib a funkční období
 
 > ***Čl. 55***
@@ -103,6 +153,52 @@ Funkce prezidenta vzniká složením slibu, nikoli vyhlášením výsledku volby
 - [ ] Je pokryto případné mezidobí podle Čl. 66?
 
 **Typicky rozhodné důkazy / podklady:** zápis o složení slibu, vyhlášení výsledků volby, datace konce předchozího mandátu.
+
+
+<!-- LEGAL-REVISION:BEGIN id=63afb47b79a853035eea generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 55
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Prezident republiky se ujímá úřadu složením slibu. Volební období prezidenta republiky trvá pět let a začíná dnem složení slibu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=63afb47b79a853035eea -->
 
 ### Čl. 56 — Volba prezidenta republiky
 
@@ -170,6 +266,68 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 
 **Typicky rozhodné důkazy / podklady:** petiční archy, protokol o kontrole podpisů, výpočet chybovosti, rozhodnutí o registraci/odmítnutí, vyhlášení volby předsedou Senátu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=6158cc2403ee921ca371 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 56
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Volba prezidenta republiky se koná tajným hlasováním na základě všeobecného, rovného a přímého volebního práva.
+>
+> (2) Prezidentem republiky je zvolen kandidát, který obdržel nadpoloviční většinu platných hlasů oprávněných voličů. Není-li takový kandidát, koná se za čtrnáct dnů po začátku prvního kola volby druhé kolo volby, do kterého postupují dva nejúspěšnější kandidáti z prvního kola volby. Při rovnosti hlasů postupují do druhého kola volby všichni kandidáti, kteří v prvním kole volby získali nejvyšší počet platných hlasů oprávněných voličů, a nejsou-li takoví kandidáti alespoň dva, postupují i kandidáti, kteří obdrželi druhý nejvyšší počet platných hlasů oprávněných voličů.
+>
+> (3) Prezidentem republiky je zvolen kandidát, který obdržel ve druhém kole volby nejvyšší počet platných hlasů oprávněných voličů. Je-li takových kandidátů více, prezident republiky není zvolen a do deseti dnů se vyhlásí nová volba prezidenta republiky.
+>
+> (4) Pokud kandidát, který postoupil do druhého kola volby, přestane být volitelný za prezidenta republiky před druhým kolem volby anebo se práva kandidovat vzdá, postupuje do druhého kola volby kandidát, který v prvním kole volby získal další nejvyšší počet platných hlasů oprávněných voličů. Druhé kolo volby se koná i tehdy, účastní-li se ho pouze jeden kandidát.
+>
+> (5) Navrhovat kandidáta je oprávněn každý občan České republiky, který dosáhl věku 18 let, podpoří-li jeho návrh petice podepsaná nejméně 50 000 občany České republiky oprávněnými volit prezidenta republiky. Navrhovat kandidáta je oprávněno nejméně dvacet poslanců nebo nejméně deset senátorů.
+>
+> (6) Právo volit má každý občan České republiky, který dosáhl věku 18 let.
+>
+> (7) Volba prezidenta republiky se koná v posledních šedesáti dnech volebního období úřadujícího prezidenta republiky, nejpozději však třicet dnů před uplynutím volebního období úřadujícího prezidenta republiky. Uvolní-li se úřad prezidenta republiky, koná se volba prezidenta republiky do devadesáti dnů.
+>
+> (8) Volbu prezidenta republiky vyhlašuje předseda Senátu nejpozději devadesát dnů před jejím konáním. Uvolní-li se úřad prezidenta republiky, vyhlásí předseda Senátu volbu prezidenta republiky nejpozději do deseti dnů poté a zároveň nejpozději osmdesát dnů před jejím konáním.
+>
+> (9) Není-li funkce předsedy Senátu obsazena, vyhlašuje volbu prezidenta republiky předseda Poslanecké sněmovny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6158cc2403ee921ca371 -->
+
 ### Čl. 57 — Volitelnost prezidenta a omezení mandátů
 
 > ***Čl. 57***
@@ -215,6 +373,54 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 
 **Typicky rozhodné důkazy / podklady:** doklad o věku a státním občanství, doklad o svéprávnosti, přehled předchozích funkčních období.
 
+
+<!-- LEGAL-REVISION:BEGIN id=1a9812ba951b148a50b9 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 57
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Prezidentem republiky může být zvolen občan, který je volitelný do Senátu.
+>
+> (2) Nikdo nemůže být zvolen více než dvakrát za sebou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1a9812ba951b148a50b9 -->
+
 ### Čl. 58 — Zákonný odkaz na volební zákon
 
 > ***Čl. 58***
@@ -257,6 +463,52 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 - [ ] Je zachován soudní přezkum (NSS) předpokládaný Ústavou?
 
 **Typicky rozhodné důkazy / podklady:** text a důvodová zpráva zákona č. 275/2012 Sb., ústavní rámec Čl. 56–57.
+
+
+<!-- LEGAL-REVISION:BEGIN id=2ff7900e9c10c3b320be generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 58
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Další podmínky výkonu volebního práva při volbě prezidenta republiky, jakož i podrobnosti navrhování kandidátů na funkci prezidenta republiky, vyhlašování a provádění volby prezidenta republiky a vyhlašování jejího výsledku a soudní přezkum stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2ff7900e9c10c3b320be -->
 
 ### Čl. 59 — Slib prezidenta
 
@@ -303,6 +555,54 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 
 **Typicky rozhodné důkazy / podklady:** zápis o společné schůzi komor, doslovné znění proneseného slibu, doklad o osobě přijímající slib.
 
+
+<!-- LEGAL-REVISION:BEGIN id=57b6d23802a509bc86e9 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 59
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Prezident republiky složí slib do rukou předsedy Senátu na společné schůzi obou komor.
+>
+> (2) Slib prezidenta republiky zní: „Slibuji věrnost České republice. Slibuji, že budu zachovávat její Ústavu a zákony. Slibuji na svou čest, že svůj úřad budu zastávat v zájmu všeho lidu a podle svého nejlepšího vědomí a svědomí.“.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=57b6d23802a509bc86e9 -->
+
 ### Čl. 60 — Důsledky odmítnutí slibu
 
 > ***Čl. 60***
@@ -346,6 +646,52 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 
 **Typicky rozhodné důkazy / podklady:** stenozáznam a zápis ze společné schůze, přesné znění proneseného textu a všech doprovodných prohlášení.
 
+
+<!-- LEGAL-REVISION:BEGIN id=e9acca2096ecfca9996e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 60
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Odmítne-li prezident republiky složit slib nebo složí-li slib s výhradou, hledí se na něho, jako by nebyl zvolen.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e9acca2096ecfca9996e -->
+
 ### Čl. 61 — Abdikace
 
 > ***Čl. 61***
@@ -388,6 +734,52 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 - [ ] Byl aktivován mechanismus Čl. 66 a vyhlášena nová volba?
 
 **Typicky rozhodné důkazy / podklady:** písemné prohlášení o abdikaci, doklad o jeho převzetí předsedou Senátu, datace.
+
+
+<!-- LEGAL-REVISION:BEGIN id=3d2de0e9cb1aafcd962b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 61
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Prezident republiky se může vzdát svého úřadu do rukou předsedy Senátu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3d2de0e9cb1aafcd962b -->
 
 ### Čl. 62 — Pravomoci prezidenta bez kontrasignace
 
@@ -471,6 +863,74 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 - [ ] Není namístě spíše politické řešení (důvěra/nedůvěra) než soudní?
 
 **Typicky rozhodné důkazy / podklady:** návrh premiéra, doklady o důvodech odmítnutí, text vráceného zákona, akt milosti/jmenování, časové údaje.
+
+
+<!-- LEGAL-REVISION:BEGIN id=92815482563907ca8d71 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 62
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Prezident republiky
+>
+> - a) jmenuje a odvolává předsedu a další členy vlády a přijímá jejich demisi, odvolává vládu a přijímá její demisi,
+>
+> - b) svolává zasedání Poslanecké sněmovny,
+>
+> - c) rozpouští Poslaneckou sněmovnu,
+>
+> - d) pověřuje vládu, jejíž demisi přijal nebo kterou odvolal, vykonáváním jejích funkcí prozatímně až do jmenování nové vlády,
+>
+> - e) jmenuje soudce Ústavního soudu, jeho předsedu a místopředsedy,
+>
+> - f) jmenuje ze soudců předsedu a místopředsedy Nejvyššího soudu,
+>
+> - g) odpouští a zmírňuje tresty uložené soudem a zahlazuje odsouzení,
+>
+> - h) má právo vrátit Parlamentu přijatý zákon s výjimkou zákona ústavního,
+>
+> - i) podepisuje zákony,
+>
+> - j) jmenuje prezidenta a viceprezidenta Nejvyššího kontrolního úřadu,
+>
+> - k) jmenuje členy Bankovní rady České národní banky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=92815482563907ca8d71 -->
 
 ### Čl. 63 — Pravomoci prezidenta s kontrasignací
 
@@ -560,6 +1020,80 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 
 **Typicky rozhodné důkazy / podklady:** text aktu s podpisy prezidenta a kontrasignujícího člena vlády, doklad o souhlasu Parlamentu (u smluv), dokumentace odpovědnosti vlády.
 
+
+<!-- LEGAL-REVISION:BEGIN id=0be0c32b706ee67bf3d4 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 63
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Prezident republiky dále
+>
+> - a) zastupuje stát navenek,
+>
+> - b) sjednává a ratifikuje mezinárodní smlouvy; sjednávání mezinárodních smluv může přenést na vládu nebo s jejím souhlasem na její jednotlivé členy,
+>
+> - c) je vrchním velitelem ozbrojených sil,
+>
+> - d) přijímá vedoucí zastupitelských misí,
+>
+> - e) pověřuje a odvolává vedoucí zastupitelských misí,
+>
+> - f) vyhlašuje volby do Poslanecké sněmovny a do Senátu,
+>
+> - g) jmenuje a povyšuje generály,
+>
+> - h) propůjčuje a uděluje státní vyznamenání, nezmocní-li k tomu jiný orgán,
+>
+> - i) jmenuje soudce,
+>
+> - j) nařizuje, aby se trestní řízení nezahajovalo, a bylo-li zahájeno, aby se v něm nepokračovalo,
+>
+> - k) má právo udělovat amnestii.
+>
+> (2) Prezidentovi republiky přísluší vykonávat i pravomoci, které nejsou výslovně v ústavním zákoně uvedeny, stanoví-li tak zákon.
+>
+> (3) Rozhodnutí prezidenta republiky vydané podle odstavců 1 a [[#§ 2|2]] vyžaduje ke své platnosti spolupodpis předsedy vlády nebo jím pověřeného člena vlády.
+>
+> (4) Za rozhodnutí prezidenta republiky, které vyžaduje spolupodpis předsedy vlády nebo jím pověřeného člena vlády, odpovídá vláda.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0be0c32b706ee67bf3d4 -->
+
 ### Čl. 64 — Procesní práva prezidenta
 
 > ***Čl. 64***
@@ -604,6 +1138,54 @@ Odstavec 6 stanoví **aktivní volební právo** — od 18 let; pasivní právo 
 - [ ] Respektuje se výkonná rezerva vlády (Čl. 67 odst. 1)?
 
 **Typicky rozhodné důkazy / podklady:** zápisy ze schůzí komor/výborů a vlády, žádost prezidenta o slovo či zprávu, dokumentace odpovědi vlády.
+
+
+<!-- LEGAL-REVISION:BEGIN id=d94ca9f0b307409b217e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 64
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Prezident republiky má právo účastnit se schůzí obou komor Parlamentu, jejich výborů a komisí. Udělí se mu slovo, kdykoliv o to požádá.
+>
+> (2) Prezident republiky má právo účastnit se schůzí vlády, vyžádat si od vlády a jejích členů zprávy a projednávat s vládou nebo s jejími členy otázky, které patří do jejich působnosti.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d94ca9f0b307409b217e -->
 
 ### Čl. 65 — Imunita prezidenta a velezrada
 
@@ -659,6 +1241,56 @@ V praxi byla podána ústavní žaloba proti prezidentu **Václavu Klausovi** v 
 
 **Typicky rozhodné důkazy / podklady:** usnesení Senátu a souhlas PS, doklad o lhůtách, datace a kvalifikace skutku, doklady o stavění promlčení.
 
+
+<!-- LEGAL-REVISION:BEGIN id=ac9ee981cb608673f2bb generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 65
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Prezidenta republiky nelze po dobu výkonu jeho funkce zadržet, trestně stíhat ani stíhat pro přestupek nebo jiný správní delikt.
+>
+> (2) Senát může se souhlasem Poslanecké sněmovny podat ústavní žalobu proti prezidentu republiky k Ústavnímu soudu, a to pro velezradu nebo pro hrubé porušení Ústavy nebo jiné součásti ústavního pořádku; velezradou se rozumí jednání prezidenta republiky směřující proti svrchovanosti a celistvosti republiky, jakož i proti jejímu demokratickému řádu. Ústavní soud může na základě ústavní žaloby Senátu rozhodnout o tom, že prezident republiky ztrácí prezidentský úřad a způsobilost jej znovu nabýt.
+>
+> (3) K přijetí návrhu ústavní žaloby Senátem je třeba souhlasu třípětinové většiny přítomných senátorů. K přijetí souhlasu Poslanecké sněmovny s podáním ústavní žaloby je třeba souhlasu třípětinové většiny všech poslanců; nevysloví-li Poslanecká sněmovna souhlas do tří měsíců ode dne, kdy o něj Senát požádal, platí, že souhlas nebyl dán.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ac9ee981cb608673f2bb -->
+
 ### Čl. 66 — Zastupování při uvolnění úřadu
 
 > ***Čl. 66***
@@ -705,6 +1337,52 @@ Klíčová praktická aplikace: zastupování prezidenta **Václava Havla** v ob
 - [ ] Je PS rozpuštěna (aktivace role předsedy Senátu)?
 
 **Typicky rozhodné důkazy / podklady:** usnesení obou komor o nezpůsobilosti, doklad o uvolnění úřadu, přehled vykonávaných úkonů a jejich přiřazení dle Čl. 66.
+
+
+<!-- LEGAL-REVISION:BEGIN id=a3262a16ea204c3e8c0b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 66
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Uvolní-li se úřad prezidenta republiky a nový prezident republiky ještě není zvolen nebo nesložil slib, rovněž nemůže-li prezident republiky svůj úřad ze závažných důvodů vykonávat a usnese-li se na tom Poslanecká sněmovna a Senát, přísluší výkon funkcí podle čl. 63 odst. 1 písm. a) až e) a h) až k) a čl. 63 odst. 2 předsedovi vlády. Předsedovi Poslanecké sněmovny přísluší v době, kdy předseda vlády vykonává vymezené funkce prezidenta republiky výkon funkcí prezidenta republiky podle čl. 62 písm. a) až e) a k) a dále čl. 63 odst. 1 písm. f), jde-li o vyhlášení voleb do Senátu; uvolní-li se úřad prezidenta republiky v době, kdy je Poslanecká sněmovna rozpuštěna, přísluší výkon těchto funkcí předsedovi Senátu, kterému též přísluší v době, kdy předseda vlády vykonává vymezené funkce prezidenta republiky, výkon funkce prezidenta republiky podle čl. 63 odst. 1 písm. f), jde-li o vyhlášení voleb do Poslanecké sněmovny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: Čl. 63, Čl. 62
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a3262a16ea204c3e8c0b -->
 
 ### Vláda
 
@@ -754,6 +1432,54 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 - [ ] Odpovídá složení vlády kompetenčnímu zákonu?
 
 **Typicky rozhodné důkazy / podklady:** programové prohlášení vlády, kompetenční zákon, dokumentace sporných pokynů prezidenta.
+
+
+<!-- LEGAL-REVISION:BEGIN id=8832e3e93ab3dc9c5bae generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 67
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Vláda je vrcholným orgánem výkonné moci.
+>
+> (2) Vláda se skládá z předsedy vlády, místopředsedů vlády a ministrů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8832e3e93ab3dc9c5bae -->
 
 ### Čl. 68 — Jmenování vlády a důvěra
 
@@ -815,6 +1541,60 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 
 **Typicky rozhodné důkazy / podklady:** návrh premiéra, jmenovací akty, zápis o hlasování o důvěře, doklad o běhu 30denní lhůty.
 
+
+<!-- LEGAL-REVISION:BEGIN id=578d929920c38fd33154 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 68
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Vláda je odpovědna Poslanecké sněmovně.
+>
+> (2) Předsedu vlády jmenuje prezident republiky a na jeho návrh jmenuje ostatní členy vlády a pověřuje je řízením ministerstev nebo jiných úřadů.
+>
+> (3) Vláda předstoupí do třiceti dnů po svém jmenování před Poslaneckou sněmovnu a požádá ji o vyslovení důvěry.
+>
+> (4) Pokud nově jmenovaná vláda nezíská v Poslanecké sněmovně důvěru, postupuje se podle odstavců 2 a [[#§ 3|3]]. Jestliže ani takto jmenovaná vláda nezíská důvěru Poslanecké sněmovny, jmenuje prezident republiky předsedu vlády na návrh předsedy Poslanecké sněmovny.
+>
+> (5) V ostatních případech prezident republiky jmenuje a odvolává na návrh předsedy vlády ostatní členy vlády a pověřuje je řízením ministerstev nebo jiných úřadů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=578d929920c38fd33154 -->
+
 ### Čl. 69 — Slib člena vlády
 
 > ***Čl. 69***
@@ -860,6 +1640,54 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 
 **Typicky rozhodné důkazy / podklady:** zápis o složení slibu člena vlády, datace jmenování a prvních úkonů ministra.
 
+
+<!-- LEGAL-REVISION:BEGIN id=7b2809b786b5a2568678 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 69
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Člen vlády skládá slib do rukou prezidenta republiky.
+>
+> (2) Slib člena vlády zní: „Slibuji věrnost České republice. Slibuji, že budu zachovávat její Ústavu a zákony a uvádět je v život. Slibuji na svou čest, že budu zastávat svůj úřad svědomitě a nezneužiji svého postavení.“.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7b2809b786b5a2568678 -->
+
 ### Čl. 70 — Inkompatibilita
 
 > ***Čl. 70***
@@ -903,6 +1731,52 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 
 **Typicky rozhodné důkazy / podklady:** výpis z obchodního rejstříku, evidence skutečných majitelů, doklady o dotacích/zakázkách, oznámení dle zákona o střetu zájmů.
 
+
+<!-- LEGAL-REVISION:BEGIN id=91412546008786ff3ff7 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 70
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Člen vlády nesmí vykonávat činnosti, jejichž povaha odporuje výkonu jeho funkce. Podrobnosti stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=91412546008786ff3ff7 -->
+
 ### Čl. 71 — Žádost o důvěru
 
 > ***Čl. 71***
@@ -945,6 +1819,52 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 - [ ] Je vláda při nezískání důvěry připravena podat demisi (Čl. 73 odst. 2)?
 
 **Typicky rozhodné důkazy / podklady:** žádost vlády o důvěru, zápis o hlasování v PS, případné spojení s projednávaným zákonem.
+
+
+<!-- LEGAL-REVISION:BEGIN id=1ab4585120f46e72fd5b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 71
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Vláda může předložit Poslanecké sněmovně žádost o vyslovení důvěry.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1ab4585120f46e72fd5b -->
 
 ### Čl. 72 — Nedůvěra vládě
 
@@ -990,6 +1910,54 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 - [ ] Je vláda při vyslovení nedůvěry připravena podat demisi (Čl. 73 odst. 2)?
 
 **Typicky rozhodné důkazy / podklady:** písemný návrh s podpisy navrhovatelů, prezenční listina, zápis a výsledek hlasování v PS.
+
+
+<!-- LEGAL-REVISION:BEGIN id=92661121122c5382be2b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 72
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Poslanecká sněmovna může vyslovit vládě nedůvěru.
+>
+> (2) Návrh na vyslovení nedůvěry vládě projedná Poslanecká sněmovna, jen je-li podán písemně nejméně padesáti poslanci. K přijetí návrhu je třeba souhlasu nadpoloviční většiny všech poslanců.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=92661121122c5382be2b -->
 
 ### Čl. 73 — Demise vlády
 
@@ -1043,6 +2011,56 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 
 **Typicky rozhodné důkazy / podklady:** zápis o hlasování o důvěře/nedůvěře, doklad o ustavující schůzi nové PS, písemná demise, akt pověření prozatímním výkonem.
 
+
+<!-- LEGAL-REVISION:BEGIN id=afffa86ba552b4ad1cbd generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 73
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Předseda vlády podává demisi do rukou prezidenta republiky. Ostatní členové vlády podávají demisi do rukou prezidenta republiky prostřednictvím předsedy vlády.
+>
+> (2) Vláda podá demisi, jestliže Poslanecká sněmovna zamítla její žádost o vyslovení důvěry nebo jestliže jí vyslovila nedůvěru. Vláda podá demisi vždy po ustavující schůzi nově zvolené Poslanecké sněmovny.
+>
+> (3) Podá-li vláda demisi podle odstavce 2, prezident republiky demisi přijme.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=afffa86ba552b4ad1cbd -->
+
 ### Čl. 74 — Odvolání ministra
 
 > ***Čl. 74***
@@ -1087,6 +2105,52 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 
 **Typicky rozhodné důkazy / podklady:** písemný návrh premiéra s datem doručení, evidence Kanceláře prezidenta, případná korespondence o důvodech prodlení.
 
+
+<!-- LEGAL-REVISION:BEGIN id=7594c8c9ca03d8015d6b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 74
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Prezident republiky odvolá člena vlády, jestliže to navrhne předseda vlády.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7594c8c9ca03d8015d6b -->
+
 ### Čl. 75 — Vynucené odvolání vlády
 
 > ***Čl. 75***
@@ -1130,6 +2194,52 @@ Odst. 2 vymezuje **organizační složení vlády**: předseda, místopředsedov
 - [ ] Vydá prezident akt odvolání a zajistí kontinuitu výkonu vlády do jmenování nové?
 
 **Typicky rozhodné důkazy / podklady:** usnesení PS o nedůvěře, stenozáznam, prohlášení premiéra, doklad o (ne)podání demise, akt prezidenta o odvolání vlády.
+
+
+<!-- LEGAL-REVISION:BEGIN id=316a43aa9b4b0ec71210 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 75
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Prezident republiky odvolá vládu, která nepodala demisi, ačkoliv ji byla povinna podat.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=316a43aa9b4b0ec71210 -->
 
 ### Čl. 76 — Kolegiální rozhodování vlády
 
@@ -1177,6 +2287,54 @@ Vláda rozhoduje výhradně jako kolektivní orgán a platnost usnesení podmiň
 
 **Typicky rozhodné důkazy / podklady:** zápis ze schůze vlády, prezenční listina, výsledek hlasování, jednací řád vlády, výpis o aktuálním počtu členů vlády.
 
+
+<!-- LEGAL-REVISION:BEGIN id=eb93306d509e51961152 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 76
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Vláda rozhoduje ve sboru.
+>
+> (2) K přijetí usnesení vlády je třeba souhlasu nadpoloviční většiny všech jejích členů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=eb93306d509e51961152 -->
+
 ### Čl. 77 — Postavení předsedy vlády
 
 > ***Čl. 77***
@@ -1222,6 +2380,54 @@ Předseda vlády je primus inter pares s organizační a reprezentační rolí, 
 - [ ] Nezaměňuje se politická autorita premiéra s právní nadřízeností?
 
 **Typicky rozhodné důkazy / podklady:** písemný pokyn premiéra, kompetenční zákon, jednací řád vlády, případné usnesení vlády k dané věci.
+
+
+<!-- LEGAL-REVISION:BEGIN id=277f0236a9d4b55c495f generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 77
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Předseda vlády organizuje činnost vlády, řídí její schůze, vystupuje jejím jménem a vykonává další činnosti, které jsou mu svěřeny Ústavou nebo jinými zákony.
+>
+> (2) Předsedu vlády zastupuje místopředseda vlády nebo jiný pověřený člen vlády.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=277f0236a9d4b55c495f -->
 
 ### Čl. 78 — Nařízení vlády
 
@@ -1277,6 +2483,52 @@ Nařízení vlády je sekundární předpis vázaný účelem provedení zákona
 - [ ] Lze v řízení podzákonný předpis neaplikovat (Čl. 95) či navrhnout jeho zrušení (Čl. 87 odst. 1 písm. b)?
 
 **Typicky rozhodné důkazy / podklady:** text prováděného zákona, text nařízení, Sbírka zákonů, srovnání rozsahu zmocnění a uložené povinnosti.
+
+
+<!-- LEGAL-REVISION:BEGIN id=007f278670b3d6523199 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 78
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> K provedení zákona a v jeho mezích je vláda oprávněna vydávat nařízení. Nařízení podepisuje předseda vlády a příslušný člen vlády.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=007f278670b3d6523199 -->
 
 ### Čl. 79 — Ministerstva, správní úřady, samospráva
 
@@ -1339,6 +2591,56 @@ Nařízení vlády je sekundární předpis vázaný účelem provedení zákona
 
 **Typicky rozhodné důkazy / podklady:** text předpisu, zákonné zmocnění, zákon o obcích, povaha a místní charakter regulovaného předmětu, dozorové stanovisko.
 
+
+<!-- LEGAL-REVISION:BEGIN id=81ed976c363a5e405b44 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 79
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Ministerstva a jiné správní úřady lze zřídit a jejich působnost stanovit pouze zákonem.
+>
+> (2) Právní poměry státních zaměstnanců v ministerstvech a jiných správních úřadech upravuje zákon.
+>
+> (3) Ministerstva, jiné správní úřady a orgány územní samosprávy mohou na základě a v mezích zákona vydávat právní předpisy, jsou-li k tomu zákonem zmocněny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=81ed976c363a5e405b44 -->
+
 ### Čl. 80 — Státní zastupitelství
 
 > ***Čl. 80***
@@ -1388,6 +2690,54 @@ Státní zastupitelství je orgánem moci výkonné s funkční nezávislostí p
 **Typicky rozhodné důkazy / podklady:** korespondence a záznamy komunikace ministr–SZ, dohledové spisy, zákon o státním zastupitelství, interní pokyny nejvyššího státního zástupce.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c13d79738e8a8172a897 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 80
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Státní zastupitelství zastupuje veřejnou žalobu v trestním řízení; vykonává i další úkoly, stanoví-li tak zákon.
+>
+> (2) Postavení a působnost státního zastupitelství stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c13d79738e8a8172a897 -->
 
 ## Hlava čtvrtá — Moc soudní
 
@@ -1441,6 +2791,52 @@ Hlava čtvrtá konstituuje **třetí pilíř dělby moci** — moc soudní. Stru
 - [ ] Byl případný nátlak zaevidován a oznámen (kárný podnět)?
 
 **Typicky rozhodné důkazy / podklady:** komunikace mezi předsedou soudu a soudcem, rozvrh práce, spisový materiál, svědectví o nátlaku.
+
+
+<!-- LEGAL-REVISION:BEGIN id=371dfce161cfded8fe0f generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 81
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Soudní moc vykonávají jménem republiky nezávislé soudy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=371dfce161cfded8fe0f -->
 
 ### Čl. 82 — Nezávislost soudců
 
@@ -1501,6 +2897,56 @@ Hlava čtvrtá konstituuje **třetí pilíř dělby moci** — moc soudní. Stru
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o přeložení/odvolání, souhlas soudce, doklady o souběžných funkcích, zákon o soudech a soudcích, kárný spis.
 
+
+<!-- LEGAL-REVISION:BEGIN id=24fc2d078ea7a4ad0485 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 82
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Soudci jsou při výkonu své funkce nezávislí. Jejich nestrannost nesmí nikdo ohrožovat.
+>
+> (2) Soudce nelze proti jeho vůli odvolat nebo přeložit k jinému soudu; výjimky vyplývající zejména z kárné odpovědnosti stanoví zákon.
+>
+> (3) Funkce soudce není slučitelná s funkcí prezidenta republiky, člena Parlamentu ani s jakoukoli funkcí ve veřejné správě; zákon stanoví, se kterými dalšími činnostmi je výkon soudcovské funkce neslučitelný.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=24fc2d078ea7a4ad0485 -->
+
 ### Ústavní soud
 
 ### Čl. 83 — Postavení Ústavního soudu
@@ -1551,6 +2997,52 @@ Hlava čtvrtá konstituuje **třetí pilíř dělby moci** — moc soudní. Stru
 - [ ] Nejde o pouhý nesouhlas se skutkovým a právním hodnocením?
 
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, spis obecných soudů, vymezení dotčeného základního práva, doklad o vyčerpání opravných prostředků.
+
+
+<!-- LEGAL-REVISION:BEGIN id=6f221c60ac6cd3a8d2ed generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 83
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Ústavní soud je soudním orgánem ochrany ústavnosti.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6f221c60ac6cd3a8d2ed -->
 
 ### Čl. 84 — Složení Ústavního soudu
 
@@ -1612,6 +3104,56 @@ Soudce ÚS musí kumulativně splnit bezúhonnost, volitelnost do Senátu (věk 
 
 **Typicky rozhodné důkazy / podklady:** diplom, evidence právnické praxe, výpis z rejstříku trestů, doklad o věku a občanství, usnesení Senátu o souhlasu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=e6e761128ec9055fdc82 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 84
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Ústavní soud se skládá z 15 soudců, kteří jsou jmenováni na dobu deseti let.
+>
+> (2) Soudce Ústavního soudu jmenuje prezident republiky se souhlasem Senátu.
+>
+> (3) Soudcem Ústavního soudu může být jmenován bezúhonný občan, který je volitelný do Senátu, má vysokoškolské právnické vzdělání a byl nejméně deset let činný v právnickém povolání.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e6e761128ec9055fdc82 -->
+
 ### Čl. 85 — Slib soudce Ústavního soudu
 
 > ***Čl. 85***
@@ -1660,6 +3202,56 @@ Slib soudce ÚS je konstitutivním aktem: funkce vzniká teprve jeho bezvýhradn
 
 **Typicky rozhodné důkazy / podklady:** protokol o slibu, znění pronesené formulace, audiozáznam ceremonie, akt jmenování a usnesení Senátu o souhlasu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=cdf912d99a1ad1627662 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 85
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Složením slibu do rukou prezidenta republiky se soudce Ústavního soudu ujímá své funkce.
+>
+> (2) Slib soudce Ústavního soudu zní: „Slibuji na svou čest a svědomí, že budu chránit neporušitelnost přirozených práv člověka a práv občana, řídit se ústavními zákony a rozhodovat podle svého nejlepšího přesvědčení nezávisle a nestranně.“.
+>
+> (3) Odmítne-li soudce složit slib nebo složí-li slib s výhradou, hledí se na něho, jako by nebyl jmenován.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=cdf912d99a1ad1627662 -->
+
 ### Čl. 86 — Imunita soudce ÚS
 
 > ***Čl. 86***
@@ -1707,6 +3299,56 @@ Soudce ÚS požívá silnější imunity než zákonodárci: trestní stíhání
 - [ ] Respektuje se právo soudce odepřít svědectví o skutečnostech z výkonu funkce?
 
 **Typicky rozhodné důkazy / podklady:** žádost o souhlas Senátu a jeho usnesení, protokol o zadržení s přesným časem, oznámení předsedovi Senátu, spisový materiál.
+
+
+<!-- LEGAL-REVISION:BEGIN id=cb940bcef3d75c40bc9c generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 86
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Soudce Ústavního soudu nelze trestně stíhat bez souhlasu Senátu. Odepře-li Senát souhlas, je trestní stíhání po dobu trvání funkce soudce Ústavního soudu vyloučeno.
+>
+> (2) Soudce Ústavního soudu lze zadržet jen, byl-li dopaden při spáchání trestného činu, anebo bezprostředně poté. Příslušný orgán je povinen zadržení ihned oznámit předsedovi Senátu. Nedá-li předseda Senátu do 24 hodin od zadržení souhlas k odevzdání zadrženého soudu, je příslušný orgán povinen ho propustit. Na své první následující schůzi Senát rozhodne o přípustnosti trestního stíhání s konečnou platností.
+>
+> (3) Soudce Ústavního soudu má právo odepřít svědectví o skutečnostech, které se dozvěděl v souvislosti s výkonem své funkce, a to i poté, kdy přestal být soudcem Ústavního soudu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=cb940bcef3d75c40bc9c -->
 
 ### Čl. 87 — Pravomoci Ústavního soudu
 
@@ -1807,6 +3449,82 @@ Soudce ÚS požívá silnější imunity než zákonodárci: trestní stíhání
 
 **Typicky rozhodné důkazy / podklady:** text napadeného předpisu, doklad o počtu navrhovatelů, ústavněprávní argumentace, vyjádření vedlejších účastníků (vláda, ministerstvo).
 
+
+<!-- LEGAL-REVISION:BEGIN id=3632686dda3da30cda5d generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 87
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Ústavní soud rozhoduje
+>
+> - a) o zrušení zákonů nebo jejich jednotlivých ustanovení, jsou-li v rozporu s ústavním pořádkem,
+>
+> - b) o zrušení jiných právních předpisů nebo jejich jednotlivých ustanovení, jsou-li v rozporu s ústavním pořádkem nebo zákonem,
+>
+> - c) o ústavní stížnosti orgánů územní samosprávy proti nezákonnému zásahu státu,
+>
+> - d) o ústavní stížnosti proti pravomocnému rozhodnutí a jinému zásahu orgánů veřejné moci do ústavně zaručených základních práv a svobod,
+>
+> - e) o opravném prostředku proti rozhodnutí ve věci ověření volby poslance nebo senátora,
+>
+> - f) v pochybnostech o ztrátě volitelnosti a o neslučitelnosti výkonu funkcí poslance nebo senátora podle čl. 25,
+>
+> - g) o ústavní žalobě Senátu proti prezidentu republiky podle čl. 65 odst. 2,
+>
+> - h) o návrhu prezidenta republiky na zrušení usnesení Poslanecké sněmovny a Senátu podle čl. 66,
+>
+> - i) o opatřeních nezbytných k provedení rozhodnutí mezinárodního soudu, které je pro Českou republiku závazné, pokud je nelze provést jinak,
+>
+> - j) o tom, zda rozhodnutí o rozpuštění politické strany nebo jiné rozhodnutí týkající se činnosti politické strany je ve shodě s ústavními nebo jinými zákony,
+>
+> - k) spory o rozsah kompetencí státních orgánů a orgánů územní samosprávy, nepřísluší-li podle zákona jinému orgánu.
+>
+> (2) Ústavní soud dále rozhoduje o souladu mezinárodní smlouvy podle čl. 10a a čl. 49 s ústavním pořádkem, a to před její ratifikací. Do rozhodnutí Ústavního soudu nemůže být smlouva ratifikována.
+>
+> (3) Zákon může stanovit, že namísto Ústavního soudu rozhoduje Nejvyšší správní soud
+>
+> - a) o zrušení právních předpisů nebo jejich jednotlivých ustanovení, jsou-li v rozporu se zákonem,
+>
+> - b) spory o rozsah kompetencí státních orgánů a orgánů územní samosprávy, nepřísluší-li podle zákona jinému orgánu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: Čl. 25, Čl. 65, Čl. 66, Čl. 10a, Čl. 49
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3632686dda3da30cda5d -->
+
 ### Čl. 88 — Řízení před Ústavním soudem
 
 > ***Čl. 88***
@@ -1857,6 +3575,54 @@ Procesní pravidla řízení před ÚS stanoví zákon o Ústavním soudu; soudc
 - [ ] Není možný ústavně konformní výklad namísto zrušení?
 
 **Typicky rozhodné důkazy / podklady:** usnesení o předložení věci ÚS, text napadeného zákona, ústavněprávní argumentace, zákon o Ústavním soudu.
+
+
+<!-- LEGAL-REVISION:BEGIN id=43928d8dfd7e5e360208 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 88
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Zákon stanoví, kdo a za jakých podmínek je oprávněn podat návrh na zahájení řízení a další pravidla o řízení před Ústavním soudem.
+>
+> (2) Soudci Ústavního soudu jsou při svém rozhodování vázáni pouze ústavním pořádkem a zákonem podle odstavce 1.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=43928d8dfd7e5e360208 -->
 
 ### Čl. 89 — Vykonatelnost a závaznost nálezů ÚS
 
@@ -1917,6 +3683,56 @@ Nález ÚS je vykonatelný vyhlášením (nestanoví-li ÚS odklad) a závazný 
 
 **Typicky rozhodné důkazy / podklady:** text a publikace nálezu ÚS, výrok o (odložené) vykonatelnosti, srovnání s napadeným rozhodnutím, ústavněprávní argumentace.
 
+
+<!-- LEGAL-REVISION:BEGIN id=dab616b1744e0bc68341 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 89
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Rozhodnutí Ústavního soudu je vykonatelné, jakmile bylo vyhlášeno způsobem stanoveným zákonem, pokud Ústavní soud o jeho vykonatelnosti nerozhodl jinak.
+>
+> (2) Vykonatelná rozhodnutí Ústavního soudu jsou závazná pro všechny orgány i osoby.
+>
+> (3) Rozhodnutí Ústavního soudu, kterým byl podle čl. 87 odst. 2 vysloven nesoulad mezinárodní smlouvy s ústavním pořádkem, brání ratifikaci smlouvy do doby, než bude nesoulad odstraněn.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: Čl. 87
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=dab616b1744e0bc68341 -->
+
 ### Soudy
 
 ### Čl. 90 — Účel obecných soudů
@@ -1967,6 +3783,52 @@ Soudy jsou povolány k ochraně práv zákonem stanoveným způsobem a mají vý
 - [ ] Nedochází k uložení trestu odnětí svobody mimo soud (Čl. 8 odst. 2 Listiny)?
 
 **Typicky rozhodné důkazy / podklady:** popis jednání a sankce, návrh/text zákona, povaha řízení, doklad o přístupu k soudu.
+
+
+<!-- LEGAL-REVISION:BEGIN id=fe185b8d78bd3948c40e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 90
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Soudy jsou povolány především k tomu, aby zákonem stanoveným způsobem poskytovaly ochranu právům. Jen soud rozhoduje o vině a trestu za trestné činy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fe185b8d78bd3948c40e -->
 
 ### Čl. 91 — Soustava soudů
 
@@ -2021,6 +3883,54 @@ Soustavu obecných soudů tvoří NS, NSS, vrchní, krajské a okresní soudy; m
 
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, povaha věci, příslušné procesní předpisy (o. s. ř., tr. ř., s. ř. s.), zákon o soudech a soudcích.
 
+
+<!-- LEGAL-REVISION:BEGIN id=6ac9f470d71af0dc42bf generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 91
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Soustavu soudů tvoří Nejvyšší soud, Nejvyšší správní soud, vrchní, krajské a okresní soudy. Zákon může stanovit jejich jiné označení.
+>
+> (2) Působnost a organizaci soudů stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6ac9f470d71af0dc42bf -->
+
 ### Čl. 92 — Postavení Nejvyššího soudu
 
 > ***Čl. 92***
@@ -2069,6 +3979,52 @@ Nejvyšší soud je vrcholným soudem v civilních a trestních věcech; jeho kl
 - [ ] Nejde o podzákonný předpis, který lze v konkrétní věci neaplikovat (Čl. 95 odst. 1)?
 
 **Typicky rozhodné důkazy / podklady:** protichůdná rozhodnutí NS, dovolání, rozhodnutí velkého senátu/stanoviska, ústavněprávní argumentace.
+
+
+<!-- LEGAL-REVISION:BEGIN id=f11781fb38c41745c3fd generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 92
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> Nejvyšší soud je vrcholným soudním orgánem ve věcech patřících do pravomoci soudů s výjimkou záležitostí, o nichž rozhoduje Ústavní soud nebo Nejvyšší správní soud.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f11781fb38c41745c3fd -->
 
 ### Čl. 93 — Jmenování soudců
 
@@ -2120,6 +4076,54 @@ Soudci jsou jmenováni prezidentem bez časového omezení (doživotně do 70 le
 
 **Typicky rozhodné důkazy / podklady:** návrh vlády, doklady o kvalifikaci a věku, výpis z rejstříku trestů, odůvodnění prezidentova rozhodnutí, výsledek výběrového řízení.
 
+
+<!-- LEGAL-REVISION:BEGIN id=4c0f7f583732171c5edb generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 93
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Soudce je jmenován do funkce prezidentem republiky bez časového omezení. Své funkce se ujímá složením slibu.
+>
+> (2) Soudcem může být jmenován bezúhonný občan, který má vysokoškolské právnické vzdělání. Další předpoklady a postup stanoví zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4c0f7f583732171c5edb -->
+
 ### Čl. 94 — Senátní a samosoudcovské rozhodování
 
 > ***Čl. 94***
@@ -2169,6 +4173,54 @@ Odst. 2 — možnost **lidové účasti**: přísedící v trestních řízeníc
 **Typicky rozhodné důkazy / podklady:** rozvrh práce soudu, protokol o složení senátu, procesní předpis upravující obsazení soudu, příp. rozhodnutí o přidělení věci.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=f4be2e120f41477afe30 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 94
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Zákon stanoví případy, kdy soudci rozhodují v senátu a jaké je jeho složení. V ostatních případech rozhodují jako samosoudci.
+>
+> (2) Zákon může stanovit, ve kterých věcech a jakým způsobem se na rozhodování soudů podílejí vedle soudců i další občané.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f4be2e120f41477afe30 -->
 
 ### Čl. 95 — Vázanost soudce a předložení ÚS
 
@@ -2231,6 +4283,54 @@ Druhá věta odst. 1 zakládá soudcům pravomoc **incidenčně posuzovat soulad
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=e5c1ecc3f8f61219393c generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 95
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Soudce je při rozhodování vázán zákonem a mezinárodní smlouvou, která je součástí právního řádu; je oprávněn posoudit soulad jiného právního předpisu se zákonem nebo s takovou mezinárodní smlouvou.
+>
+> (2) Dojde-li soud k závěru, že zákon, jehož má být při řešení věci použito, je v rozporu s ústavním pořádkem, předloží věc Ústavnímu soudu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e5c1ecc3f8f61219393c -->
+
 ### Čl. 96 — Záruky spravedlivého procesu
 
 > ***Čl. 96***
@@ -2289,6 +4389,54 @@ Tyto záruky doplňuje **právo na zákonného soudce** (Čl. 38 odst. 1 Listiny
 **Typicky rozhodné důkazy / podklady:** protokol o jednání, rozhodnutí o vyloučení veřejnosti, obsah spisu prokazující (ne)rovné procesní příležitosti, záznam o veřejném vyhlášení rozsudku.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=c94b75297f5c2022a170 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
+#### Revizní doplnění k Čl. 96
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
+
+##### Znění ustanovení
+
+> (1) Všichni účastníci řízení mají před soudem rovná práva.
+>
+> (2) Jednání před soudem je ústní a veřejné; výjimky stanoví zákon. Rozsudek se vyhlašuje vždy veřejně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c94b75297f5c2022a170 -->
 
 ## Závěrečné poznámky — strukturální a doktrinální shrnutí
 

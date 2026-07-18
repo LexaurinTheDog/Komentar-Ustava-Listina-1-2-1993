@@ -1,0 +1,504 @@
+<!-- LEGAL-REVISION-REPORT:BEGIN id=5c4d8e6313c9e0a94dae generator=2026-07-17.4 -->
+# Revizní zpráva — 17. 7. 2026
+
+## Rozsah doplnění
+
+- Naplánované revizní bloky: **158**.
+- Bloky z kurátorovaných záznamů: **0**.
+- Provenienční koncepty bez věcné revize: **158**.
+- Jednotky místního předpisu bez komentářového kotevního nadpisu: **0**.
+- Diagnostická upozornění: **0**.
+
+## Metoda a omezení
+
+Generátor zachovává každý původní bajt a pouze vkládá označené bloky. Automaticky ověřuje identitu a znění místního předpisového zdroje. Bez kurátorovaného záznamu nevytváří doktrinální závěry, nepřiřazuje judikaturu ani literaturu a blok ponechává ve stavu `koncept`. Označení `revidováno` vyžaduje nejméně dvě deklarovaná kola kontroly a existující místní soubory ke všem ověřovaným rozhodnutím.
+
+## Doplněné jednotky
+
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 1; marker `95737a48161093088bf1`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 2; marker `30b3774b79f269cd9f3f`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 3; marker `79a156c24b31f3b8b362`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 4; marker `dd9944054ee5606e4489`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 5; marker `dc3424610fcbd0829caf`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 6; marker `4d27026dc19547eca05f`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 7; marker `70f5f5cc51848dda0af7`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 8; marker `94e4a79765bce6350fd0`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 9; marker `e3e2ceebcade671c4b61`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 10; marker `5aa5337381553f0cd419`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 10a; marker `34acc7e1c89e45d37a81`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 10b; marker `fc71530c72e0d611894a`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 11; marker `7f758d4c9f19f01f2bf0`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 12; marker `660d1859a0628c5df026`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 13; marker `f8ee63ab35f41f784fd5`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 14; marker `a64f971dd446a8dd9af4`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 15; marker `e8a64e6ec1bbd0feec92`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 16; marker `bb0845136430bd1f643e`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 17; marker `5d6b89a3385eeebba68c`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 18; marker `382d1606ceaed8f70a0c`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 19; marker `ae32af3d90fed7111912`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 20; marker `4f31e0bce4a653e99240`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 21; marker `4d7f30e7c0b0eb3c51f9`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 22; marker `5a580ed5c0de3cf24d99`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 23; marker `51552958b81847e03c47`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 24; marker `ab2cf6f03544be7b04bc`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 25; marker `5717b2abb76627d1c75d`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 26; marker `ea499fe3954e5b18b6ba`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 27; marker `01a4e0da4da279767225`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 28; marker `7f14f52edca3a74ce69e`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 29; marker `fe3aff949624a56df84b`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 30; marker `6f363055daa9715c132e`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 31; marker `0a5a621fa68debc7ff08`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 32; marker `2f1727062a796b83ffbd`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 33; marker `b512f2873a6f699aa49c`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 34; marker `476ac9ca5ceb751249cd`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 35; marker `a3ba952da5291c49912e`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 36; marker `06e85d1a8c71b59f4c2b`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 37; marker `cb4bf358853680a57210`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 38; marker `50a7ee71d68fe5a63051`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 39; marker `0b70dae0d91a41facfc1`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 40; marker `5065a1a301b95b70ba2b`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 41; marker `4d2e9387d62535bf682d`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 42; marker `cf637bfae8f798e38e21`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 43; marker `d73deba0aad0e1408cec`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 44; marker `4007d0cba5ee50ed7ae7`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 45; marker `91e502c97d91ef1f043b`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 46; marker `2982217fcc2edf0f39b4`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 47; marker `0601a765e0cbb99c046a`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 48; marker `be1d57e8fee7b050c678`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 49; marker `7adfc141a8b57cc06f7a`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 50; marker `817307617097237bf144`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 51; marker `fe22bce93cd3b76c0031`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 52; marker `89766e77d7876028600d`; koncept — pouze provenience.
+- `01-ustava-hlavy-1-2-zaklady-moc-zakonodarna.md` — Čl. 53; marker `361f2861c91d6555d4a3`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 54; marker `54ebf43d7f2385ad05a5`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 55; marker `63afb47b79a853035eea`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 56; marker `6158cc2403ee921ca371`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 57; marker `1a9812ba951b148a50b9`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 58; marker `2ff7900e9c10c3b320be`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 59; marker `57b6d23802a509bc86e9`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 60; marker `e9acca2096ecfca9996e`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 61; marker `3d2de0e9cb1aafcd962b`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 62; marker `92815482563907ca8d71`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 63; marker `0be0c32b706ee67bf3d4`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 64; marker `d94ca9f0b307409b217e`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 65; marker `ac9ee981cb608673f2bb`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 66; marker `a3262a16ea204c3e8c0b`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 67; marker `8832e3e93ab3dc9c5bae`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 68; marker `578d929920c38fd33154`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 69; marker `7b2809b786b5a2568678`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 70; marker `91412546008786ff3ff7`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 71; marker `1ab4585120f46e72fd5b`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 72; marker `92661121122c5382be2b`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 73; marker `afffa86ba552b4ad1cbd`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 74; marker `7594c8c9ca03d8015d6b`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 75; marker `316a43aa9b4b0ec71210`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 76; marker `eb93306d509e51961152`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 77; marker `277f0236a9d4b55c495f`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 78; marker `007f278670b3d6523199`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 79; marker `81ed976c363a5e405b44`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 80; marker `c13d79738e8a8172a897`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 81; marker `371dfce161cfded8fe0f`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 82; marker `24fc2d078ea7a4ad0485`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 83; marker `6f221c60ac6cd3a8d2ed`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 84; marker `e6e761128ec9055fdc82`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 85; marker `cdf912d99a1ad1627662`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 86; marker `cb940bcef3d75c40bc9c`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 87; marker `3632686dda3da30cda5d`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 88; marker `43928d8dfd7e5e360208`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 89; marker `dab616b1744e0bc68341`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 90; marker `fe185b8d78bd3948c40e`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 91; marker `6ac9f470d71af0dc42bf`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 92; marker `f11781fb38c41745c3fd`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 93; marker `4c0f7f583732171c5edb`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 94; marker `f4be2e120f41477afe30`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 95; marker `e5c1ecc3f8f61219393c`; koncept — pouze provenience.
+- `02-ustava-hlavy-3-4-moc-vykonna-soudni.md` — Čl. 96; marker `c94b75297f5c2022a170`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 97; marker `56d38d89a791b271203f`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 98; marker `07ac7424894ae5d68b55`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 99; marker `dbe18930844704c1536b`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 100; marker `e1b3858b943e8d9c5e02`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 101; marker `18c90cbcb4887d5bcac6`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 102; marker `4bd45e1f0592cad47a93`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 104; marker `f6813dec208a4f3c0f0c`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 105; marker `e91a82725ce164aad3aa`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 106; marker `45ee4621a4e419de8721`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 107; marker `8eaefc1c88e5ee235da0`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 108; marker `e0bd27def40c710a6d12`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 109; marker `281bb78d1ee85ed2c57d`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 110; marker `f187db625b6b2c1c3909`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 111; marker `2151ee4bd8ec407a3dcf`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 112; marker `d6923caafc8a0350a244`; koncept — pouze provenience.
+- `03-ustava-hlavy-5-8-nku-cnb-samosprava-zaverecna.md` — Čl. 113; marker `976fc11d2db6d3b3b382`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 1; marker `3d35c0d58cf9801d4c88`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 2; marker `f16e2d6ebc52d4bd571c`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 3; marker `91ce25aee89e3cbe72b1`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 4; marker `9ba6a363fe5e38e0ced7`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 5; marker `d4c9748dc08bd1898dee`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 6; marker `d7b8144ef8765ce7aef8`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 7; marker `9b87645b9799dffc3b98`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 8; marker `e012cd727f5b7946996d`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 9; marker `07b622d1975c965269d1`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 10; marker `11beaf44dfd309ece0e1`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 11; marker `2ef99d85a81b7d1eb642`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 12; marker `03a8e213acbb64c3d6a7`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 13; marker `122b0835135518ab4260`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 14; marker `de4897add7c92629cf1b`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 15; marker `13cda2b66fe28582f8be`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 16; marker `9f0eee4ff0144a0aeec1`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 17; marker `622b8bbd89aa24c1705e`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 18; marker `69e61aeffc6f9143b76e`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 19; marker `bd49a105e771a8c29ab7`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 20; marker `f788e13713a898553ea7`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 21; marker `b83446d0acebd2da6aa7`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 22; marker `96f8d176f99fa315ce99`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 23; marker `2e991b865cbd348d11d4`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 24; marker `8d00ba57fce9e6fb0ccf`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 25; marker `1debf9f96caefec0ce25`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 26; marker `003c22dd0c6aab29b092`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 27; marker `2edc7bae545597fbe808`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 28; marker `a8d1265f194798cfd237`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 29; marker `4c52cd892ccddbdbf0e7`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 30; marker `af4810a27460a81b93df`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 31; marker `7b2ab4bc669aec71322a`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 32; marker `ac73d4ae910c1b527fe0`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 33; marker `076c81fca3b9b991f7b3`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 34; marker `f3cba9815a45ec93bd6e`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 35; marker `e0b52feb5f6bb2cc2617`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 36; marker `a50030217a4abb34856c`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 37; marker `51cdb8b4e2bab3a7b37c`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 38; marker `86c577f8f1db9a904786`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 39; marker `50b5e73e86ee51e8a290`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 40; marker `48c0270fa0ec7bfd717c`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 41; marker `58d8f8ca9ab0eac702a4`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 42; marker `341115e134fdfbb184cc`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 43; marker `35eca1582f4d28cfc3c8`; koncept — pouze provenience.
+- `04-listina-zakladnich-prav-a-svobod.md` — Čl. 44; marker `92b44621b788a5f1535e`; koncept — pouze provenience.
+
+## Citace označené jako neověřené
+
+- Čl. 1: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 2: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 3: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 4: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 5: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 6: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 7: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 8: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 9: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 10: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 10a: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 10b: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 11: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 12: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 13: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 14: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 15: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 16: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 17: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 18: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 19: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 20: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 21: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 22: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 23: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 24: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 25: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 26: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 27: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 28: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 29: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 30: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 31: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 32: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 33: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 34: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 35: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 36: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 37: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 38: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 39: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 40: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 41: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 42: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 43: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 44: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 45: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 46: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 47: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 48: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 49: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 50: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 51: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 52: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 53: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 54: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 55: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 56: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 57: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 58: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 59: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 60: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 61: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 62: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 63: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 64: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 65: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 66: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 67: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 68: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 69: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 70: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 71: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 72: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 73: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 74: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 75: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 76: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 77: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 78: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 79: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 80: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 81: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 82: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 83: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 84: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 85: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 86: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 87: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 88: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 89: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 90: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 91: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 92: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 93: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 94: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 95: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 96: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 97: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 98: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 99: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 100: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 101: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 102: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 104: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 105: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 106: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 107: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 108: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 109: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 110: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 111: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 112: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 113: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 1: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 2: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 3: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 4: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 5: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 6: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 7: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 8: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 9: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 10: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 11: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 12: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 13: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 14: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 15: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 16: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 17: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 18: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 19: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 20: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 21: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 22: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 23: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 24: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 25: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 26: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 27: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 28: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 29: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 30: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 31: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 32: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 33: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 34: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 35: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 36: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 37: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 38: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 39: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 40: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 41: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 42: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 43: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+- Čl. 44: literatura, konkrétní pasáž důvodové zprávy a judikatura nebyly automaticky ověřeny.
+
+## Otevřené otázky
+
+- Žádné strukturální otevřené otázky z automatické kontroly.
+
+## Návrhy commit messages
+
+`komentar(doplnění): přidat revizní bloky z místních zdrojů (2026-07-17)`
+- `komentar(Čl. 1): doplnit provenienční revizní koncept`
+- `komentar(Čl. 2): doplnit provenienční revizní koncept`
+- `komentar(Čl. 3): doplnit provenienční revizní koncept`
+- `komentar(Čl. 4): doplnit provenienční revizní koncept`
+- `komentar(Čl. 5): doplnit provenienční revizní koncept`
+- `komentar(Čl. 6): doplnit provenienční revizní koncept`
+- `komentar(Čl. 7): doplnit provenienční revizní koncept`
+- `komentar(Čl. 8): doplnit provenienční revizní koncept`
+- `komentar(Čl. 9): doplnit provenienční revizní koncept`
+- `komentar(Čl. 10): doplnit provenienční revizní koncept`
+- `komentar(Čl. 10a): doplnit provenienční revizní koncept`
+- `komentar(Čl. 10b): doplnit provenienční revizní koncept`
+- `komentar(Čl. 11): doplnit provenienční revizní koncept`
+- `komentar(Čl. 12): doplnit provenienční revizní koncept`
+- `komentar(Čl. 13): doplnit provenienční revizní koncept`
+- `komentar(Čl. 14): doplnit provenienční revizní koncept`
+- `komentar(Čl. 15): doplnit provenienční revizní koncept`
+- `komentar(Čl. 16): doplnit provenienční revizní koncept`
+- `komentar(Čl. 17): doplnit provenienční revizní koncept`
+- `komentar(Čl. 18): doplnit provenienční revizní koncept`
+- `komentar(Čl. 19): doplnit provenienční revizní koncept`
+- `komentar(Čl. 20): doplnit provenienční revizní koncept`
+- `komentar(Čl. 21): doplnit provenienční revizní koncept`
+- `komentar(Čl. 22): doplnit provenienční revizní koncept`
+- `komentar(Čl. 23): doplnit provenienční revizní koncept`
+- `komentar(Čl. 24): doplnit provenienční revizní koncept`
+- `komentar(Čl. 25): doplnit provenienční revizní koncept`
+- `komentar(Čl. 26): doplnit provenienční revizní koncept`
+- `komentar(Čl. 27): doplnit provenienční revizní koncept`
+- `komentar(Čl. 28): doplnit provenienční revizní koncept`
+- `komentar(Čl. 29): doplnit provenienční revizní koncept`
+- `komentar(Čl. 30): doplnit provenienční revizní koncept`
+- `komentar(Čl. 31): doplnit provenienční revizní koncept`
+- `komentar(Čl. 32): doplnit provenienční revizní koncept`
+- `komentar(Čl. 33): doplnit provenienční revizní koncept`
+- `komentar(Čl. 34): doplnit provenienční revizní koncept`
+- `komentar(Čl. 35): doplnit provenienční revizní koncept`
+- `komentar(Čl. 36): doplnit provenienční revizní koncept`
+- `komentar(Čl. 37): doplnit provenienční revizní koncept`
+- `komentar(Čl. 38): doplnit provenienční revizní koncept`
+- `komentar(Čl. 39): doplnit provenienční revizní koncept`
+- `komentar(Čl. 40): doplnit provenienční revizní koncept`
+- `komentar(Čl. 41): doplnit provenienční revizní koncept`
+- `komentar(Čl. 42): doplnit provenienční revizní koncept`
+- `komentar(Čl. 43): doplnit provenienční revizní koncept`
+- `komentar(Čl. 44): doplnit provenienční revizní koncept`
+- `komentar(Čl. 45): doplnit provenienční revizní koncept`
+- `komentar(Čl. 46): doplnit provenienční revizní koncept`
+- `komentar(Čl. 47): doplnit provenienční revizní koncept`
+- `komentar(Čl. 48): doplnit provenienční revizní koncept`
+- `komentar(Čl. 49): doplnit provenienční revizní koncept`
+- `komentar(Čl. 50): doplnit provenienční revizní koncept`
+- `komentar(Čl. 51): doplnit provenienční revizní koncept`
+- `komentar(Čl. 52): doplnit provenienční revizní koncept`
+- `komentar(Čl. 53): doplnit provenienční revizní koncept`
+- `komentar(Čl. 54): doplnit provenienční revizní koncept`
+- `komentar(Čl. 55): doplnit provenienční revizní koncept`
+- `komentar(Čl. 56): doplnit provenienční revizní koncept`
+- `komentar(Čl. 57): doplnit provenienční revizní koncept`
+- `komentar(Čl. 58): doplnit provenienční revizní koncept`
+- `komentar(Čl. 59): doplnit provenienční revizní koncept`
+- `komentar(Čl. 60): doplnit provenienční revizní koncept`
+- `komentar(Čl. 61): doplnit provenienční revizní koncept`
+- `komentar(Čl. 62): doplnit provenienční revizní koncept`
+- `komentar(Čl. 63): doplnit provenienční revizní koncept`
+- `komentar(Čl. 64): doplnit provenienční revizní koncept`
+- `komentar(Čl. 65): doplnit provenienční revizní koncept`
+- `komentar(Čl. 66): doplnit provenienční revizní koncept`
+- `komentar(Čl. 67): doplnit provenienční revizní koncept`
+- `komentar(Čl. 68): doplnit provenienční revizní koncept`
+- `komentar(Čl. 69): doplnit provenienční revizní koncept`
+- `komentar(Čl. 70): doplnit provenienční revizní koncept`
+- `komentar(Čl. 71): doplnit provenienční revizní koncept`
+- `komentar(Čl. 72): doplnit provenienční revizní koncept`
+- `komentar(Čl. 73): doplnit provenienční revizní koncept`
+- `komentar(Čl. 74): doplnit provenienční revizní koncept`
+- `komentar(Čl. 75): doplnit provenienční revizní koncept`
+- `komentar(Čl. 76): doplnit provenienční revizní koncept`
+- `komentar(Čl. 77): doplnit provenienční revizní koncept`
+- `komentar(Čl. 78): doplnit provenienční revizní koncept`
+- `komentar(Čl. 79): doplnit provenienční revizní koncept`
+- `komentar(Čl. 80): doplnit provenienční revizní koncept`
+- `komentar(Čl. 81): doplnit provenienční revizní koncept`
+- `komentar(Čl. 82): doplnit provenienční revizní koncept`
+- `komentar(Čl. 83): doplnit provenienční revizní koncept`
+- `komentar(Čl. 84): doplnit provenienční revizní koncept`
+- `komentar(Čl. 85): doplnit provenienční revizní koncept`
+- `komentar(Čl. 86): doplnit provenienční revizní koncept`
+- `komentar(Čl. 87): doplnit provenienční revizní koncept`
+- `komentar(Čl. 88): doplnit provenienční revizní koncept`
+- `komentar(Čl. 89): doplnit provenienční revizní koncept`
+- `komentar(Čl. 90): doplnit provenienční revizní koncept`
+- `komentar(Čl. 91): doplnit provenienční revizní koncept`
+- `komentar(Čl. 92): doplnit provenienční revizní koncept`
+- `komentar(Čl. 93): doplnit provenienční revizní koncept`
+- `komentar(Čl. 94): doplnit provenienční revizní koncept`
+- `komentar(Čl. 95): doplnit provenienční revizní koncept`
+- `komentar(Čl. 96): doplnit provenienční revizní koncept`
+- `komentar(Čl. 97): doplnit provenienční revizní koncept`
+- `komentar(Čl. 98): doplnit provenienční revizní koncept`
+- `komentar(Čl. 99): doplnit provenienční revizní koncept`
+- `komentar(Čl. 100): doplnit provenienční revizní koncept`
+- `komentar(Čl. 101): doplnit provenienční revizní koncept`
+- `komentar(Čl. 102): doplnit provenienční revizní koncept`
+- `komentar(Čl. 104): doplnit provenienční revizní koncept`
+- `komentar(Čl. 105): doplnit provenienční revizní koncept`
+- `komentar(Čl. 106): doplnit provenienční revizní koncept`
+- `komentar(Čl. 107): doplnit provenienční revizní koncept`
+- `komentar(Čl. 108): doplnit provenienční revizní koncept`
+- `komentar(Čl. 109): doplnit provenienční revizní koncept`
+- `komentar(Čl. 110): doplnit provenienční revizní koncept`
+- `komentar(Čl. 111): doplnit provenienční revizní koncept`
+- `komentar(Čl. 112): doplnit provenienční revizní koncept`
+- `komentar(Čl. 113): doplnit provenienční revizní koncept`
+- `komentar(Čl. 1): doplnit provenienční revizní koncept`
+- `komentar(Čl. 2): doplnit provenienční revizní koncept`
+- `komentar(Čl. 3): doplnit provenienční revizní koncept`
+- `komentar(Čl. 4): doplnit provenienční revizní koncept`
+- `komentar(Čl. 5): doplnit provenienční revizní koncept`
+- `komentar(Čl. 6): doplnit provenienční revizní koncept`
+- `komentar(Čl. 7): doplnit provenienční revizní koncept`
+- `komentar(Čl. 8): doplnit provenienční revizní koncept`
+- `komentar(Čl. 9): doplnit provenienční revizní koncept`
+- `komentar(Čl. 10): doplnit provenienční revizní koncept`
+- `komentar(Čl. 11): doplnit provenienční revizní koncept`
+- `komentar(Čl. 12): doplnit provenienční revizní koncept`
+- `komentar(Čl. 13): doplnit provenienční revizní koncept`
+- `komentar(Čl. 14): doplnit provenienční revizní koncept`
+- `komentar(Čl. 15): doplnit provenienční revizní koncept`
+- `komentar(Čl. 16): doplnit provenienční revizní koncept`
+- `komentar(Čl. 17): doplnit provenienční revizní koncept`
+- `komentar(Čl. 18): doplnit provenienční revizní koncept`
+- `komentar(Čl. 19): doplnit provenienční revizní koncept`
+- `komentar(Čl. 20): doplnit provenienční revizní koncept`
+- `komentar(Čl. 21): doplnit provenienční revizní koncept`
+- `komentar(Čl. 22): doplnit provenienční revizní koncept`
+- `komentar(Čl. 23): doplnit provenienční revizní koncept`
+- `komentar(Čl. 24): doplnit provenienční revizní koncept`
+- `komentar(Čl. 25): doplnit provenienční revizní koncept`
+- `komentar(Čl. 26): doplnit provenienční revizní koncept`
+- `komentar(Čl. 27): doplnit provenienční revizní koncept`
+- `komentar(Čl. 28): doplnit provenienční revizní koncept`
+- `komentar(Čl. 29): doplnit provenienční revizní koncept`
+- `komentar(Čl. 30): doplnit provenienční revizní koncept`
+- `komentar(Čl. 31): doplnit provenienční revizní koncept`
+- `komentar(Čl. 32): doplnit provenienční revizní koncept`
+- `komentar(Čl. 33): doplnit provenienční revizní koncept`
+- `komentar(Čl. 34): doplnit provenienční revizní koncept`
+- `komentar(Čl. 35): doplnit provenienční revizní koncept`
+- `komentar(Čl. 36): doplnit provenienční revizní koncept`
+- `komentar(Čl. 37): doplnit provenienční revizní koncept`
+- `komentar(Čl. 38): doplnit provenienční revizní koncept`
+- `komentar(Čl. 39): doplnit provenienční revizní koncept`
+- `komentar(Čl. 40): doplnit provenienční revizní koncept`
+- `komentar(Čl. 41): doplnit provenienční revizní koncept`
+- `komentar(Čl. 42): doplnit provenienční revizní koncept`
+- `komentar(Čl. 43): doplnit provenienční revizní koncept`
+- `komentar(Čl. 44): doplnit provenienční revizní koncept`
+
+<!-- LEGAL-REVISION-REPORT:END id=5c4d8e6313c9e0a94dae -->
