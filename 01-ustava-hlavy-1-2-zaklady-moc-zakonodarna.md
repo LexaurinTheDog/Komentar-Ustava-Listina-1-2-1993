@@ -68,54 +68,6 @@ Pojem **„právní stát“** (Rechtsstaat) zahrnuje:
 
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, příslušná zákonná úprava (či doklad o její absenci), správní spis, případně mezinárodní závazek dle odst. 2.
 
-
-<!-- LEGAL-REVISION:BEGIN id=95737a48161093088bf1 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 1
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Česká republika je svrchovaný, jednotný a demokratický právní stát založený na úctě k právům a svobodám člověka a občana.
->
-> (2) Česká republika dodržuje závazky, které pro ni vyplývají z mezinárodního práva.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=95737a48161093088bf1 -->
-
 ### Čl. 2 — Suverenita lidu a princip legální licence
 
 > **Čl. 2**
@@ -174,58 +126,6 @@ Odst. 4 je naopak **principem legální licence** pro soukromé osoby — opak p
 
 **Typicky rozhodné důkazy / podklady:** žádost a rozhodnutí/výzva úřadu, příslušné zákonné zmocnění, doklad o úhradě, případný ústavní zákon o referendu.
 
-
-<!-- LEGAL-REVISION:BEGIN id=30b3774b79f269cd9f3f generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 2
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Lid je zdrojem veškeré státní moci; vykonává ji prostřednictvím orgánů moci zákonodárné, výkonné a soudní.
->
-> (2) Ústavní zákon může stanovit, kdy lid vykonává státní moc přímo.
->
-> (3) Státní moc slouží všem občanům a lze ji uplatňovat jen v případech, v mezích a způsoby, které stanoví zákon.
->
-> (4) Každý občan může činit, co není zákonem zakázáno, a nikdo nesmí být nucen činit, co zákon neukládá.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=30b3774b79f269cd9f3f -->
-
 ### Čl. 3 — Listina jako součást ústavního pořádku
 
 > **Čl. 3**
@@ -280,52 +180,6 @@ Pojem **„ústavní pořádek“** je definován **Čl. 112 odst. 1 Ústavy** a
 
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, příslušná ustanovení Listiny a Ústavy (Čl. 3, 112), případně text mezinárodní smlouvy.
 
-
-<!-- LEGAL-REVISION:BEGIN id=79a156c24b31f3b8b362 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 3
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Součástí ústavního pořádku České republiky je [[Listina základních práv a svobod|Listina základních práv a svobod]].
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=79a156c24b31f3b8b362 -->
-
 ### Čl. 4 — Soudní ochrana základních práv
 
 > **Čl. 4**
@@ -377,52 +231,6 @@ Pojem **„ústavní pořádek“** je definován **Čl. 112 odst. 1 Ústavy** a
 - [ ] Lze využít i mezinárodní mechanismus (EÚLP) po vyčerpání vnitrostátních cest?
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí soudů všech stupňů, procesní spis, doklad o vyčerpání opravných prostředků.
-
-
-<!-- LEGAL-REVISION:BEGIN id=dd9944054ee5606e4489 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 4
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Základní práva a svobody jsou pod ochranou soudní moci.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=dd9944054ee5606e4489 -->
 
 ### Čl. 5 — Svobodná soutěž politických stran
 
@@ -478,52 +286,6 @@ Pojem **„ústavní pořádek“** je definován **Čl. 112 odst. 1 Ústavy** a
 - [ ] Je dodržena příslušnost NSS a procedura dle zákona č. 424/1991 Sb.?
 
 **Typicky rozhodné důkazy / podklady:** programové dokumenty strany, projevy a výzvy funkcionářů, dokumentace akcí, znalecké/expertní hodnocení.
-
-
-<!-- LEGAL-REVISION:BEGIN id=dc3424610fcbd0829caf generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 5
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Politický systém je založen na svobodném a dobrovolném vzniku a volné soutěži politických stran respektujících základní demokratické principy a odmítajících násilí jako prostředek k prosazování svých zájmů.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=dc3424610fcbd0829caf -->
 
 ### Čl. 6 — Většinové rozhodování a ochrana menšin
 
@@ -581,52 +343,6 @@ Ochrana menšin se projevuje zejména:
 
 **Typicky rozhodné důkazy / podklady:** text napadené úpravy, stenozáznamy a procedurální dokumentace, analýza dopadu na práva menšiny.
 
-
-<!-- LEGAL-REVISION:BEGIN id=4d27026dc19547eca05f generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 6
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Politická rozhodnutí vycházejí z vůle většiny vyjádřené svobodným hlasováním. Rozhodování většiny dbá ochrany menšin.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4d27026dc19547eca05f -->
-
 ### Čl. 7 — Ochrana přírodního bohatství
 
 > **Čl. 7**
@@ -678,52 +394,6 @@ Ochrana menšin se projevuje zejména:
 - [ ] Má napadající subjekt aktivní legitimaci?
 
 **Typicky rozhodné důkazy / podklady:** dokumentace záměru, podklady a závěry EIA, stanoviska orgánů ochrany přírody, napadené rozhodnutí.
-
-
-<!-- LEGAL-REVISION:BEGIN id=70f5f5cc51848dda0af7 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 7
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Stát dbá o šetrné využívání přírodních zdrojů a ochranu přírodního bohatství.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=70f5f5cc51848dda0af7 -->
 
 ### Čl. 8 — Územní samospráva
 
@@ -778,52 +448,6 @@ Klíčové prvky ústavně chráněné samosprávy:
 - [ ] Je dána aktivní legitimace ÚSC k ústavní stížnosti?
 
 **Typicky rozhodné důkazy / podklady:** napadený zákon či rozhodnutí, obecní vyhláška, doklady o povaze působnosti, dokumentace dozorového zásahu.
-
-
-<!-- LEGAL-REVISION:BEGIN id=94e4a79765bce6350fd0 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 8
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Zaručuje se samospráva územních samosprávných celků.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=94e4a79765bce6350fd0 -->
 
 ### Čl. 9 — Změna Ústavy a materiální jádro (klauzule věčnosti)
 
@@ -904,56 +528,6 @@ Nález vyvolal odbornou diskusi (kritika: ÚS „překračuje“ své kompetence
 
 **Typicky rozhodné důkazy / podklady:** text ústavního zákona, legislativní historie, analýza obecnosti/individuálnosti normy, dotčenost konkrétních práv.
 
-
-<!-- LEGAL-REVISION:BEGIN id=e3e2ceebcade671c4b61 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 9
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Ústava může být doplňována či měněna pouze ústavními zákony.
->
-> (2) Změna podstatných náležitostí demokratického právního státu je nepřípustná.
->
-> (3) Výkladem právních norem nelze oprávnit odstranění nebo ohrožení základů demokratického státu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e3e2ceebcade671c4b61 -->
-
 ### Čl. 10 — Mezinárodní smlouvy a aplikační přednost
 
 > **Čl. 10**
@@ -1008,52 +582,6 @@ Pl.ÚS 36/01 ze dne 25. 6. 2002: ÚS prohlásil, že **referenčním rámcem ús
 - [ ] Jde o smlouvu o lidských právech (rozšířený přezkumný standard)?
 
 **Typicky rozhodné důkazy / podklady:** text smlouvy a doklad o jejím vyhlášení, usnesení Parlamentu o souhlasu s ratifikací, kolidující zákonné ustanovení.
-
-
-<!-- LEGAL-REVISION:BEGIN id=5aa5337381553f0cd419 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 10
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Vyhlášené mezinárodní smlouvy, k jejichž ratifikaci dal Parlament souhlas a jimiž je Česká republika vázána, jsou součástí právního řádu; stanoví-li mezinárodní smlouva něco jiného než zákon, použije se mezinárodní smlouva.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5aa5337381553f0cd419 -->
 
 ### Čl. 10a — Přenos pravomocí na mezinárodní organizace (EU)
 
@@ -1126,54 +654,6 @@ Lisabon I a Lisabon II tvoří **základ doktríny ústavního pluralismu** v č
 
 **Typicky rozhodné důkazy / podklady:** text mezinárodní smlouvy, analýza rozsahu přenášených pravomocí, doklad o formě ratifikace, judikatura Lisabon I/II.
 
-
-<!-- LEGAL-REVISION:BEGIN id=34acc7e1c89e45d37a81 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 10a
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Mezinárodní smlouvou mohou být některé pravomoci orgánů České republiky přeneseny na mezinárodní organizaci nebo instituci.
->
-> (2) K ratifikaci mezinárodní smlouvy uvedené v odstavci 1 je třeba souhlasu Parlamentu, nestanoví-li ústavní zákon, že k ratifikaci je třeba souhlasu daného v referendu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=34acc7e1c89e45d37a81 -->
-
 ### Čl. 10b — Informování Parlamentu o EU
 
 > **Čl. 10b**
@@ -1230,56 +710,6 @@ Odst. 3 umožňuje zřízení **společného orgánu obou komor** — dosud real
 
 **Typicky rozhodné důkazy / podklady:** harmonogram projednávání návrhu EU, doklady o informování Parlamentu, záznamy z výborů, mandát udělený vládě.
 
-
-<!-- LEGAL-REVISION:BEGIN id=fc71530c72e0d611894a generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 10b
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Vláda pravidelně a předem informuje Parlament o otázkách souvisejících se závazky vyplývajícími z členství České republiky v mezinárodní organizaci nebo instituci uvedené v čl. 10a.
->
-> (2) Komory Parlamentu se vyjadřují k připravovaným rozhodnutím takové mezinárodní organizace nebo instituce způsobem, který stanoví jejich jednací řády.
->
-> (3) Zákon o zásadách jednání a styku obou komor mezi sebou, jakož i navenek, může svěřit výkon působnosti komor podle odstavce 2 společnému orgánu komor.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: Čl. 10a
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=fc71530c72e0d611894a -->
-
 ### Čl. 11 — Území státu
 
 > **Čl. 11**
@@ -1329,52 +759,6 @@ Pojem „nedílný celek“ vylučuje federální či konfederální uspořádá
 - [ ] Není zpochybňována nedílnost území (zákaz secese)?
 
 **Typicky rozhodné důkazy / podklady:** text mezinárodní dohody, mapové a geodetické podklady, návrh a schválení ústavního zákona.
-
-
-<!-- LEGAL-REVISION:BEGIN id=7f758d4c9f19f01f2bf0 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 11
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Území České republiky tvoří nedílný celek, jehož státní hranice mohou být měněny jen ústavním zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=7f758d4c9f19f01f2bf0 -->
 
 ### Čl. 12 — Státní občanství
 
@@ -1438,54 +822,6 @@ Pl.ÚS 9/95: ÚS chránil občanství jako základní právo proti retroaktivní
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o občanství, doklad o projevu vůle osoby (či jeho absenci), příslušná zákonná úprava.
 
-
-<!-- LEGAL-REVISION:BEGIN id=660d1859a0628c5df026 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 12
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Nabývání a pozbývání státního občanství České republiky stanoví zákon.
->
-> (2) Nikdo nemůže být proti své vůli zbaven státního občanství.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=660d1859a0628c5df026 -->
-
 ### Čl. 13 — Hlavní město
 
 > **Čl. 13**
@@ -1532,52 +868,6 @@ V Praze sídlí ústavní orgány: Parlament, prezident republiky, vláda, Ústa
 - [ ] Odpovídá postavení Prahy zákonu č. 131/2000 Sb.?
 
 **Typicky rozhodné důkazy / podklady:** text návrhu, Čl. 13 Ústavy, zákon o hlavním městě Praze, úprava sídel dotčených orgánů.
-
-
-<!-- LEGAL-REVISION:BEGIN id=f8ee63ab35f41f784fd5 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 13
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Hlavním městem České republiky je Praha.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f8ee63ab35f41f784fd5 -->
 
 ### Čl. 14 — Státní symboly
 
@@ -1632,54 +922,6 @@ Zneužití státních symbolů či jejich hanobení je správním deliktem, pop�
 **Typicky rozhodné důkazy / podklady:** dokumentace užití symbolu, identifikace symbolu dle odst. 1, příslušná pravidla užívání a sankční norma.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=a64f971dd446a8dd9af4 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 14
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Státními symboly České republiky jsou velký a malý státní znak, státní barvy, státní vlajka, vlajka prezidenta republiky, státní pečeť a státní hymna.
->
-> (2) Státní symboly a jejich používání upraví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a64f971dd446a8dd9af4 -->
 
 ## Hlava druhá — Moc zákonodárná
 
@@ -1739,54 +981,6 @@ Bikameralismus byl zaveden po vzoru meziválečné československé ústavy z r.
 
 **Typicky rozhodné důkazy / podklady:** stav komor (zasedání/rozpuštění PS), povaha a naléhavost úpravy, posouzení podmínek Čl. 33.
 
-
-<!-- LEGAL-REVISION:BEGIN id=e8a64e6ec1bbd0feec92 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 15
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Zákonodárná moc v České republice náleží Parlamentu.
->
-> (2) Parlament je tvořen dvěma komorami, a to Poslaneckou sněmovnou a Senátem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e8a64e6ec1bbd0feec92 -->
-
 ### Čl. 16 — Složení komor
 
 > **Čl. 16**
@@ -1841,54 +1035,6 @@ Druhá věta odst. 2 byla doplněna **ústavním zákonem č. 162/2021 Sb.** (ú
 
 **Typicky rozhodné důkazy / podklady:** statistika počtu voličů na obvod, vývoj v čase, datum poslední změny vymezení, návrh redefinice.
 
-
-<!-- LEGAL-REVISION:BEGIN id=bb0845136430bd1f643e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 16
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Poslanecká sněmovna má 200 poslanců, kteří jsou voleni na dobu čtyř let.
->
-> (2) Senát má 81 senátorů, kteří jsou voleni na dobu šesti let. Každé dva roky se volí třetina senátorů. Územní vymezení volebních obvodů pro volby do Senátu stanoví zákon. Je-li to nezbytné k zachování rovnosti volebního práva, zákon o územním vymezení volebních obvodů se změní; tuto změnu v územním vymezení volebních obvodů lze provést nejdříve po uplynutí dvanácti let od poslední takové změny územního vymezení volebních obvodů.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=bb0845136430bd1f643e -->
-
 ### Čl. 17 — Termíny voleb
 
 > **Čl. 17**
@@ -1942,56 +1088,6 @@ Odst. 3 — **volby do Senátu** pevně stanoveny na první celý týden října
 - [ ] Vyhlásil prezident volby včas (vázaná pravomoc)?
 
 **Typicky rozhodné důkazy / podklady:** datum rozpuštění PS či konce období, akt vyhlášení voleb, výpočet běhu lhůt.
-
-
-<!-- LEGAL-REVISION:BEGIN id=5d6b89a3385eeebba68c generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 17
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Volby do Poslanecké sněmovny se konají ve lhůtě počínající třicátým dnem před uplynutím volebního období a končící dnem jeho uplynutí.
->
-> (2) Byla-li Poslanecká sněmovna rozpuštěna, konají se volby do šedesáti dnů po jejím rozpuštění.
->
-> (3) Volby do Senátu se konají v prvním celém týdnu měsíce října. Stanoví-li zákon, že se tyto volby mohou konat ve více kolech, platí to pro první kolo.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5d6b89a3385eeebba68c -->
 
 ### Čl. 18 — Volební právo a volební systémy
 
@@ -2056,56 +1152,6 @@ Odst. 3 — **aktivní volební právo** od **18 let** pro všechny občany ČR 
 
 **Typicky rozhodné důkazy / podklady:** volební výsledky a protokoly, přepočet mandátů, úprava uzavírací klauzule, data o velikosti obvodů.
 
-
-<!-- LEGAL-REVISION:BEGIN id=382d1606ceaed8f70a0c generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 18
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Volby do Poslanecké sněmovny se konají tajným hlasováním na základě všeobecného, rovného a přímého volebního práva, podle zásad poměrného zastoupení.
->
-> (2) Volby do Senátu se konají tajným hlasováním na základě všeobecného, rovného a přímého volebního práva, podle zásad většinového systému.
->
-> (3) Právo volit má každý občan České republiky, který dosáhl věku 18 let.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=382d1606ceaed8f70a0c -->
-
 ### Čl. 19 — Pasivní volební právo a vznik mandátu
 
 > **Čl. 19**
@@ -2160,56 +1206,6 @@ V praxi rozlišuj tři roviny: způsobilost být zvolen (věk + občanství + ak
 
 **Typicky rozhodné důkazy / podklady:** rodný list, osvědčení o státním občanství, zápis o výsledku voleb, rozhodnutí Státní volební komise, osvědčení o zvolení.
 
-
-<!-- LEGAL-REVISION:BEGIN id=ae32af3d90fed7111912 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 19
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Do Poslanecké sněmovny může být zvolen každý občan České republiky, který má právo volit a dosáhl věku 21 let.
->
-> (2) Do Senátu může být zvolen každý občan České republiky, který má právo volit a dosáhl věku 40 let.
->
-> (3) Mandát poslance nebo senátora vzniká zvolením.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ae32af3d90fed7111912 -->
-
 ### Čl. 20 — Zákonná úprava voleb
 
 > **Čl. 20**
@@ -2263,52 +1259,6 @@ Volební stížnost stojí a padá s prokázáním, že vada mohla zvrátit výs
 
 **Typicky rozhodné důkazy / podklady:** zápisy okrskových a krajských volebních komisí, protokoly o sčítání, výpovědi členů komisí, výsledkové tabulky.
 
-
-<!-- LEGAL-REVISION:BEGIN id=4f31e0bce4a653e99240 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 20
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Další podmínky výkonu volebního práva, organizaci voleb a rozsah soudního přezkumu stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4f31e0bce4a653e99240 -->
-
 ### Čl. 21 — Zákaz dvojího mandátu
 
 > **Čl. 21**
@@ -2355,52 +1305,6 @@ Dvojí parlamentní mandát je vyloučen absolutně; vznik nového mandátu ruš
 - [ ] Zajisti nástup náhradníka (PS) / doplňovací volby (Senát).
 
 **Typicky rozhodné důkazy / podklady:** osvědčení o zvolení, zápis o vzniku/zániku mandátu, evidence kandidátních listin.
-
-
-<!-- LEGAL-REVISION:BEGIN id=4d7f30e7c0b0eb3c51f9 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 21
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Nikdo nemůže být současně členem obou komor Parlamentu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4d7f30e7c0b0eb3c51f9 -->
 
 ### Čl. 22 — Neslučitelnost mandátu
 
@@ -2466,54 +1370,6 @@ Inkompatibilita s funkcí soudce a prezidenta působí přímo z Ústavy; s čle
 
 **Typicky rozhodné důkazy / podklady:** jmenovací akt, záznam o složení slibu nové funkce, datum nástupu, výčet inkompatibilit dle zákona č. 90/1995 Sb.
 
-
-<!-- LEGAL-REVISION:BEGIN id=5a580ed5c0de3cf24d99 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 22
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) S funkcí poslance nebo senátora je neslučitelný výkon úřadu prezidenta republiky, funkce soudce a další funkce, které stanoví zákon.
->
-> (2) Dnem, kdy se poslanec nebo senátor ujal úřadu prezidenta republiky, nebo dnem, kdy se ujal funkce soudce nebo jiné funkce neslučitelné s funkcí poslance nebo senátora, zaniká jeho mandát poslance nebo senátora.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5a580ed5c0de3cf24d99 -->
-
 ### Čl. 23 — Slib poslance a senátora
 
 > **Čl. 23**
@@ -2569,56 +1425,6 @@ Slib se skládá výhradně v předepsaném znění a bez jakýchkoli výhrad; j
 
 **Typicky rozhodné důkazy / podklady:** stenografický a audiovizuální záznam schůze, usnesení mandátového a imunitního výboru.
 
-
-<!-- LEGAL-REVISION:BEGIN id=51552958b81847e03c47 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 23
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Poslanec složí slib na první schůzi Poslanecké sněmovny, které se zúčastní.
->
-> (2) Senátor složí slib na první schůzi Senátu, které se zúčastní.
->
-> (3) Slib poslance a senátora zní: „Slibuji věrnost České republice. Slibuji, že budu zachovávat její Ústavu a zákony. Slibuji na svou čest, že svůj mandát budu vykonávat v zájmu všeho lidu a podle svého nejlepšího vědomí a svědomí.“.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=51552958b81847e03c47 -->
-
 ### Čl. 24 — Vzdání se mandátu
 
 > **Čl. 24**
@@ -2666,52 +1472,6 @@ Vzdání se mandátu je jednostranný neodvolatelný úkon; náhradní písemná
 - [ ] Rozliš důsledek: náhradník (PS) vs. doplňovací volby (Senát).
 
 **Typicky rozhodné důkazy / podklady:** písemné prohlášení s úředně ověřeným podpisem, doklad o závažné okolnosti, doklad o doručení.
-
-
-<!-- LEGAL-REVISION:BEGIN id=ab2cf6f03544be7b04bc generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 24
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Poslanec nebo senátor se může svého mandátu vzdát prohlášením učiněným osobně na schůzi komory, jejímž je členem. Brání-li mu v tom závažné okolnosti, učiní tak způsobem stanoveným zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ab2cf6f03544be7b04bc -->
 
 ### Čl. 25 — Zánik mandátu
 
@@ -2780,64 +1540,6 @@ Důvody zániku mandátu jsou v Čl. 25 vyjmenovány taxativně; trestní odsouz
 
 **Typicky rozhodné důkazy / podklady:** pravomocný rozsudek, doklad o nástupu trestu, úmrtní list, evidence kandidátní listiny.
 
-
-<!-- LEGAL-REVISION:BEGIN id=5717b2abb76627d1c75d generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 25
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Mandát poslance nebo senátora zaniká
->
-> - a) odepřením slibu nebo složením slibu s výhradou,
->
-> - b) uplynutím volebního období,
->
-> - c) vzdáním se mandátu,
->
-> - d) ztrátou volitelnosti,
->
-> - e) u poslanců rozpuštěním Poslanecké sněmovny,
->
-> - f) vznikem neslučitelnosti funkcí podle čl. 22.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: Čl. 22
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5717b2abb76627d1c75d -->
-
 ### Čl. 26 — Volný mandát
 
 > **Čl. 26**
@@ -2895,52 +1597,6 @@ Volný mandát vylučuje imperativní vázanost; přeběhlictví ani odchylné h
 - [ ] Odliš dobrovolné vzdání se mandátu (platné) od vynuceného (neplatné).
 
 **Typicky rozhodné důkazy / podklady:** text stranického prohlášení/smlouvy, zápis o hlasování, korespondence o výzvě k rezignaci.
-
-
-<!-- LEGAL-REVISION:BEGIN id=ea499fe3954e5b18b6ba generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 26
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Poslanci a senátoři vykonávají svůj mandát osobně v souladu se svým slibem a nejsou přitom vázáni žádnými příkazy.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ea499fe3954e5b18b6ba -->
 
 ### Čl. 27 — Imunita poslance a senátora
 
@@ -3020,60 +1676,6 @@ Indemnita kryje projevy a hlasování při výkonu mandátu v komoře a jejích 
 
 **Typicky rozhodné důkazy / podklady:** stenoprotokol a audiovizuální záznam schůze, nahrávky mimoparlamentních projevů, usnesení komory o souhlasu se stíháním.
 
-
-<!-- LEGAL-REVISION:BEGIN id=01a4e0da4da279767225 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 27
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Poslance ani senátora nelze postihnout pro hlasování v Poslanecké sněmovně nebo Senátu nebo jejich orgánech.
->
-> (2) Za projevy učiněné v Poslanecké sněmovně nebo Senátu nebo v jejich orgánech nelze poslance nebo senátora trestně stíhat. Poslanec nebo senátor podléhá jen disciplinární pravomoci komory, jejímž je členem.
->
-> (3) Za přestupky poslanec nebo senátor podléhá jen disciplinární pravomoci komory, jejímž je členem, pokud zákon nestanoví jinak.
->
-> (4) Poslance ani senátora nelze trestně stíhat bez souhlasu komory, jejímž je členem. Odepře-li komora souhlas, je trestní stíhání po dobu trvání mandátu vyloučeno.
->
-> (5) Poslance nebo senátora lze zadržet, jen byl-li dopaden při spáchání trestného činu nebo bezprostředně poté. Příslušný orgán je povinen zadržení ihned oznámit předsedovi komory, jejímž je zadržený členem; nedá-li předseda komory do 24 hodin od zadržení souhlas k odevzdání zadrženého soudu, je příslušný orgán povinen ho propustit. Na své první následující schůzi komora rozhodne o přípustnosti stíhání s konečnou platností.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=01a4e0da4da279767225 -->
-
 ### Čl. 28 — Právo odepřít svědectví
 
 > **Čl. 28**
@@ -3120,52 +1722,6 @@ Právo odepřít svědectví o mandátních informacích je trvalé a přežív�
 - [ ] Vymez rozsah krytých a nekrytých skutečností.
 
 **Typicky rozhodné důkazy / podklady:** doklad o trvání mandátu v rozhodné době, popis kontextu získání informace.
-
-
-<!-- LEGAL-REVISION:BEGIN id=7f14f52edca3a74ce69e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 28
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Poslanec i senátor má právo odepřít svědectví o skutečnostech, které se dozvěděl v souvislosti s výkonem svého mandátu, a to i poté, kdy přestal být poslancem nebo senátorem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=7f14f52edca3a74ce69e -->
 
 ### Čl. 29 — Vedení komor
 
@@ -3217,54 +1773,6 @@ Vedení každé komory si komora volí i odvolává sama (parlamentní autonomie
 - [ ] Při uprázdnění úřadu prezidenta zohledni roli předsedy Senátu (Čl. 66).
 
 **Typicky rozhodné důkazy / podklady:** usnesení komory o volbě/odvolání, jednací řád, zápis o uprázdnění úřadu prezidenta.
-
-
-<!-- LEGAL-REVISION:BEGIN id=fe3aff949624a56df84b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 29
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Poslanecká sněmovna volí a odvolává předsedu a místopředsedy Poslanecké sněmovny.
->
-> (2) Senát volí a odvolává předsedu a místopředsedy Senátu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=fe3aff949624a56df84b -->
 
 ### Čl. 30 — Vyšetřovací komise PS
 
@@ -3321,54 +1829,6 @@ Vyšetřovací komise PS je politický kontrolní nástroj parlamentní menšiny
 
 **Typicky rozhodné důkazy / podklady:** návrh s podpisy poslanců, usnesení o zřízení komise, vymezení předmětu, podklady a protokoly komise.
 
-
-<!-- LEGAL-REVISION:BEGIN id=6f363055daa9715c132e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 30
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Pro vyšetření věci veřejného zájmu může Poslanecká sněmovna zřídit vyšetřovací komisi, navrhne-li to nejméně pětina poslanců.
->
-> (2) Řízení před komisí upraví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=6f363055daa9715c132e -->
-
 ### Čl. 31 — Výbory a komise
 
 > **Čl. 31**
@@ -3420,54 +1880,6 @@ Výbory a komise jsou odvozené pracovní orgány komor; výbory stálé a věcn
 
 **Typicky rozhodné důkazy / podklady:** usnesení o zřízení orgánu, jeho statut, příslušný jednací řád.
 
-
-<!-- LEGAL-REVISION:BEGIN id=0a5a621fa68debc7ff08 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 31
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Komory zřizují jako své orgány výbory a komise.
->
-> (2) Činnost výborů a komisí upraví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0a5a621fa68debc7ff08 -->
-
 ### Čl. 32 — Ministr-poslanec
 
 > **Čl. 32**
@@ -3516,52 +1928,6 @@ Ministr-poslanec smí hlasovat v plénu, ale nesmí být ve vedení komory ani v
 - [ ] Zachovej jeho právo hlasovat v plénu.
 
 **Typicky rozhodné důkazy / podklady:** jmenovací dekret člena vlády, evidence členství v orgánech komory, jednací řád.
-
-
-<!-- LEGAL-REVISION:BEGIN id=2f1727062a796b83ffbd generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 32
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Poslanec nebo senátor, který je členem vlády, nemůže být předsedou či místopředsedou Poslanecké sněmovny nebo Senátu ani členem parlamentních výborů, vyšetřovací komise nebo komisí.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2f1727062a796b83ffbd -->
 
 ### Čl. 33 — Zákonné opatření Senátu
 
@@ -3628,60 +1994,6 @@ Zákonné opatření Senátu je nouzový legislativní nástroj použitelný jen
 
 **Typicky rozhodné důkazy / podklady:** usnesení o rozpuštění PS, vládní návrh, odůvodnění neodkladnosti, text opatření s podpisy, záznam první schůze nové PS.
 
-
-<!-- LEGAL-REVISION:BEGIN id=b512f2873a6f699aa49c generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 33
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Dojde-li k rozpuštění Poslanecké sněmovny, přísluší Senátu přijímat zákonná opatření ve věcech, které nesnesou odkladu a vyžadovaly by jinak přijetí zákona.
->
-> (2) Senátu však nepřísluší přijímat zákonné opatření ve věcech Ústavy, státního rozpočtu, státního závěrečného účtu, volebního zákona a mezinárodních smluv podle čl. 10.
->
-> (3) Zákonné opatření může Senátu navrhnout jen vláda.
->
-> (4) Zákonné opatření Senátu podepisuje předseda Senátu, prezident republiky a předseda vlády; vyhlašuje se stejně jako zákony.
->
-> (5) Zákonné opatření Senátu musí být schváleno Poslaneckou sněmovnou na její první schůzi. Neschválí-li je Poslanecká sněmovna, pozbývá další platnosti.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: Čl. 10
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b512f2873a6f699aa49c -->
-
 ### Čl. 34 — Zasedání komor
 
 > **Čl. 34**
@@ -3736,58 +2048,6 @@ Zasedání komor je stálé; ustavující schůze PS se koná do 30 dnů po volb
 - [ ] Pro svolání schůze v přerušení zajisti žádost prezidenta, vlády nebo 1/5 členů.
 
 **Typicky rozhodné důkazy / podklady:** datum voleb, evidence dnů přerušení, žádost o svolání schůze, usnesení o přerušení zasedání.
-
-
-<!-- LEGAL-REVISION:BEGIN id=476ac9ca5ceb751249cd generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 34
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Zasedání komor jsou stálá. Zasedání Poslanecké sněmovny svolává prezident republiky tak, aby bylo zahájeno nejpozději třicátý den po dni voleb; neučiní-li tak, sejde se Poslanecká sněmovna třicátý den po dni voleb.
->
-> (2) Zasedání komory může být usnesením přerušeno. Celková doba, po kterou může být zasedání přerušeno, nesmí překročit sto dvacet dnů v roce.
->
-> (3) V době přerušení zasedání může předseda Poslanecké sněmovny nebo Senátu svolat komoru ke schůzi před stanoveným termínem. Učiní tak vždy, požádá-li jej o to prezident republiky, vláda nebo nejméně pětina členů komory.
->
-> (4) Zasedání Poslanecké sněmovny končí uplynutím jejího volebního období nebo jejím rozpuštěním.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=476ac9ca5ceb751249cd -->
 
 ### Čl. 35 — Rozpuštění Poslanecké sněmovny
 
@@ -3859,64 +2119,6 @@ Důvody rozpuštění PS jsou taxativní; u návrhu samotné PS (3/5 všech posl
 
 **Typicky rozhodné důkazy / podklady:** usnesení PS s počtem hlasů, kalendář volebního období, doklady o důvodu rozpuštění.
 
-
-<!-- LEGAL-REVISION:BEGIN id=a3ba952da5291c49912e generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 35
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Poslaneckou sněmovnu může rozpustit prezident republiky, jestliže
->
-> - a) Poslanecká sněmovna nevyslovila důvěru nově jmenované vládě, jejíž předseda byl prezidentem republiky jmenován na návrh předsedy Poslanecké sněmovny,
->
-> - b) Poslanecká sněmovna se neusnese do tří měsíců o vládním návrhu zákona, s jehož projednáním spojila vláda otázku důvěry,
->
-> - c) zasedání Poslanecké sněmovny bylo přerušeno po dobu delší, než je přípustné,
->
-> - d) Poslanecká sněmovna nebyla po dobu delší tří měsíců způsobilá se usnášet, ačkoliv nebylo její zasedání přerušeno a ačkoliv byla v té době opakovaně svolána ke schůzi.
->
-> (2) Prezident republiky Poslaneckou sněmovnu rozpustí, navrhne-li mu to Poslanecká sněmovna usnesením, s nímž vyslovila souhlas třípětinová většina všech poslanců.
->
-> (3) Poslaneckou sněmovnu nelze rozpustit tři měsíce před skončením jejího volebního období.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a3ba952da5291c49912e -->
-
 ### Čl. 36 — Veřejnost schůzí
 
 > **Čl. 36**
@@ -3963,52 +2165,6 @@ Schůze komor jsou zásadně veřejné; vyloučení veřejnosti je výjimkou vá
 - [ ] Omez vyloučení na nezbytnou (utajovanou) část jednání.
 
 **Typicky rozhodné důkazy / podklady:** program a záznam schůze, usnesení o vyloučení veřejnosti, doklad o titulu utajení (zákon č. 412/2005 Sb.).
-
-
-<!-- LEGAL-REVISION:BEGIN id=06e85d1a8c71b59f4c2b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 36
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Schůze komor jsou veřejné. Veřejnost může být vyloučena jen za podmínek stanovených zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=06e85d1a8c71b59f4c2b -->
 
 ### Čl. 37 — Společná schůze komor
 
@@ -4059,54 +2215,6 @@ Společnou schůzi komor (zejména pro slib prezidenta dle Čl. 59) svolává p�
 - [ ] Respektuj samostatnost komor (oddělené usnášení dle Čl. 39).
 
 **Typicky rozhodné důkazy / podklady:** pozvánka a program společné schůze, určení svolavatele, jednací řád PS.
-
-
-<!-- LEGAL-REVISION:BEGIN id=cb4bf358853680a57210 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 37
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Společnou schůzi komor svolává předseda Poslanecké sněmovny.
->
-> (2) Pro jednání společné schůze komor platí jednací řád Poslanecké sněmovny.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=cb4bf358853680a57210 -->
 
 ### Čl. 38 — Účast členů vlády
 
@@ -4159,54 +2267,6 @@ Společnou schůzi komor (zejména pro slib prezidenta dle Čl. 59) svolává p�
 - [ ] U Senátu neuplatňuj donucení k osobní účasti.
 
 **Typicky rozhodné důkazy / podklady:** usnesení komory s požadavkem účasti, omluva člena vlády, doklad o vyslání náměstka, jednací řád.
-
-
-<!-- LEGAL-REVISION:BEGIN id=50a7ee71d68fe5a63051 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 38
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Člen vlády má právo účastnit se schůzí obou komor, jejich výborů a komisí. Udělí se mu slovo, kdykoliv o to požádá.
->
-> (2) Člen vlády je povinen osobně se dostavit do schůze Poslanecké sněmovny na základě jejího usnesení. To platí i o schůzi výboru, komise nebo vyšetřovací komise, kde však se člen vlády může dát zastupovat svým náměstkem nebo jiným členem vlády, není-li výslovně požadována jeho osobní účast.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=50a7ee71d68fe5a63051 -->
 
 ### Čl. 39 — Usnášeníschopnost a kvalifikované většiny
 
@@ -4274,58 +2334,6 @@ V praxi je klíčové vždy nejprve určit *typ* aktu (běžný zákon / ústavn
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=0b70dae0d91a41facfc1 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 39
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Komory jsou způsobilé se usnášet za přítomnosti alespoň jedné třetiny svých členů.
->
-> (2) K přijetí usnesení komory je třeba souhlasu nadpoloviční většiny přítomných poslanců nebo senátorů, nestanoví-li Ústava jinak.
->
-> (3) K přijetí usnesení o vyhlášení válečného stavu a k přijetí usnesení o souhlasu s vysláním ozbrojených sil České republiky mimo území České republiky nebo s pobytem ozbrojených sil jiných států na území České republiky, jakož i k přijetí usnesení o účasti České republiky v obranných systémech mezinárodní organizace, jíž je Česká republika členem, je třeba souhlasu nadpoloviční většiny všech poslanců a nadpoloviční většiny všech senátorů.
->
-> (4) K přijetí ústavního zákona a souhlasu k ratifikaci mezinárodní smlouvy uvedené v čl. 10a odst. 1 je třeba souhlasu třípětinové většiny všech poslanců a třípětinové většiny přítomných senátorů.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: Čl. 10a
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0b70dae0d91a41facfc1 -->
-
 ### Čl. 40 — Zákony vyžadující souhlas obou komor
 
 > **Čl. 40**
@@ -4378,52 +2386,6 @@ U zákonů z výčtu Čl. 40 je Senát rovnocenným spolurozhodovatelem s faktic
 **Typicky rozhodné důkazy / podklady:** usnesení obou komor, text předpisu (kvalifikace předmětu), stenoprotokoly o hlasování.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=5065a1a301b95b70ba2b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 40
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> K přijetí volebního zákona a zákona o zásadách jednání a styku obou komor mezi sebou, jakož i navenek a zákona o jednacím řádu Senátu je třeba, aby byl schválen Poslaneckou sněmovnou a Senátem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5065a1a301b95b70ba2b -->
 
 ### Čl. 41 — Legislativní iniciativa
 
@@ -4484,54 +2446,6 @@ Každý legislativní návrh musí projít „branou“ Poslanecké sněmovny a 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=4d2e9387d62535bf682d generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 41
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Návrhy zákonů se podávají Poslanecké sněmovně.
->
-> (2) Návrh zákona může podat poslanec, skupina poslanců, Senát, vláda nebo zastupitelstvo vyššího územního samosprávného celku.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4d2e9387d62535bf682d -->
-
 ### Čl. 42 — Návrh státního rozpočtu
 
 > **Čl. 42**
@@ -4585,54 +2499,6 @@ Rozpočtová iniciativa je výlučnou doménou vlády a rozpočet je výlučnou 
 **Typicky rozhodné důkazy / podklady:** vládní návrh rozpočtu a usnesení vlády, usnesení PS, harmonogram projednávání, případně usnesení o provizoriu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=cf637bfae8f798e38e21 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 42
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Návrh zákona o státním rozpočtu a návrh státního závěrečného účtu podává vláda.
->
-> (2) Tyto návrhy projednává na veřejné schůzi a usnáší se o nich jen Poslanecká sněmovna.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=cf637bfae8f798e38e21 -->
 
 ### Čl. 43 — Vyhlášení válečného stavu a zahraniční mise
 
@@ -4724,78 +2590,6 @@ Pro každé nasazení ozbrojených sil je nutné určit režim (parlamentní sou
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=d73deba0aad0e1408cec generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 43
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Parlament rozhoduje o vyhlášení válečného stavu, je-li Česká republika napadena, nebo je-li třeba plnit mezinárodní smluvní závazky o společné obraně proti napadení.
->
-> (2) Parlament rozhoduje o účasti České republiky v obranných systémech mezinárodní organizace, jíž je Česká republika členem.
->
-> (3) Parlament vyslovuje souhlas
->
-> - a) s vysláním ozbrojených sil České republiky mimo území České republiky,
->
-> - b) s pobytem ozbrojených sil jiných států na území České republiky,
->
-> nejsou-li taková rozhodnutí vyhrazena vládě.
->
-> (4) Vláda rozhoduje o vyslání ozbrojených sil České republiky mimo území České republiky a o pobytu ozbrojených sil jiných států na území České republiky, a to nejdéle na dobu 60 dnů, jde-li o
->
-> - a) plnění závazků z mezinárodních smluv o společné obraně proti napadení,
->
-> - b) účast na mírových operacích podle rozhodnutí mezinárodní organizace, jíž je Česká republika členem, a to se souhlasem přijímajícího státu,
->
-> - c) účast na záchranných pracích při živelních pohromách, průmyslových nebo ekologických haváriích.
->
-> (5) Vláda dále rozhoduje
->
-> - a) o průjezdu ozbrojených sil jiných států přes území České republiky nebo o jejich přeletu nad územím České republiky,
->
-> - b) o účasti ozbrojených sil České republiky na vojenských cvičeních mimo území České republiky a o účasti ozbrojených sil jiných států na vojenských cvičeních na území České republiky.
->
-> (6) O rozhodnutích podle odstavců 4 a [[#§ 5|5]] informuje vláda neprodleně obě komory Parlamentu. Parlament může rozhodnutí vlády zrušit; ke zrušení rozhodnutí vlády postačuje nesouhlasné usnesení jedné z komor přijaté nadpoloviční většinou všech členů komory.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d73deba0aad0e1408cec -->
-
 ### Čl. 44 — Stanovisko vlády k návrhům zákonů
 
 > **Čl. 44**
@@ -4854,56 +2648,6 @@ Vláda má k vyjádření vždy jen 30 dnů (jinak nastupuje fikce souhlasu) a u
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=4007d0cba5ee50ed7ae7 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 44
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Vláda má právo vyjádřit se ke všem návrhům zákonů.
->
-> (2) Nevyjádří-li se vláda do třiceti dnů od doby, kdy jí byl návrh zákona doručen, platí, že se vyjádřila kladně.
->
-> (3) Vláda je oprávněna žádat, aby Poslanecká sněmovna skončila projednávání vládního návrhu zákona do tří měsíců od jeho předložení, pokud s tím vláda spojí žádost o vyslovení důvěry.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4007d0cba5ee50ed7ae7 -->
-
 ### Čl. 45 — Postoupení návrhu Senátu
 
 > **Čl. 45**
@@ -4950,52 +2694,6 @@ Postoupení je formální spojnicí mezi komorami; rozhodný je okamžik doruče
 **Typicky rozhodné důkazy / podklady:** usnesení PS o schválení, doklad o postoupení a doručení do Senátu (datum), postoupený text zákona.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=91e502c97d91ef1f043b generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 45
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Návrh zákona, se kterým Poslanecká sněmovna vyslovila souhlas, postoupí Poslanecká sněmovna Senátu bez zbytečného odkladu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=91e502c97d91ef1f043b -->
 
 ### Čl. 46 — Projednání v Senátu
 
@@ -5054,56 +2752,6 @@ Senát musí ve 30denní prekluzivní lhůtě přijmout jedno ze čtyř usnesen�
 **Typicky rozhodné důkazy / podklady:** doklad o postoupení (datum), usnesení Senátu s datem přijetí, stenoprotokol schůze Senátu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=2982217fcc2edf0f39b4 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 46
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Senát projedná návrh zákona a usnese se k němu do třiceti dnů od jeho postoupení.
->
-> (2) Senát svým usnesením návrh zákona schválí nebo zamítne nebo vrátí Poslanecké sněmovně s pozměňovacími návrhy anebo vyjádří vůli nezabývat se jím.
->
-> (3) Jestliže se Senát nevyjádří ve lhůtě podle odstavce 1, platí, že je návrh zákona přijat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2982217fcc2edf0f39b4 -->
 
 ### Čl. 47 — Přehlasování Senátu PS
 
@@ -5170,58 +2818,6 @@ Po zásahu Senátu (zamítnutí i vrácení) je překonání jeho stanoviska pod
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=0601a765e0cbb99c046a generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 47
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Jestliže Senát návrh zákona zamítne, hlasuje o něm Poslanecká sněmovna znovu. Návrh zákona je přijat, jestliže je schválen nadpoloviční většinou všech poslanců.
->
-> (2) Jestliže Senát návrh zákona vrátí Poslanecké sněmovně s pozměňovacími návrhy, hlasuje o něm Poslanecká sněmovna ve znění schváleném Senátem. Jejím usnesením je návrh zákona přijat.
->
-> (3) Jestliže Poslanecká sněmovna neschválí návrh zákona ve znění schváleném Senátem, hlasuje znovu o návrhu zákona ve znění, ve kterém byl postoupen Senátu. Návrh zákona je přijat, jestliže je schválen nadpoloviční většinou všech poslanců.
->
-> (4) Pozměňovací návrhy nejsou při projednávání zamítnutého nebo vráceného návrhu zákona v Poslanecké sněmovně přípustné.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0601a765e0cbb99c046a -->
-
 ### Čl. 48 — Vůle nezabývat se návrhem
 
 > **Čl. 48**
@@ -5270,52 +2866,6 @@ Praktický význam: úspora času Senátu u nesporných zákonů (např. drobné
 **Typicky rozhodné důkazy / podklady:** usnesení Senátu o vůli nezabývat se, postoupený text zákona, evidence předání k podpisu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=be1d57e8fee7b050c678 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 48
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Jestliže Senát vyjádří vůli nezabývat se návrhem zákona, je tímto usnesením návrh zákona přijat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=be1d57e8fee7b050c678 -->
 
 ### Čl. 49 — Ratifikace mezinárodních smluv
 
@@ -5388,64 +2938,6 @@ U každé mezinárodní smlouvy je nutné materiálně posoudit, zda spadá pod 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=7adfc141a8b57cc06f7a generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 49
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> K ratifikaci mezinárodních smluv
->
-> - a) upravujících práva a povinnosti osob,
->
-> - b) spojeneckých, mírových a jiných politických,
->
-> - c) z nichž vzniká členství České republiky v mezinárodní organizaci,
->
-> - d) hospodářských, jež jsou všeobecné povahy,
->
-> - e) o dalších věcech, jejichž úprava je vyhrazena zákonu,
->
-> je třeba souhlasu obou komor Parlamentu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=7adfc141a8b57cc06f7a -->
-
 ### Čl. 50 — Prezidentské veto
 
 > **Čl. 50**
@@ -5507,54 +2999,6 @@ Prezidentské veto je odkládací, časově limitované (15 dnů) a překonateln
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=817307617097237bf144 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 50
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Prezident republiky má právo vrátit přijatý zákon s výjimkou zákona ústavního, s odůvodněním do patnácti dnů ode dne, kdy mu byl postoupen.
->
-> (2) O vráceném zákonu hlasuje Poslanecká sněmovna znovu. Pozměňovací návrhy nejsou přípustné. Jestliže Poslanecká sněmovna setrvá na vráceném zákonu nadpoloviční většinou všech poslanců, zákon se vyhlásí. Jinak platí, že zákon nebyl přijat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=817307617097237bf144 -->
-
 ### Čl. 51 — Podpis zákona
 
 > **Čl. 51**
@@ -5606,52 +3050,6 @@ Trojí podpis má různou funkci (atestace, promulgace, kontrasignace), ale prez
 **Typicky rozhodné důkazy / podklady:** doklady o přijetí zákona a (ne)uplatnění veta, podpisové doložky, záznam o postupu redakce Sbírky zákonů.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=fe22bce93cd3b76c0031 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 51
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> Přijaté zákony podepisuje předseda Poslanecké sněmovny, prezident republiky a předseda vlády.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=fe22bce93cd3b76c0031 -->
 
 ### Čl. 52 — Vyhlášení zákona
 
@@ -5707,54 +3105,6 @@ Zákon je platný až řádným vyhlášením v autentické e-Sbírce; do té do
 **Typicky rozhodné důkazy / podklady:** výpis z e-Sbírky s datem/časem vyhlášení, text zákona s ustanovením o účinnosti, případně doklad o technickém výpadku systému.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=89766e77d7876028600d generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 52
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) K platnosti zákona je třeba, aby byl vyhlášen.
->
-> (2) Způsob vyhlášení zákona a mezinárodní smlouvy stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=89766e77d7876028600d -->
 
 ### Čl. 53 — Interpelace
 
@@ -5814,54 +3164,6 @@ Interpelace je individuálním kontrolním právem *poslance* vůči vládě s 3
 **Typicky rozhodné důkazy / podklady:** text a datum podání interpelace, doručenka ministrovi, odpověď (či její absence), stenoprotokol interpelační hodiny a usnesení PS.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=361f2861c91d6555d4a3 generator=2026-07-17.4 source_sha256=21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805 -->
-#### Revizní doplnění k Čl. 53
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/1-1993 Ústava České republiky.md`; identifikátor verze: `SB-1993-00001_2026-01-01`; SHA-256: `21d797f19e4eaacdd3eb4b950074ca3cd18963d7cba8c1787a89d907b4c39805`.
-
-##### Znění ustanovení
-
-> (1) Každý poslanec má právo interpelovat vládu nebo její členy ve věcech jejich působnosti.
->
-> (2) Interpelovaní členové vlády odpovědí na interpelaci do třiceti dnů ode dne jejího podání.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=361f2861c91d6555d4a3 -->
 
 ## Závěrečné shrnutí kapitoly
 

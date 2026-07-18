@@ -84,52 +84,6 @@ Hlavní výkladové zásady:
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=3d35c0d58cf9801d4c88 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 1
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Lidé jsou svobodní a rovní v důstojnosti i v právech. Základní práva a svobody jsou nezadatelné, nezcizitelné, nepromlčitelné a nezrušitelné.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=3d35c0d58cf9801d4c88 -->
-
 ### Čl. 2 — Demokratický právní stát a princip enumerace veřejnoprávních pretenzí
 
 > **Čl. 2**
@@ -188,56 +142,6 @@ Hlavní výkladové zásady:
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=f16e2d6ebc52d4bd571c generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 2
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Stát je založen na demokratických hodnotách a nesmí se vázat ani na výlučnou ideologii, ani na náboženské vyznání.
->
-> (2) Státní moc lze uplatňovat jen v případech a v mezích stanovených zákonem, a to způsobem, který zákon stanoví.
->
-> (3) Každý může činit, co není zákonem zakázáno, a nikdo nesmí být nucen činit, co zákon neukládá.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f16e2d6ebc52d4bd571c -->
-
 ### Čl. 3 — Rovnost a zákaz diskriminace
 
 > **Čl. 3**
@@ -295,56 +199,6 @@ Odst. 3 zakazuje **šikanózní postup** veřejné moci proti tomu, kdo legitimn
 **Typicky rozhodné důkazy / podklady:** statistiky o dopadu opatření, důvodová zpráva, srovnání zacházení se srovnatelnými skupinami.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=91ce25aee89e3cbe72b1 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 3
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Základní práva a svobody se zaručují všem bez rozdílu pohlaví, rasy, barvy pleti, jazyka, víry a náboženství, politického či jiného smýšlení, národního nebo sociálního původu, příslušnosti k národnostní nebo etnické menšině, majetku, rodu nebo jiného postavení.
->
-> (2) Každý má právo svobodně rozhodovat o své národnosti. Zakazuje se jakékoli ovlivňování tohoto rozhodování a všechny způsoby nátlaku směřující k odnárodňování.
->
-> (3) Nikomu nesmí být způsobena újma na právech pro uplatňování jeho základních práv a svobod.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=91ce25aee89e3cbe72b1 -->
 
 ### Čl. 4 — Meze základních práv
 
@@ -406,58 +260,6 @@ Z těchto pravidel Ústavní soud dovodil **test proporcionality** (Pl. ÚS 4/94
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=9ba6a363fe5e38e0ced7 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 4
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Povinnosti mohou být ukládány toliko na základě zákona a v jeho mezích a jen při zachování základních práv a svobod.
->
-> (2) Meze základních práv a svobod mohou být za podmínek stanovených Listinou základních práv a svobod (dále jen „Listina“) upraveny pouze zákonem.
->
-> (3) Zákonná omezení základních práv a svobod musí platit stejně pro všechny případy, které splňují stanovené podmínky.
->
-> (4) Při používání ustanovení o mezích základních práv a svobod musí být šetřeno jejich podstaty a smyslu. Taková omezení nesmějí být zneužívána k jiným účelům, než pro které byla stanovena.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=9ba6a363fe5e38e0ced7 -->
-
 ## HLAVA DRUHÁ — Lidská práva a základní svobody
 
 ### Oddíl první — Základní lidská práva a svobody
@@ -506,52 +308,6 @@ Z těchto pravidel Ústavní soud dovodil **test proporcionality** (Pl. ÚS 4/94
 **Typicky rozhodné důkazy / podklady:** rodný/úmrtní list, lékařské potvrzení o živém narození, doklady o vzniku dotčeného práva.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=d4c9748dc08bd1898dee generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 5
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Každý je způsobilý mít práva.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d4c9748dc08bd1898dee -->
 
 ### Čl. 6 — Právo na život
 
@@ -613,58 +369,6 @@ Z těchto pravidel Ústavní soud dovodil **test proporcionality** (Pl. ÚS 4/94
 **Typicky rozhodné důkazy / podklady:** pitevní a znalecké posudky, balistika, záznamy zákroku, spis o vyšetřování.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=d7b8144ef8765ce7aef8 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 6
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo na život. Lidský život je hoden ochrany již před narozením.
->
-> (2) Nikdo nesmí být zbaven života.
->
-> (3) Trest smrti se nepřipouští.
->
-> (4) Porušením práv podle tohoto článku není, jestliže byl někdo zbaven života v souvislosti s jednáním, které podle zákona není trestné. Právo bránit život svůj či život jiného člověka i se zbraní je zaručeno za podmínek, které stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d7b8144ef8765ce7aef8 -->
 
 ### Čl. 7 — Nedotknutelnost osoby a zákaz mučení
 
@@ -729,54 +433,6 @@ K mezím přípustnosti důkazů získaných mučením („fruits of the poisono
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=9b87645b9799dffc3b98 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 7
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Nedotknutelnost osoby a jejího soukromí je zaručena. Omezena může být jen v případech stanovených zákonem.
->
-> (2) Nikdo nesmí být mučen ani podroben krutému, nelidskému nebo ponižujícímu zacházení nebo trestu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=9b87645b9799dffc3b98 -->
-
 ### Čl. 8 — Osobní svoboda
 
 > **Čl. 8**
@@ -837,62 +493,6 @@ K mezím přípustnosti důkazů získaných mučením („fruits of the poisono
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=e012cd727f5b7946996d generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 8
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Osobní svoboda je zaručena.
->
-> (2) Nikdo nesmí být stíhán nebo zbaven svobody jinak než z důvodů a způsobem, který stanoví zákon. Nikdo nesmí být zbaven svobody pouze pro neschopnost dostát smluvnímu závazku.
->
-> (3) Obviněného nebo podezřelého z trestného činu je možno zadržet jen v případech stanovených v zákoně. Zadržená osoba musí být ihned seznámena s důvody zadržení, vyslechnuta a nejpozději do 48 hodin propuštěna na svobodu nebo odevzdána soudu. Soudce musí zadrženou osobu do 24 hodin od převzetí vyslechnout a rozhodnout o vazbě, nebo ji propustit na svobodu.
->
-> (4) Zatknout obviněného je možno jen na písemný odůvodněný příkaz soudce. Zatčená osoba musí být do 24 hodin odevzdána soudu. Soudce musí zatčenou osobu do 24 hodin od převzetí vyslechnout a rozhodnout o vazbě nebo ji propustit na svobodu.
->
-> (5) Nikdo nesmí být vzat do vazby, leč z důvodů a na dobu stanovenou zákonem a na základě rozhodnutí soudu.
->
-> (6) Zákon stanoví, ve kterých případech může být osoba převzata nebo držena v ústavní zdravotnické péči bez svého souhlasu. Takové opatření musí být do 24 hodin oznámeno soudu, který o tomto umístění rozhodne do 7 dnů.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e012cd727f5b7946996d -->
-
 ### Čl. 9 — Zákaz nucených prací
 
 > **Čl. 9**
@@ -948,62 +548,6 @@ K mezím přípustnosti důkazů získaných mučením („fruits of the poisono
 **Typicky rozhodné důkazy / podklady:** akty krizového řízení, doklad o vyhlášení krizového stavu, zákonné zmocnění, rozsah a podmínky uložené práce.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=07b622d1975c965269d1 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 9
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Nikdo nesmí být podroben nuceným pracím nebo službám.
->
-> (2) Ustanovení odstavce 1 se nevztahuje na:
->
-> - a) práce ukládané podle zákona osobám ve výkonu trestu odnětí svobody nebo osobám vykonávajícím jiný trest nahrazující trest odnětí svobody,
->
-> - b) vojenskou službu nebo jinou službu stanovenou zákonem namísto povinné vojenské služby,
->
-> - c) službu vyžadovanou na základě zákona v případě živelních pohrom, nehod, nebo jiného nebezpečí, které ohrožuje životy, zdraví nebo značné majetkové hodnoty,
->
-> - d) jednání uložené zákonem pro ochranu života, zdraví nebo práv druhých.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=07b622d1975c965269d1 -->
 
 ### Čl. 10 — Lidská důstojnost, ochrana osobnosti a informační sebeurčení
 
@@ -1070,56 +614,6 @@ K této koncepci nález **Pl. ÚS 7/15** k otázce manželství a osvojení dět
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=11beaf44dfd309ece0e1 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 10
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo, aby byla zachována jeho lidská důstojnost, osobní čest, dobrá pověst a chráněno jeho jméno.
->
-> (2) Každý má právo na ochranu před neoprávněným zasahováním do soukromého a rodinného života.
->
-> (3) Každý má právo na ochranu před neoprávněným shromažďováním, zveřejňováním nebo jiným zneužíváním údajů o své osobě.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=11beaf44dfd309ece0e1 -->
-
 ### Čl. 11 — Vlastnické právo
 
 > **Čl. 11**
@@ -1184,60 +678,6 @@ K této koncepci nález **Pl. ÚS 7/15** k otázce manželství a osvojení dět
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=2ef99d85a81b7d1eb642 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 11
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo vlastnit majetek. Vlastnické právo všech vlastníků má stejný zákonný obsah a ochranu. Dědění se zaručuje.
->
-> (2) Zákon stanoví, který majetek nezbytný k zabezpečování potřeb celé společnosti, rozvoje národního hospodářství a veřejného zájmu smí být jen ve vlastnictví státu, obce nebo určených právnických osob; zákon může také stanovit, že určité věci mohou být pouze ve vlastnictví občanů nebo právnických osob se sídlem v České a Slovenské Federativní Republice.
->
-> (3) Vlastnictví zavazuje. Nesmí být zneužito na újmu práv druhých anebo v rozporu se zákonem chráněnými obecnými zájmy. Jeho výkon nesmí poškozovat lidské zdraví, přírodu a životní prostředí nad míru stanovenou zákonem.
->
-> (4) Vyvlastnění nebo nucené omezení vlastnického práva je možné ve veřejném zájmu, a to na základě zákona a za náhradu.
->
-> (5) Daně a poplatky lze ukládat jen na základě zákona.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2ef99d85a81b7d1eb642 -->
-
 ### Čl. 12 — Nedotknutelnost obydlí
 
 > **Čl. 12**
@@ -1293,56 +733,6 @@ K této koncepci nález **Pl. ÚS 7/15** k otázce manželství a osvojení dět
 **Typicky rozhodné důkazy / podklady:** příkaz k prohlídce a jeho odůvodnění, protokol o prohlídce, spisový kontext k podezření.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=03a8e213acbb64c3d6a7 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 12
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Obydlí je nedotknutelné. Není dovoleno do něj vstoupit bez souhlasu toho, kdo v něm bydlí.
->
-> (2) Domovní prohlídka je přípustná jen pro účely trestního řízení, a to na písemný odůvodněný příkaz soudce. Způsob provedení domovní prohlídky stanoví zákon.
->
-> (3) Jiné zásahy do nedotknutelnosti obydlí mohou být zákonem dovoleny, jen je-li to v demokratické společnosti nezbytné pro ochranu života nebo zdraví osob, pro ochranu práv a svobod druhých anebo pro odvrácení závažného ohrožení veřejné bezpečnosti a pořádku. Pokud je obydlí užíváno také pro podnikání nebo provozování jiné hospodářské činnosti, mohou být takové zásahy zákonem dovoleny, též je-li to nezbytné pro plnění úkolů veřejné správy.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=03a8e213acbb64c3d6a7 -->
 
 ### Čl. 13 — Listovní a telekomunikační tajemství
 
@@ -1400,52 +790,6 @@ K mlčenlivosti advokáta jako kvalifikované formě ochrany komunikace klienta 
 **Typicky rozhodné důkazy / podklady:** příkaz k zajištění a k přístupu k datům, protokol o prohlídce nosiče, evidence komunikace s obhájcem.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=122b0835135518ab4260 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 13
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Nikdo nesmí porušit listovní tajemství ani tajemství jiných písemností a záznamů, ať již uchovávaných v soukromí, nebo zasílaných poštou anebo jiným způsobem, s výjimkou případů a způsobem, které stanoví zákon. Stejně se zaručuje tajemství zpráv podávaných telefonem, telegrafem nebo jiným podobným zařízením.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=122b0835135518ab4260 -->
 
 ### Čl. 14 — Svoboda pohybu a pobytu
 
@@ -1511,60 +855,6 @@ K mlčenlivosti advokáta jako kvalifikované formě ochrany komunikace klienta 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=de4897add7c92629cf1b generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 14
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Svoboda pohybu a pobytu je zaručena.
->
-> (2) Každý, kdo se oprávněně zdržuje na území České a Slovenské Federativní Republiky, má právo svobodně je opustit.
->
-> (3) Tyto svobody mohou být omezeny zákonem, jestliže je to nevyhnutelné pro bezpečnost státu, udržení veřejného pořádku, ochranu zdraví nebo ochranu práv a svobod druhých a na vymezených územích též z důvodu ochrany přírody.
->
-> (4) Každý občan má právo na svobodný vstup na území České a Slovenské Federativní Republiky. Občan nemůže být nucen k opuštění své vlasti.
->
-> (5) Cizinec může být vyhoštěn jen v případech stanovených zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=de4897add7c92629cf1b -->
-
 ### Čl. 15 — Svoboda myšlení, svědomí a náboženského vyznání; vědy a umění
 
 > **Čl. 15**
@@ -1623,56 +913,6 @@ Pozitivní i negativní rozměr (právo vyznávat i právo nevyznávat). Právo 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=13cda2b66fe28582f8be generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 15
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Svoboda myšlení, svědomí a náboženského vyznání je zaručena. Každý má právo změnit své náboženství nebo víru anebo být bez náboženského vyznání.
->
-> (2) Svoboda vědeckého bádání a umělecké tvorby je zaručena.
->
-> (3) Nikdo nemůže být nucen vykonávat vojenskou službu, pokud je to v rozporu s jeho svědomím nebo s jeho náboženským vyznáním. Podrobnosti stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=13cda2b66fe28582f8be -->
-
 ### Čl. 16 — Projev víry, autonomie církví
 
 > **Čl. 16**
@@ -1728,58 +968,6 @@ Pozitivní i negativní rozměr (právo vyznávat i právo nevyznávat). Právo 
 **Typicky rozhodné důkazy / podklady:** vnitřní předpisy církve o ustanovování orgánů, registrace, akty zásahu státu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=9f0eee4ff0144a0aeec1 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 16
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo svobodně projevovat své náboženství nebo víru buď sám nebo společně s jinými, soukromě nebo veřejně, bohoslužbou, vyučováním, náboženskými úkony nebo zachováváním obřadu.
->
-> (2) Církve a náboženské společnosti spravují své záležitosti, zejména ustavují své orgány, ustanovují své duchovní a zřizují řeholní a jiné církevní instituce nezávisle na státních orgánech.
->
-> (3) Zákon stanoví podmínky vyučování náboženství na státních školách.
->
-> (4) Výkon těchto práv může být omezen zákonem, jde-li o opatření v demokratické společnosti nezbytná pro ochranu veřejné bezpečnosti a pořádku, zdraví a mravnosti nebo práv a svobod druhých.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=9f0eee4ff0144a0aeec1 -->
 
 ### Oddíl druhý — Politická práva
 
@@ -1851,60 +1039,6 @@ K poměřování svobody projevu s ochranou osobnosti zásadní nálezy:
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=622b8bbd89aa24c1705e generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 17
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Svoboda projevu a právo na informace jsou zaručeny.
->
-> (2) Každý má právo vyjadřovat své názory slovem, písmem, tiskem, obrazem nebo jiným způsobem, jakož i svobodně vyhledávat, přijímat a rozšiřovat ideje a informace bez ohledu na hranice státu.
->
-> (3) Cenzura je nepřípustná.
->
-> (4) Svobodu projevu a právo vyhledávat a šířit informace lze omezit zákonem, jde-li o opatření v demokratické společnosti nezbytná pro ochranu práv a svobod druhých, bezpečnost státu, veřejnou bezpečnost, ochranu veřejného zdraví a mravnosti.
->
-> (5) Státní orgány a orgány územní samosprávy jsou povinny přiměřeným způsobem poskytovat informace o své činnosti. Podmínky a provedení stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=622b8bbd89aa24c1705e -->
-
 ### Čl. 18 — Petiční právo
 
 > **Čl. 18**
@@ -1960,56 +1094,6 @@ Petice generuje povinnost adresáta vyřídit ji do zákonné lhůty a věcně o
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=69e61aeffc6f9143b76e generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 18
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Petiční právo je zaručeno; ve věcech veřejného nebo jiného společného zájmu má každý právo sám nebo s jinými se obracet na státní orgány a orgány územní samosprávy s žádostmi, návrhy a stížnostmi.
->
-> (2) Peticí se nesmí zasahovat do nezávislosti soudu.
->
-> (3) Peticemi se nesmí vyzývat k porušování základních práv a svobod zaručených Listinou.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=69e61aeffc6f9143b76e -->
-
 ### Čl. 19 — Shromažďovací právo
 
 > **Čl. 19**
@@ -2061,54 +1145,6 @@ K otázkám kolize shromáždění (např. protestujících proti pochodu extrem
 **Typicky rozhodné důkazy / podklady:** oznámení shromáždění, rozhodnutí úřadu, podklady o důvodech zákazu, dokumentace průběhu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=bd49a105e771a8c29ab7 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 19
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Právo pokojně se shromažďovat je zaručeno.
->
-> (2) Toto právo lze omezit zákonem v případech shromáždění na veřejných místech, jde-li o opatření v demokratické společnosti nezbytná pro ochranu práv a svobod druhých, ochranu veřejného pořádku, zdraví, mravnosti, majetku nebo pro bezpečnost státu. Shromáždění však nesmí být podmíněno povolením orgánu veřejné správy.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=bd49a105e771a8c29ab7 -->
 
 ### Čl. 20 — Spolčovací právo a politické strany
 
@@ -2170,58 +1206,6 @@ K otázkám kolize shromáždění (např. protestujících proti pochodu extrem
 **Typicky rozhodné důkazy / podklady:** stanovy a program strany, doklady o činnosti a projevech, registrační údaje, podklady k ohrožení demokracie/práv druhých.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=f788e13713a898553ea7 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 20
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Právo svobodně se sdružovat je zaručeno. Každý má právo spolu s jinými se sdružovat ve spolcích, společnostech a jiných sdruženích.
->
-> (2) Občané mají právo zakládat též politické strany a politická hnutí a sdružovat se v nich.
->
-> (3) Výkon těchto práv lze omezit jen v případech stanovených zákonem, jestliže to je v demokratické společnosti nezbytné pro bezpečnost státu, ochranu veřejné bezpečnosti a veřejného pořádku, předcházení trestným činům nebo pro ochranu práv a svobod druhých.
->
-> (4) Politické strany a politická hnutí, jakož i jiná sdružení jsou odděleny od státu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f788e13713a898553ea7 -->
 
 ### Čl. 21 — Volební právo a přístup k veřejným funkcím
 
@@ -2286,58 +1270,6 @@ K otázkám kolize shromáždění (např. protestujících proti pochodu extrem
 
 **Typicky rozhodné důkazy / podklady:** podací razítko a obsah kandidátní listiny, korespondence s úřadem, rozsudek o omezení svéprávnosti, časový rozvrh volebních lhůt.
 
-
-<!-- LEGAL-REVISION:BEGIN id=b83446d0acebd2da6aa7 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 21
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Občané mají právo podílet se na správě veřejných věcí přímo nebo svobodnou volbou svých zástupců.
->
-> (2) Volby se musí konat ve lhůtách nepřesahujících pravidelná volební období stanovená zákonem.
->
-> (3) Volební právo je všeobecné a rovné a vykonává se tajným hlasováním. Podmínky výkonu volebního práva stanoví zákon.
->
-> (4) Občané mají za rovných podmínek přístup k voleným a jiným veřejným funkcím.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b83446d0acebd2da6aa7 -->
-
 ### Čl. 22 — Garance pluralitní soutěže
 
 > **Čl. 22**
@@ -2391,52 +1323,6 @@ K tomu klíčový **Pl. ÚS 73/04** a další volební nálezy. Doktrinálně jd
 - [ ] Doložit empirická data o fragmentaci, je-li argumentem akceschopnost.
 
 **Typicky rozhodné důkazy / podklady:** znění napadené úpravy, důvodová zpráva, srovnávací data o volebních výsledcích a fragmentaci, dosavadní judikatura ÚS k uzavíracím klauzulím.
-
-
-<!-- LEGAL-REVISION:BEGIN id=96f8d176f99fa315ce99 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 22
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Zákonná úprava všech politických práv a svobod a její výklad a používání musí umožňovat a ochraňovat svobodnou soutěž politických sil v demokratické společnosti.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=96f8d176f99fa315ce99 -->
 
 ### Čl. 23 — Právo na odpor
 
@@ -2496,52 +1382,6 @@ Subjektem práva jsou **občané** (nikoli cizinci). Otázka, zda lze toto práv
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=2e991b865cbd348d11d4 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 23
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Občané mají právo postavit se na odpor proti každému, kdo by odstraňoval demokratický řád lidských práv a základních svobod, založený Listinou, jestliže činnost ústavních orgánů a účinné použití zákonných prostředků jsou znemožněny.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2e991b865cbd348d11d4 -->
-
 ## HLAVA TŘETÍ — Práva národnostních a etnických menšin
 
 ### Čl. 24 — Zákaz újmy pro příslušnost k menšině
@@ -2590,52 +1430,6 @@ K aplikaci čl. 24 zejména ve vztahu k romské menšině viz judikaturu ESLP (D
 - [ ] Zvážit přesun důkazního břemene na původce opatření při doložení nepoměrného dopadu.
 
 **Typicky rozhodné důkazy / podklady:** diagnostické a posudkové zprávy, kritéria a validita testů pro menšinové populace, statistika složení tříd/skupin, doklady o nápravných opatřeních.
-
-
-<!-- LEGAL-REVISION:BEGIN id=8d00ba57fce9e6fb0ccf generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 24
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Příslušnost ke kterékoli národnostní nebo etnické menšině nesmí být nikomu na újmu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=8d00ba57fce9e6fb0ccf -->
 
 ### Čl. 25 — Pozitivní práva menšin
 
@@ -2699,60 +1493,6 @@ K Listinou předjímané právní úpravě se přidává **Rámcová úmluva o o
 **Typicky rozhodné důkazy / podklady:** výsledky sčítání lidu, žádost a doklady o podílu menšiny, usnesení obce, mezinárodní závazky (Rámcová úmluva, jazyková charta).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=1debf9f96caefec0ce25 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 25
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Občanům tvořícím národnostní nebo etnické menšiny se zaručuje všestranný rozvoj, zejména právo společně s jinými příslušníky menšiny rozvíjet vlastní kulturu, právo rozšiřovat a přijímat informace v jejich mateřském jazyku a sdružovat se v národnostních sdruženích. Podrobnosti stanoví zákon.
->
-> (2) Občanům příslušejícím k národnostním a etnickým menšinám se za podmínek stanovených zákonem zaručuje též
->
-> - a) právo na vzdělání v jejich jazyku,
->
-> - b) právo užívat jejich jazyka v úředním styku,
->
-> - c) právo účasti na řešení věcí týkajících se národnostních a etnických menšin.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=1debf9f96caefec0ce25 -->
 
 ## HLAVA ČTVRTÁ — Hospodářská, sociální a kulturní práva
 
@@ -2820,58 +1560,6 @@ K Listinou předjímané právní úpravě se přidává **Rámcová úmluva o o
 
 **Typicky rozhodné důkazy / podklady:** znění zákona a důvodová zpráva, kvalifikační a registrační podmínky, doklady o dosavadní praxi podnikatele, ekonomická analýza dopadu, přechodná ustanovení.
 
-
-<!-- LEGAL-REVISION:BEGIN id=003c22dd0c6aab29b092 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 26
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo na svobodnou volbu povolání a přípravu k němu, jakož i právo podnikat a provozovat jinou hospodářskou činnost.
->
-> (2) Zákon může stanovit podmínky a omezení pro výkon určitých povolání nebo činností.
->
-> (3) Každý má právo získávat prostředky pro své životní potřeby prací. Občany, kteří toto právo nemohou bez své viny vykonávat, stát v přiměřeném rozsahu hmotně zajišťuje; podmínky stanoví zákon.
->
-> (4) Zákon může stanovit odchylnou úpravu pro cizince.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=003c22dd0c6aab29b092 -->
-
 ### Čl. 27 — Koaliční svoboda a právo na stávku
 
 > **Čl. 27**
@@ -2934,58 +1622,6 @@ K Listinou předjímané právní úpravě se přidává **Rámcová úmluva o o
 
 **Typicky rozhodné důkazy / podklady:** protokoly z kolektivního vyjednávání a smírčího řízení, doklad o hlasování a oznámení stávky, výzvy a seznam účastníků, případné výpovědi a jejich odůvodnění.
 
-
-<!-- LEGAL-REVISION:BEGIN id=2edc7bae545597fbe808 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 27
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo svobodně se sdružovat s jinými na ochranu svých hospodářských a sociálních zájmů.
->
-> (2) Odborové organizace vznikají nezávisle na státu. Omezovat počet odborových organizací je nepřípustné, stejně jako zvýhodňovat některé z nich v podniku nebo v odvětví.
->
-> (3) Činnost odborových organizací a vznik a činnost jiných sdružení na ochranu hospodářských a sociálních zájmů mohou být omezeny zákonem, jde-li o opatření v demokratické společnosti nezbytná pro ochranu bezpečnosti státu, veřejného pořádku nebo práv a svobod druhých.
->
-> (4) Právo na stávku je zaručeno za podmínek stanovených zákonem; toto právo nepřísluší soudcům, prokurátorům, příslušníkům ozbrojených sil a příslušníkům bezpečnostních sborů.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2edc7bae545597fbe808 -->
-
 ### Čl. 28 — Právo na spravedlivou odměnu a uspokojivé pracovní podmínky
 
 > **Čl. 28**
@@ -3035,52 +1671,6 @@ K ústavní ochraně mzdy viz **Pl. ÚS 83/06** (k zákonu o platu); k zákazu r
 - [ ] Zvážit přesun důkazního břemene na zaměstnavatele u diskriminace.
 
 **Typicky rozhodné důkazy / podklady:** mzdové výměry a výplatní pásky, popisy pracovních míst, nařízení vlády o zaručené mzdě, údaje o komparátorovi, evidence odpracované doby a kvalifikace.
-
-
-<!-- LEGAL-REVISION:BEGIN id=a8d1265f194798cfd237 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 28
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Zaměstnanci mají právo na spravedlivou odměnu za práci a na uspokojivé pracovní podmínky. Podrobnosti stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a8d1265f194798cfd237 -->
 
 ### Čl. 29 — Zvýšená ochrana zranitelných skupin v práci
 
@@ -3132,56 +1722,6 @@ Odst. 2 doplňuje **právo na podporu přípravy k povolání** — rehabilitač
 - [ ] U rozvázání poměru zkoumat kauzalitu vůči chráněnému znaku (diskriminace).
 
 **Typicky rozhodné důkazy / podklady:** lékařská potvrzení a posudky, rozvrhy směn a evidence práce, doklady o vědomosti zaměstnavatele, dokumenty o rozvázání poměru a jeho odůvodnění.
-
-
-<!-- LEGAL-REVISION:BEGIN id=4c52cd892ccddbdbf0e7 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 29
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Ženy, mladiství a osoby zdravotně postižené mají právo na zvýšenou ochranu zdraví při práci a na zvláštní pracovní podmínky.
->
-> (2) Mladiství a osoby zdravotně postižené mají právo na zvláštní ochranu v pracovních vztazích a na pomoc při přípravě k povolání.
->
-> (3) Podrobnosti stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4c52cd892ccddbdbf0e7 -->
 
 ### Čl. 30 — Sociální zabezpečení
 
@@ -3243,56 +1783,6 @@ K esenci sociálních práv (která nelze omezit ani zákonem) viz **Pl. ÚS 1/0
 
 **Typicky rozhodné důkazy / podklady:** výpočty a rozhodnutí o dávkách, znění a důvodová zpráva novely, doklady o příjmech a životních nákladech, srovnání s životním a existenčním minimem.
 
-
-<!-- LEGAL-REVISION:BEGIN id=af4810a27460a81b93df generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 30
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Občané mají právo na přiměřené hmotné zabezpečení ve stáří a při nezpůsobilosti k práci, jakož i při ztrátě živitele.
->
-> (2) Každý, kdo je v hmotné nouzi, má právo na takovou pomoc, která je nezbytná pro zajištění základních životních podmínek.
->
-> (3) Podrobnosti stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=af4810a27460a81b93df -->
-
 ### Čl. 31 — Právo na ochranu zdraví
 
 > **Čl. 31**
@@ -3348,52 +1838,6 @@ Podle koncepce ÚS je esencí čl. 31 zajištění **dostupné základní zdravo
 - [ ] U neodkladné péče zajistit poskytnutí bez ohledu na pojistný status.
 
 **Typicky rozhodné důkazy / podklady:** lékařské zprávy a indikace, rozhodnutí pojišťovny, kategorizace a úhradové podmínky léčiv, doklady o příjmové situaci pacienta.
-
-
-<!-- LEGAL-REVISION:BEGIN id=7b2ab4bc669aec71322a generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 31
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Každý má právo na ochranu zdraví. Občané mají na základě veřejného pojištění právo na bezplatnou zdravotní péči a na zdravotní pomůcky za podmínek, které stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=7b2ab4bc669aec71322a -->
 
 ### Čl. 32 — Ochrana rodičovství, rodiny a dětí
 
@@ -3453,62 +1897,6 @@ Podle koncepce ÚS je esencí čl. 31 zajištění **dostupné základní zdravo
 
 **Typicky rozhodné důkazy / podklady:** zprávy a posudky OSPOD, znalecké posouzení vztahů v rodině, doklady o bytové a finanční situaci, evidence nabídnuté a využité sociální pomoci.
 
-
-<!-- LEGAL-REVISION:BEGIN id=ac73d4ae910c1b527fe0 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 32
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Rodičovství a rodina jsou pod ochranou zákona. Zvláštní ochrana dětí a mladistvých je zaručena.
->
-> (2) Ženě v těhotenství je zaručena zvláštní péče, ochrana v pracovních vztazích a odpovídající pracovní podmínky.
->
-> (3) Děti narozené v manželství i mimo ně mají stejná práva.
->
-> (4) Péče o děti a jejich výchova je právem rodičů; děti mají právo na rodičovskou výchovu a péči. Práva rodičů mohou být omezena a nezletilé děti mohou být od rodičů odloučeny proti jejich vůli jen rozhodnutím soudu na základě zákona.
->
-> (5) Rodiče, kteří pečují o děti, mají právo na pomoc státu.
->
-> (6) Podrobnosti stanoví zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ac73d4ae910c1b527fe0 -->
-
 ### Čl. 33 — Právo na vzdělání
 
 > **Čl. 33**
@@ -3567,58 +1955,6 @@ K ústavnímu výkladu rovnosti přístupu ke vzdělání zásadní judikatura E
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o poplatku a jeho odůvodnění, znění a důvodová zpráva zákona, doporučení školského poradenského zařízení, doklady o průběhu a délce studia.
 
-
-<!-- LEGAL-REVISION:BEGIN id=076c81fca3b9b991f7b3 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 33
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo na vzdělání. Školní docházka je povinná po dobu, kterou stanoví zákon.
->
-> (2) Občané mají právo na bezplatné vzdělání v základních a středních školách, podle schopností občana a možností společnosti též na vysokých školách.
->
-> (3) Zřizovat jiné školy než státní a vyučovat na nich lze jen za podmínek stanovených zákonem; na takových školách se může vzdělání poskytovat za úplatu.
->
-> (4) Zákon stanoví, za jakých podmínek mají občané při studiu právo na pomoc státu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=076c81fca3b9b991f7b3 -->
-
 ### Čl. 34 — Práva k duševním výtvorům a přístup ke kultuře
 
 > **Čl. 34**
@@ -3668,54 +2004,6 @@ V rovině praktického napětí mezi odst. 1 a 2 — viz problematika veřejnýc
 - [ ] Vyloučit čl. 34 odst. 2 jako samostatný titul k bezlicenčnímu užití.
 
 **Typicky rozhodné důkazy / podklady:** doklad o autorství a trvání majetkových práv, rozsah a způsob užití díla, podmínky knihovní/citační licence, případné licenční smlouvy.
-
-
-<!-- LEGAL-REVISION:BEGIN id=f3cba9815a45ec93bd6e generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 34
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Práva k výsledkům tvůrčí duševní činnosti jsou chráněna zákonem.
->
-> (2) Právo přístupu ke kulturnímu bohatství je zaručeno za podmínek stanovených zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f3cba9815a45ec93bd6e -->
 
 ### Čl. 35 — Právo na příznivé životní prostředí
 
@@ -3771,56 +2059,6 @@ K aplikaci čl. 35 zásadní judikatura ÚS (např. **Pl. ÚS 24/04** k územní
 **Typicky rozhodné důkazy / podklady:** dokumentace EIA a stavební povolení, biologické a hydrologické posudky, žádost a odpověď k informacím o stavu prostředí, doklady o předmětu činnosti a dotčenosti spolku.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=e0b52feb5f6bb2cc2617 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 35
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo na příznivé životní prostředí.
->
-> (2) Každý má právo na včasné a úplné informace o stavu životního prostředí a přírodních zdrojů.
->
-> (3) Při výkonu svých práv nikdo nesmí ohrožovat ani poškozovat životní prostředí, přírodní zdroje, druhové bohatství přírody a kulturní památky nad míru stanovenou zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e0b52feb5f6bb2cc2617 -->
 
 ## HLAVA PÁTÁ — Právo na soudní a jinou právní ochranu
 
@@ -3887,58 +2125,6 @@ Provedeno zákonem č. 82/1998 Sb., o odpovědnosti za škodu způsobenou při v
 
 **Typicky rozhodné důkazy / podklady:** usnesení/rozhodnutí orgánů (zahájení, zastavení, zrušení), doklady o nákladech obhajoby a ušlém zisku, podklady k intenzitě a délce zásahu, korespondence s ústředním orgánem.
 
-
-<!-- LEGAL-REVISION:BEGIN id=a50030217a4abb34856c generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 36
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý se může domáhat stanoveným postupem svého práva u nezávislého a nestranného soudu a ve stanovených případech u jiného orgánu.
->
-> (2) Kdo tvrdí, že byl na svých právech zkrácen rozhodnutím orgánu veřejné správy, může se obrátit na soud, aby přezkoumal zákonnost takového rozhodnutí, nestanoví-li zákon jinak. Z pravomoci soudu však nesmí být vyloučeno přezkoumávání rozhodnutí týkajících se základních práv a svobod podle Listiny.
->
-> (3) Každý má právo na náhradu škody způsobené mu nezákonným rozhodnutím soudu, jiného státního orgánu či orgánu veřejné správy nebo nesprávným úředním postupem.
->
-> (4) Podmínky a podrobnosti upravuje zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a50030217a4abb34856c -->
-
 ### Čl. 37 — Procesní záruky obecně
 
 > **Čl. 37**
@@ -3992,58 +2178,6 @@ Provedeno zákonem č. 82/1998 Sb., o odpovědnosti za škodu způsobenou při v
 - [ ] Hodnotit použitelnost důkazů získaných v rozporu se zárukami.
 
 **Typicky rozhodné důkazy / podklady:** protokoly o úkonech a poučeních, žádosti o právní pomoc a tlumočníka, doklady o jazykových poměrech, povaha hrozícího trestního stíhání.
-
-
-<!-- LEGAL-REVISION:BEGIN id=51cdb8b4e2bab3a7b37c generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 37
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Každý má právo odepřít výpověď, jestliže by jí způsobil nebezpečí trestního stíhání sobě nebo osobě blízké.
->
-> (2) Každý má právo na právní pomoc v řízení před soudy, jinými státními orgány či orgány veřejné správy, a to od počátku řízení.
->
-> (3) Všichni účastníci jsou si v řízení rovni.
->
-> (4) Kdo prohlásí, že neovládá jazyk, jímž se vede jednání, má právo na tlumočníka.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=51cdb8b4e2bab3a7b37c -->
 
 ### Čl. 38 — Zákonný soudce a právo na projednání věci bez průtahů
 
@@ -4108,54 +2242,6 @@ K problematice průtahů v řízení rozsáhlá judikatura ÚS k zákonu č. 82/
 
 **Typicky rozhodné důkazy / podklady:** rozvrh práce a přidělovací protokoly, časová osa řízení (nápad, úkony, nečinnost), doklady o (ne)složitosti věci a o chování účastníků.
 
-
-<!-- LEGAL-REVISION:BEGIN id=86c577f8f1db9a904786 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 38
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Nikdo nesmí být odňat svému zákonnému soudci. Příslušnost soudu i soudce stanoví zákon.
->
-> (2) Každý má právo, aby jeho věc byla projednána veřejně, bez zbytečných průtahů a v jeho přítomnosti a aby se mohl vyjádřit ke všem prováděným důkazům. Veřejnost může být vyloučena jen v případech stanovených zákonem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=86c577f8f1db9a904786 -->
-
 ### Čl. 39 — Nullum crimen, nulla poena sine lege
 
 > **Čl. 39**
@@ -4217,52 +2303,6 @@ Klíčové aplikační oblasti:
 - [ ] Zkontrolovat časovou působnost normy (lex praevia, vazba na čl. 40 odst. 6).
 
 **Typicky rozhodné důkazy / podklady:** znění skutkové podstaty účinné v době činu, časový vývoj judikatury a výkladu, popis skutku, případné stanovisko k určitosti normy.
-
-
-<!-- LEGAL-REVISION:BEGIN id=50b5e73e86ee51e8a290 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 39
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Jen zákon stanoví, které jednání je trestným činem a jaký trest, jakož i jaké jiné újmy na právech nebo majetku, lze za jeho spáchání uložit.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=50b5e73e86ee51e8a290 -->
 
 ### Čl. 40 — Procesní záruky v trestním řízení
 
@@ -4339,62 +2379,6 @@ Viz též čl. 5 odst. 1 ústavního zákona č. 1/1993 Sb. (Ústava) a princip 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=48c0270fa0ec7bfd717c generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 40
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Jen soud rozhoduje o vině a trestu za trestné činy.
->
-> (2) Každý, proti němuž je vedeno trestní řízení, je považován za nevinného, pokud pravomocným odsuzujícím rozsudkem soudu nebyla jeho vina vyslovena.
->
-> (3) Obviněný má právo, aby mu byl poskytnut čas a možnost k přípravě obhajoby a aby se mohl hájit sám nebo prostřednictvím obhájce. Jestliže si obhájce nezvolí, ačkoliv ho podle zákona mít musí, bude mu ustanoven soudem. Zákon stanoví, v kterých případech má obviněný právo na bezplatnou pomoc obhájce.
->
-> (4) Obviněný má právo odepřít výpověď; tohoto práva nesmí být žádným způsobem zbaven.
->
-> (5) Nikdo nemůže být trestně stíhán za čin, pro který již byl pravomocně odsouzen nebo zproštěn obžaloby. Tato zásada nevylučuje uplatnění mimořádných opravných prostředků v souladu se zákonem.
->
-> (6) Trestnost činu se posuzuje a trest se ukládá podle zákona účinného v době, kdy byl čin spáchán. Pozdějšího zákona se použije, jestliže je to pro pachatele příznivější.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=48c0270fa0ec7bfd717c -->
-
 ## HLAVA ŠESTÁ — Ustanovení společná
 
 ### Čl. 41 — Mez přímé žalovatelnosti hospodářských, sociálních a kulturních práv
@@ -4467,54 +2451,6 @@ Tento přístup respektuje rozhodovací prostor zákonodárce ohledně sociáln�
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=58d8f8ca9ab0eac702a4 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 41
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Práv uvedených v čl. 26, čl. 27 odst. 4, čl. 28 až 31, čl. 32 odst. 1 a [[#§ 3|3]], čl. 33 a [[#§ 35|35]] Listiny je možno se domáhat pouze v mezích zákonů, které tato ustanovení provádějí.
->
-> (2) Kde se v Listině mluví o zákonu, rozumí se tím zákon Federálního shromáždění, jestliže z ústavního rozdělení zákonodárné pravomoci nevyplývá, že úprava přísluší zákonům národních rad.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: Čl. 26, Čl. 27, Čl. 28, Čl. 32, Čl. 33
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=58d8f8ca9ab0eac702a4 -->
-
 ### Čl. 42 — Pojem „občan" a postavení cizinců
 
 > **Čl. 42**
@@ -4572,56 +2508,6 @@ K rozšíření přístupu cizinců (zejm. občanů EU) přispěly mezinárodní
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=341115e134fdfbb184cc generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 42
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> (1) Pokud Listina používá pojmu „občan“, rozumí se tím státní občan České a Slovenské Federativní Republiky.
->
-> (2) Cizinci požívají v České a Slovenské Federativní Republice lidských práv a základních svobod zaručených Listinou, pokud nejsou přiznána výslovně občanům.
->
-> (3) Pokud dosavadní předpisy používají pojmu „občan“, rozumí se tím každý člověk, jde-li o základní práva a svobody, které Listina přiznává bez ohledu na státní občanství.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=341115e134fdfbb184cc -->
-
 ### Čl. 43 — Azylové právo
 
 > **Čl. 43**
@@ -4673,52 +2559,6 @@ Klíčová doplňková ochrana je upravena směrnicí o uznávání (2011/95/EU)
 **Typicky rozhodné důkazy / podklady:** výpověď žadatele; aktuální zprávy o zemi původu; doklady o dřívějším jednání žadatele (mezinárodní příkazy, rozsudky); lékařské zprávy o následcích mučení.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=35eca1582f4d28cfc3c8 generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 43
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Česká a Slovenská Federativní Republika poskytuje azyl cizincům pronásledovaným za uplatňování politických práv a svobod. Azyl může být odepřen tomu, kdo jednal v rozporu se základními lidskými právy a svobodami.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=35eca1582f4d28cfc3c8 -->
 
 ### Čl. 44 — Omezení práv vybraných profesí
 
@@ -4776,52 +2616,6 @@ Klíčová doplňková ochrana je upravena směrnicí o uznávání (2011/95/EU)
 **Typicky rozhodné důkazy / podklady:** doklad o profesním zařazení osoby; text prováděcího zákona (zákon o soudech a soudcích, o státní službě, o služebním poměru); důkaz o souvislosti omezené aktivity s výkonem služby; podklady o nezbytnosti profese pro ochranu života a zdraví.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=92b44621b788a5f1535e generator=2026-07-17.4 source_sha256=0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413 -->
-#### Revizní doplnění k Čl. 44
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 10. 2021 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1993/2-1993 Usnesení předsednictva České národní rady o vyhlášení LISTINY ZÁKLADNÍCH PRÁV A SVOBOD jako součástí ústavního pořádku České republiky.md`; identifikátor verze: `SB-1993-00002_2021-10-01`; SHA-256: `0a7d4d67f872a0f725798c20bd417eeb769c81570b02be3bb437d353db29d413`.
-
-##### Znění ustanovení
-
-> Zákon může soudcům a prokurátorům omezit právo na podnikání a jinou hospodářskou činnost a právo uvedené v čl. 20 odst. 2; zaměstnancům státní správy a územní samosprávy ve funkcích, které určí, též právo uvedené v čl. 27 odst. 4; příslušníkům bezpečnostních sborů a příslušníkům ozbrojených sil též práva uvedená v čl. 18, [[#§ 19|19]] a čl. 27 odst. 1 až 3, pokud souvisí s výkonem služby. Osobám v povoláních, která jsou bezprostředně nezbytná pro ochranu života a zdraví, může zákon omezit právo na stávku.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: Čl. 20, Čl. 27, Čl. 18
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=92b44621b788a5f1535e -->
 
 ## Závěrečné poznámky
 
